@@ -1,0 +1,445 @@
+# Isoniazid (PubChem CID 3767)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Isoniazid is used for the treatment of all forms of tuberculosis in which organisms are susceptible. It is also used in combination with rifampin and pyrazinamide.
+
+Isoniazid (INH) is an antibiotic indicated in the first-line treatment of active Mycobacterium tuberculosis infection.
+
+### LiverTox Summary
+
+Isoniazid is the most reliable and most commonly used medication for tuberculosis. Isoniazid therapy is often associated with minor, transient and asymptomatic elevations in serum aminotransferase levels but, more importantly, isoniazid is a well known cause of acute clinically apparent liver injury which can be severe and is sometimes fatal.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anti-Infective Agents; Antitubercular Agents
+
+Antituberculosis Agents
+
+### WHO Essential Medicines
+
+Isoniazid
+
+Antituberculosis medicines
+
+(1) Parenteral - General injections - IV: 100 mg per mL; (2) Oral - Solid - dispersible tablet: 100 mg (scored); (3) Oral - Solid - tablet: 100 mg; 300 mg
+
+### FDA Approved Drugs
+
+### FDA Orange Book
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+Isoniazid is an antibacterial prescription medicine approved by the U.S. Food and Drug Administration (FDA) for the prevention and treatment of tuberculosis (TB).
+
+Antimycobacterials
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Isoniazid (Class: Other Substances, Added Date: 02-2000)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Antitubercular Agents
+
+MEDICATION (VET): Antibacterial (tuberculostatic); anti-actinomycotic agent.
+
+Isoniazid is indicated alone in the treatment of latent tuberculosis infection in the following persons: Household members and other close contacts of patients with recently diagnosed tuberculosis who have a positive tuberculin skin test (PPD) of greater than or equal to 5 mm; (tuberculin-negative children and adolescents who have been close contacts of infectious persons within the past 3 months are also candidates for preventative therapy until a repeat PPD is done 12 weeks after contact with the infectious source /NOT included in US product labeling/). /Included in US product labeling/
+
+Isoniazid is indicated alone in the treatment of latent tuberculosis infection in the following persons: HIV-infected persons of any age with a positive tuberculin skin test of greater than or equal to 5 mm or a past history of a positive tuberculin skin test; also persons with risk factors for HIV infection whose HIV status is unknown but who are suspected of having HIV infection. /NOT included in US product labeling/
+
+For more Therapeutic Uses (Complete) data for ISONIAZID (16 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral; Parenteral
+
+### Drug Warnings
+
+The incidence of and risk factors associated with hepatotoxicity in patients with chronic hepatitis have not been systematically studied. Therefore, we conducted a prospective study that included former drug users who were treated with isoniazid for latent tuberculosis infection. Of 415 patients, 20 (4.8%; 95% confidence interval [CI], 3-7.4) had hepatotoxicity diagnosed, and 6 (1.4%; 95% CI, 0.5-3.2) developed clinical hepatitis, none of whom had serious symptoms. The only 2 factors independently associated with isoniazid hepatotoxicity were excessive alcohol consumption (odds ratio [OR]; 4.2, 95% CI, 1.6-10.8; P=.002) and a high baseline alanine transaminase level (OR, 4.3; 95% CI, 1.6-11.4; P=.002). The presence of hepatitis C virus antibodies was associated with hepatotoxicity only on univariate analysis. Treatment with isoniazid in drug users appears to be safe and well tolerated, although frequent asymptomatic elevations in transaminase levels were observed.
+
+Mild hepatic dysfunction, as evidenced by mild and transient increases in serum AST (SGOT), ALT (SGPT), and bilirubin concentrations, has occurred in approximately 10-20% of patients receiving isoniazid, usually during the first 4-6 months of therapy. In most cases, enzyme concentrations return to pretreatment values despite continuation of isoniazid, but progressive liver dysfunction, bilirubinuria, jaundice, and severe and sometimes fatal hepatitis have occurred rarely. The incidence of isoniazid-associated hepatitis is lowest in patients younger than 20 years of age and greatest in daily users of alcohol and patients 35 years of age or older. The American Academy of Pediatrics (AAP) states that the incidence of hepatitis during isoniazid therapy is so low in otherwise healthy infants, children, and adolescents that routine determination of serum aminotransferase concentrations are not recommended. The manufacturers state that progressive liver damage may occur in up to 2.3% of patients older than 50 years of age who receive isoniazid. However, data from one study suggest that hepatitis occurs in approximately 4.5% of patients older than 65 years of age who receive the drug. If symptoms of hepatitis or signs suggestive of hepatic damage occur during isoniazid therapy, the drug should be discontinued promptly.
+
+Isoniazid has been reported to cause severe, and sometimes fatal, age related hepatitis. If signs and symptoms of hepatotoxicity occur, isoniazid should be discontinued promptly. The incidence of clinical hepatitis in young, healthy adults is 0.3%, but can increase to 2.6% for those who drink alcohol daily, have chronic liver disease, or are elderly.
+
+Isoniazid may be taken with meals if gastrointestinal irritation occurs. Antacids may also be taken. However, isoniazid should be taken at least 1 hour before aluminum-containing antacids.
+
+For more Drug Warnings (Complete) data for ISONIAZID (30 total), please visit the HSDB record page.
+
+### Drug Idiosyncrasies
+
+The tuberculostatic agent isoniazid has been implicated in inducing various idiosyncratic reactions including drug induced lupus. The mechanism is unknown but may involve a reactive metabolite of the drug. Isoniazid was oxidized by activated leukocytes to isonicotinic acid. Myeloperoxidase is likely the enzyme in the leukocyte involved, since the oxidation was inhibited by azide, which inhibits myeloperoxidase, and by catalase, which catalyzes the breakdown of hydrogen peroxide. The same metabolic profile was observed when isoniazid was incubated with purified myeloperoxidase and hydrogen peroxide. The rate of the reaction was increased in the presence of chloride. Hypochlorous acid was also able to oxidize isoniazid to isonicotinic acid. Isoniazid, or an oxidative product, inhibited the reaction when high initial substrate concentrations were used. Isoniazid is oxidized by activated leukocytes, possibly to a reactive intermediate, which may have implications for isoniazid induced lupus.
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Administer vitamin supplements. Vitamin B6 (pyridoxine) should be given with isoniazid to prevent deficiency.
+
+Avoid alcohol. Avoid drinking alcoholic beverages such as unpasteurized beer; unless approved by your physician, as they may contain tyramine. Consuming alcohol may also increase the risk of isoniazid induced hepatitis and neuropathy.
+
+Avoid chocolate. Chocolate contains caffeine, which should be limited during isoniazid therapy.
+
+Avoid histamine-containing foods and supplements. Histamine-containing foods (e.g., skipjack, tuna, other tropical fish) can cause headaches, sweating, palpitations, flushing, and hypotension.
+
+Avoid tyramine-containing foods and supplements. Tyramine-containing foods include cheese, red wine, fava beans, pickled food, cured food, and alcoholic beverages.
+
+Limit caffeine intake.
+
+Take on an empty stomach. Take at least 1 hour before or 2 hours after meals.
+
+Take separate from antacids. Taking this medication with antacids can reduce absorption.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Isoniazid is a bactericidal agent active against organisms of the genus Mycobacterium, specifically <i>M. tuberculosis</i>, <i>M. bovis</i> and <i>M. kansasii</i>. It is a highly specific agent, ineffective against other microorganisms. Isoniazid is bactericidal when mycobacteria grow rapidly and bacteriostatic when they grow slowly.
+
+### MeSH Pharmacological Classification
+
+Drugs used in the treatment of tuberculosis. They are divided into two main classes: first-line agents, those with the greatest efficacy and acceptable degrees of toxicity used successfully in the great majority of cases; and second-line drugs used in drug-resistant cases or those in which some other patient-related condition has compromised the effectiveness of primary therapy.
+
+Compounds that interfere with FATTY ACID SYNTHASE resulting in a reduction of FATTY ACIDS. This is a target mechanism in humans of some ANTINEOPLASTIC AGENTS and ANTI-OBESITY AGENTS and of some ANTI-INFECTIVE AGENTS which interfere with CELL WALL and CELL MEMBRANE formation.
+
+### FDA Pharmacological Classification
+
+V83O1VOZ8L
+
+ISONIAZID
+
+Established Pharmacologic Class [EPC] - Antimycobacterial
+
+Isoniazid is an Antimycobacterial.
+
+ISONIAZID
+
+Antimycobacterial [EPC]
+
+### ATC Code
+
+J04AC01
+
+J - Antiinfectives for systemic use
+
+J04 - Antimycobacterials
+
+J04AC - Hydrazides
+
+J04AC01 - Isoniazid
+
+QJ - Antiinfectives for systemic use
+
+QJ04 - Antimycobacterials
+
+QJ04AC - Hydrazides
+
+QJ04AC01 - Isoniazid
+
+J04AC01
+
+Readily absorbed following oral administration; however, may undergo significant first pass metabolism. Absorption and bioavailability are reduced when isoniazid is administered with food.
+
+From 50 to 70 percent of a dose of isoniazid is excreted in the urine within 24 hours.
+
+ISONIAZID DIFFUSES READILY INTO ALL BODY FLUIDS AND CELLS. THE DRUG IS DETECTABLE IN SIGNIFICANT QUANTITIES IN PLEURAL AND ASCITIC FLUIDS; CONCENTRATIONS IN CEREBROSPINAL FLUID ARE SIMILAR TO THOSE IN THE PLASMA. ISONIAZID PENETRATES WELL INTO CASEOUS MATERIAL. THE CONCENTRATION OF THE AGENT IS INITIALLY HIGHER IN THE PLASMA AND MUSCLE THAN IN THE INFECTED TISSUE, BUT THE LATTER RETAINS THE DRUG FOR A LONG TIME IN QUANTITIES WELL ABOVE THOSE REQUIRED FOR BACTERIOSTASIS.
+
+FROM 75 TO 95% OF A DOSE OF ISONIAZID IS EXCRETED IN THE URINE WITHIN 24 HR, MOSTLY AS METABOLITES.
+
+Readily absorbed following oral administration; however, may undergo significant first pass metabolism. Absorption and bioavailability were reduced when isoniazid was administered with food.
+
+Widely distributed to all fluids and tissues, including cerebrospinal fluid, pleural and ascitic fluids, skin, sputum, saliva, lungs, muscle, and caseous tissue. Crosses the placenta and is excreted in breast milk.
+
+For more Absorption, Distribution and Excretion (Complete) data for ISONIAZID (10 total), please visit the HSDB record page.
+
+### Protein Binding
+
+Very low (0-10%)
+
+### Metabolism/Metabolites
+
+Primarily hepatic. Isoniazid is acetylated by N -acetyl transferase to N -acetylisoniazid; it is then biotransformed to isonicotinic acid and monoacetylhydrazine. Monoacetylhydrazine is associated with hepatotoxicity via formation of a reactive intermediate metabolite when N-hydroxylated by the cytochrome P450 mixed oxidase system. The rate of acetylation is genetically determined. Slow acetylators are characterized by a relative lack of hepatic N -acetyltransferase.
+
+Isoniazid is inactivated in the liver, mainly by acetylation and dehydrazination. Metabolites of the drug include acetylisoniazid, isonicotinic acid, monoacetylhydrazine, diacetylhydrazine, and isonicotinyl glycine.
+
+/IN MAN/ ... MOST IMPORTANT METABOLITES OF INH IN URINE /WERE FOUND/ TO BE 1-ACETYL-2-ISONICOTINOYLHYDRAZINE (ACETYL INH), N-ACETYL-N'-ISONICOTINIC ACID, ISONICOTINYLGLYCINE, PYRUVIC ACID ISONICOTINYLHYDRAZONE AND ALPHA-OXOGLUTARIC ACID ISONICOTINYLHYDRAZONE ... .
+
+IN VIVO METABOLISM OF INH IN RABBIT ... YIELDS ISONICOTINIC ACID AND AMMONIA, LATTER BEING DERIVED FROM RAPID BREAKDOWN OF HYDRAZINE GROUP ... .
+
+Acetylation of acetylisoniazid results in the formation of monoacetylhydrazine which has been shown to be a potent hepatotoxin in animals. Microsomal metabolism of monoacetylhydrazine in animals results in production of a reactive acylating species capable of covalently binding with tissue macromolecules (i.e., liver protein) and subsequently causing hepatic necrosis.
+
+For more Metabolism/Metabolites (Complete) data for ISONIAZID (6 total), please visit the HSDB record page.
+
+Isoniazid has known human metabolites that include isoniazid N-acetyl and 3,4,5-Trihydroxy-6-[2-(pyridine-4-carbonyl)hydrazinyl]oxane-2-carboxylic acid.
+
+Primarily hepatic. Isoniazid is acetylated by N -acetyl transferase to N -acetylisoniazid; it is then biotransformed to isonicotinic acid and monoacetylhydrazine. Monoacetylhydrazine is associated with hepatotoxicity via formation of a reactive intermediate metabolite when N-hydroxylated by the cytochrome P450 mixed oxidase system. The rate of acetylation is genetically determined. Slow acetylators are characterized by a relative lack of hepatic N -acetyltransferase. Route of Elimination: From 50 to 70 percent of a dose of isoniazid is excreted in the urine within 24 hours. Half Life: Fast acetylators: 0.5 to 1.6 hours. Slow acetylators: 2 to 5 hours.
+
+### Biological Half-Life
+
+Fast acetylators: 0.5 to 1.6 hours. Slow acetylators: 2 to 5 hours.
+
+Adults (including elderly patients)- Fast acetylators: 0.5 to 1.6 hr. Slow acetylators: 2 to 5 hr. Acute and chronic liver disease: May be prolonged (6.7 hr vs 3.2 hr in controls),
+
+Children (age 1.5 to 15 years)-2.3 to 4.9 hours.
+
+Neonates-7.8 and 19.8 hours in newborns who received isoniazid transplacentally. The long half-life may be due to the limited acetylation capacity of neonates.
+
+### Mechanism of Action
+
+Isoniazid is a prodrug and must be activated by bacterial catalase. Specficially, activation is associated with reduction of the mycobacterial ferric KatG catalase-peroxidase by hydrazine and reaction with oxygen to form an oxyferrous enzyme complex. Once activated, isoniazid inhibits the synthesis of mycoloic acids, an essential component of the bacterial cell wall. At therapeutic levels isoniazid is bacteriocidal against actively growing intracellular and extracellular <i>Mycobacterium tuberculosis</i> organisms. Specifically isoniazid inhibits InhA, the enoyl reductase from <i>Mycobacterium tuberculosis</i>, by forming a covalent adduct with the NAD cofactor. It is the INH-NAD adduct that acts as a slow, tight-binding competitive inhibitor of InhA.
+
+Although the mechanism of action of isoniazid is unknown, several hypotheses have been proposed. These include effects on lipids, nucleic acid biosynthesis, and glycolysis. ... /It has been suggested that/ a primary action of isoniazid /is/ to inhibit the biosynthesis of mycolic acids, important constituents of the mycobacterial cell wall. Because mycolic acids are unique to mycobacteria, this action would explain the high degree of selectivity of the antimicrobial activity of isoniazid. Exposure to isoniazid leads to a loss of acid fastness and a decrease in the quantity of methanol-extractable lipid of the microorganisms.
+
+Isoniazid is bacteriostatic for "resting" bacilli but is bactericidal for rapidly dividing microorganisms. The minimal tuberculostatic concentration is 0.025 to 0.05 ug/ml.
+
+### Human Metabolite Information
+
+#### Cellular Locations
+
+Cytoplasm
+
+Membrane
+
+### Biochemical Reactions
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION: Isoniazid is used for the treatment of tuberculosis. Isoniazid is a colorless, odorless, white crystalline powder slowly affected by exposure to air and to light. It is soluble in water, alcohol, slightly soluble in chloroform and very slightly soluble in ether. Isoniazid is an antimycobacterial agent which is bactericidal for both extracellular and intracellular organisms. It is the primary drug for the treatment of tuberculosis when the disease is caused by isoniazid-sensitive strains of the Mycobacterium tuberculosis. In combination with rifampicin, ethambutol or pyrazinamide, isoniazid INH line agent in the treatment of pulmonary and extrapulmonary tuberculosis. It is a component of all combined antituberculosis chemotherapy regimens. Isoniazid may be used for tuberculosis prophylaxis. HUMAN EXPOSURE: Main risks and target organs: CNS is the target organ of isoniazid acute toxicity. Isoniazid induces generalized convulsions, coma and metabolic acidosis. Death may occur from acute respiratory failure or hypotension. Liver and peripheral nervous and hematologic systems are the main target organs of isoniazid chronic toxicity. Isoniazid INH may induce acute hepatitis, peripheral neuropathy, haemolytic anemia. Summary of clinical effects: Toxicity appears after a short delay of 0.5 to 4 hours following ingestion. Symptoms may include: slurred speech, hallucinations, coma; generalized convulsions, status epilepticus; respiratory failure, hypotension; severe metabolic acidosis, fever; rhabdomyolysis; gastrointestinal symptoms (nausea, vomiting) are frequent prior to the onset of convulsions. Hepatitis, peripheral neuropathy and hemolytic anemia are manifestations of chronic toxicity. Severe isoniazid poisoning is characterized by the clinical triad of: repetitive convulsions not responsive to usual treatment; metabolic acidosis and coma. Chronic isoniazid toxicity produces nausea, vomiting, restlessness, fever and many other signs and symptoms. Toxic hepatitis and hemolytic anemia may be observed, as well as other hematological effects and psychosis. Contraindications: Known severe adverse reactions or hypersensitivity due to the drug. Previous hepatitis associated with isoniazid. Isoniazid should not be used in patients with acute liver disease. Isoniazid may precipitate porphyria. Convulsions may be precipitated in patients with epilepsy. Liver function should be monitored regularly in patients with previous hepatic disease. Routes of entry: Oral: This is the most frequent route of intoxication because the drug is usually administered orally. Parenteral: No case has been reported, but isoniazid intoxication may occur after parenteral administration. Absorption by route of exposure: Oral: isoniazid is rapidly and almost completely (90-95%) absorbed from the gastrointestinal tract. Peak plasma concentrations are reached within 1 to 2 hours after ingestion. When INH is administered with food, the extent of absorption and the peak plasma concentration may be reduced. Distribution by route of exposure: Protein binding is less than 10 to 15 %. Isoniazid is distributed into all body tissues and fluids (pleural, ascitic fluids, saliva, CSF) with tissue or fluid levels similar to serum levels. Skin contains large amounts and acts as a storage depot. Isoniazid penetrates well into caseous lesions. Isoniazid readily crosses the placenta. The concentrations in milk are approximately equal to plasma maternal concentrations. Biological half-life by route of exposure: The plasma half-life in patients with normal renal and hepatic function is 1 to 4 hours, depending on the rate of metabolism: it is 0.5 to 1.6 hours in fast acetylators and 2 to 5 hours in slow acetylators. The plasma halflife may be prolonged to 4.3 hours in patients with impaired hepatic function or severe renal impairment. Plasma half life may also be prolonged in acute overdose. Metabolism: The major route of isoniazid metabolism is hepatic acetylation by N-acetyl transferase which produces acetylisoniazid. The rate of acetylation is genetically determined. Acetyisoniazid is further hydrolysed to isonicotinic acid and acetylhydrazine, both of which are excreted in the urine. Isonicotinic acid is conjugated with glycine. Acetylhydrazine is further metabolized to diacetylhydrazine and may be converted by the hepatic microsomal enzymes to the reactive metabolite (presumed to be hydrazine) which are thought responsible for isoniazid-induced hepatotoxicity. Elimination and excretion: Kidney: In adults with normal renal function, approximately 50 to 70% of a 5 mg/kg oral dose is excreted in urine within 24 hours as unchanged drug and as metabolites. The percentage of the different compounds excreted varies with the acetylator phenotype. Breast milk: 0.75 to 2.3% of the dose is excreted into breast milk in 24 hours. This corresponds to 6-20% of a usual therapeutic pediatric dose. Other routes: Small amounts of the drug are excreted in saliva, sputum and feces. Mode of action: Toxicodynamics: Tonic-clonic seizures and severe metabolic acidosis are the most common features in isoniazid overdose. Seizures: The precipitating mechanism of the seizures is not exactly known but it may be related to the isoniazid induced deficiency of pyridoxine. INH produces pharmacologic changes in pyridoxine metabolism. Increased renal excretion of pyridoxine by formation of isoniazid pyridoxine hydrazones. The hydrazones competitively inhibit pyridoxine kinase, the activating enzyme that converts pyridoxine to the physiologically active pyridoxal phosphate. Inactivation of the pyridoxal containing enzymes. The subsequent reduction in pyridoxine and pyridoxal phosphate inhibits the formation of the inhibitory neurotransmitter, gamma aminobutyric acid or GABA. This reduction in GABA levels may explain the seizures in patients with isoniazid poisoning. Metabolic acidosis: The metabolic acidosis may be related to: a lactic acidosis due to the seizures, a blockage in the conversion of lactate to pyruvate, an increased metabolism of fatty acids resulting from an impaired glucose metabolism with hyperglycemia and ketonuria. Neuropathy: Peripheral neuropathy secondary to chronic exposure is due to the deficiency of pyridoxine and pyridoxal phosphate. Hepatitis: Hepatitis is due to a toxic metabolite of monoacetyl hydrazine, which binds covalently to liver proteins. In some patients an allergic mechanism has also been proposed: acylation of hepatic macromolecules by acetyl hydrazine may lead to the release of antigenic macromolecules which induce the formation of antibodies directed against the liver. Pharmacodynamics: The exact mechanism of action of isoniazid is not known. Isoniazid may act by inhibition of mycolic acid synthesis and disruption of the cell wall in susceptible organisms. Since mycolic acids are unique to mycobacteria, this action explains the high degree of selectivity of the antimicrobial activity. Mutation conferring resistance may occur in susceptible microorganisms. There is a cross resistance between isoniazid, rifampicin and ethambutol. However the simultaneous use of two of these drugs markedly delays the emergence of resistant mutants either agent. Carcinogenicity: There is no evidence to support carcinogenic effects in humans. A recent study did not detect an increase in cancer deaths in a series of 338 women treated with INH for pulmonary tuberculosis. Several other studies fail to show a carcinogenic effect, including a study in which 25,000 patients followed up for 9 to 14 years and a study of 3,842 patients in the UK. Interactions: Several drugs may interact with INH: Drugs which interfere with INH pharmacokinetics: Aminosalicylic acid, procainamide, propranolol increase INH serum levels by reduction of the acetylation. Aluminium-containing antacids decrease the gastrointestinal absorption of the drug. Pyrazinamide decreases the serum levels of INH. Drugs which decrease serum levels when used with INH: Cyclosporine, enflurane, folic acid, ketoconazole, verapamil. Drugs which increase serum levels when used with INH: Carbamazepine, diazepam, dicoumarol, ethosuximide, phenytoin, primidone, theophylline. Other interactions: The concomitant administration of INH and the following drugs may produce: psychiatric responses: tricyclic antidepressants; hyperglycaemia: chlorpropamide; agitation or parkinsonian tremor: levodopa; hypotension: pethidine (meperidine); increased incidence of hepatotoxicity: rifampicin; hypertension, tachycardia, hyperthermia: monoamine oxidase inhibitors. Main adverse effects: Peripheral neuropathy and hepatotoxicity are the most frequently observed adverse effects of INH. Hepatotoxicity: Asymptomatic elevation of serum aspartate transferase (SGOT) is noted in 10-20 % of the patients. This increase is usually transient and the level returns to normal with continuing therapy. INH should be discontinued in patients with a transaminase level three times greater than normal. Hepatitis with jaundice may occur (0.5 %). In most cases, hepatitis occurs within the 3 months following the onset of the treatment. Some factors predisposing to INH hepatotoxicity include: age, alcohol, rapid acetylator status, concomitant administration of isoniazid and rifampicin. Peripheral neuropathies: Peripheral neuropathy is the most common side effect of INH. It is secondary to a pyridoxine deficiency. The predisposing factors are: alcohol, slow acetylator status, diabetes, malnutrition, pregnancy. Peripheral neuropathy is dose-related: it is uncommon at low doses and very frequent with high doses. Treatment and prophylaxis are based on administration of pyridoxine. Other adverse reactions: Hematologic: disseminated intravascular coagulation; granulocytosis, eosinophilia, anemia (hemolytic, aplastic, sideroblastic, megaloblastic), thrombocytopenia. Neurologic: peripheral neuropathy, hypersensitivity meningitis, dystonias, encephalopathy, seizures, cerebellar syndromes. Psychiatric: confusional states, transient memory impairment, delirium. Endocrine/metabolic: hyperglycemia, hypocalcemia, porphyria, gynecomastia. Gastrointestinal: abdominal pain, acute pancreatitis. Kidney: nephrotoxicity is a very rare complication, (1 case of acute renal insufficiency has been described). Ocular: optic neuropathy (especially when combined therapy with INH and ethambutol); optic atrophy Dermatologic: pellagra (due to a nicotinic acid deficiency), exfoliative dermatitis, Steven-Johnson syndrome; cutaneous reactions (2%), urticaria, angioneurotic oedema, morbilliform eruptions, purpura, acneiform eruptions, photosensitivity. Musculoskeletal: arthritis, arthralgias, systemic lupus erythematosis; antinuclear antibodies in the serum may appear, especially in slow acetylators, approximately five months after the onset of therapy.
+
+The liver metabolizes INH primarily by acetylation with N-acetyl transferase 2 (NAT2). Three metabolites have implications that correlate with the liver injury associated with the drug: acetyl hydrazine (AcHz), hydrazine (Hz), and a metabolite from the bioactivation of INH itself. Considerable variation is apparent in the acetylation rate and elimination half-life from individual to individual, which is not accounted for by dose and concentration. This appears to contribute to the risk of hepatotoxicity and the other adverse effects associated with the drug.
+
+Mild liver injury will occur in up to 20% of patients taking INH. Clinical manifestations of hepatotoxicity include fever, fatigue, nausea, and vomiting. However, most patients experiencing INH-induced liver injury are asymptomatic. Usually, the condition is detected only by measuring increased levels of ALT and AST, which may rise to as high as 5 times the normal limit. In “adaptation,” the hepatic markers will return to normal in most patients with continued drug administration. About 1% of patients will experience severe liver injury; INH therapy should cease immediately. Reintroducing INH in these cases is contraindicated as it can cause rapid symptom onset, and fatal hepatitis during INH treatment is associated with continued use after symptoms of hepatitis are present.
+
+INH-induced severe liver injury is generally associated with older patients and can be further exacerbated by concurrent treatment with rifampin, which induces CYP metabolism. Incidence is also higher in slow acetylators, which correlates with higher serum levels of INH and the AcHz metabolite. Additional risk factors include preexisting liver disease, a history of heavy alcohol use, and patients in the postpartum period. More recently identified risk factors include polymorphisms in glutathione S-transferase, CYP2E1, TNF-α, and others. Most patients recover entirely from INH hepatotoxicity following drug discontinuation, although complete regression takes weeks.
+
+INH doses above 30 mg/kg typically cause seizures, and doses exceeding 80 mg/kg can cause death. The most commonly reported adverse reactions to INH include seizures, coma, hyperthermia, and oliguria. Additionally, acute INH toxicity is associated with excess lactic acid produced during episodes of intense muscular rigidity.
+
+Treating INH overdose requires establishing a secure airway and prompt treatment for hypotension and seizures. Pyridoxine helps to terminate seizures and should be administered in a 1:1 ratio of grams of INH ingested. Pyridoxine should be supplemented with IV benzodiazepines as pyridoxine and benzodiazepines display pharmacological synergism. INH has a low volume of distribution and low plasma protein binding; hemodialysis may be considered in refractory cases.
+
+#### Hepatotoxicity
+
+Despite its limited use, isoniazid remains one of the most common causes of serious, idiosyncratic liver injury and is the single major cause of death from drug-induced liver injury in the United States and most countries of the world. Therapy with isoniazid is associated with transient serum aminotransferase elevations in 10% to 20% of patients, and levels rising above 5 times the upper limit of the normal range (ULN) in 3% to 5%. These rates vary by age and by whether isoniazid is given alone or combined with other antituberculosis agents. The enzyme elevations are usually asymptomatic and often resolve even with continuation of therapy without dose adjustment (Case 1 and 2).
+
+In addition, isoniazid also causes clinically apparent acute liver injury with jaundice, which arises in 0.5% to 1% and is fatal in 0.05 to 0.1% of recipients. Rates of hepatic injury vary greatly in the published literature. A major determinant of the variability is probably age. The rates of clinically apparent hepatitis due to isoniazid are estimated at 0.5% in patients 20 to 35 years of age, 1.5% in those 35 to 50 years of age, and 3% or higher in persons above the age of 50 years. Isoniazid hepatotoxicity is rare in children (but still occurs and can be fatal). Other risk factors are preexisting liver disease (hepatitis B or C), concurrent use of rifampin or pyrazinamide, and possibly alcoholism, black race and genetic factors. The typical time to onset of injury ranges from 2 weeks to 6 months, but can be as long as one year and as short as one week. The onset is usually insidious and resembles acute viral hepatitis with a prodromal period of nausea, anorexia, abdominal discomfort and fatigue, which is followed by dark urine and jaundice (Case 3 and 4). The pattern of liver enzyme elevations is typically hepatocellular with marked increases in ALT levels (>10 times ULN) and minimal increases in alkaline phosphatase values (usually
+
+#### Drug Induced Liver Injury
+
+Isoniazid
+
+vMost-DILI-concern
+
+8
+
+Box warning
+
+DOI:10.1016/j.drudis.2016.02.015
+
+isoniazid
+
+Nydrazid
+
+Antimycobacterials
+
+8
+
+most-DILI-concern
+
+Boxed Warning
+
+DOI:10.1016/j.drudis.2011.05.007
+
+isoniazid
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+#### Evidence for Carcinogenicity
+
+Inadequate evidence of carcinogenicity in humans. Limited evidence of carcinogenicity in animals. OVERALL EVALUATION: Group 3: The agent is not classifiable as to its carcinogenicity to humans.
+
+#### Carcinogen Classification
+
+Isonicotinic acid hydrazide (Isoniazid)
+
+Volume 4: (1974) Some Aromatic Amines, Hydrazine and Related Substances, N-Nitroso Compounds and Miscellaneous Alkylating Agents
+
+1987
+
+1987
+
+#### Health Effects
+
+Adverse reactions include rash, abnormal liver function tests, hepatitis, peripheral neuropathy, mild central nervous system (CNS) effects. In vivo, Isoniazid reacts with pyridoxal to form a hydrazone, and thus inhibits generation of pyridoxal phosphate. Isoniazid also combines with pyridoxal phosphate; high doses interfere with the coenzyme function of the latter.
+
+◉ Summary of Use during Lactation
+
+Because of the low levels of isoniazid in breastmilk and safe administration directly to infants, it is unlikely to cause adverse reactions in infants, but infants should be monitored for rare instances of jaundice. Giving the maternal once-daily dose before the infant's longest sleep period will decrease the dose the infant receives. The amount of isoniazid in milk is insufficient to treat tuberculosis in the breastfed infant. If breastfed infants are treated with isoniazid, they should also receive pyridoxine 1 mg/kg daily. The Centers for Disease Control and Prevention and other professional organizations state that breastfeeding should not be discouraged in women taking isoniazid.
+
+All nursing mothers who are taking isoniazid should take 25 mg of oral pyridoxine daily. A study of nursing African mothers with concurrent HIV and tuberculosis infections found that those receiving isoniazid had an increased risk of niacin deficiency (pellagra). The authors suggested that a multivitamin supplement might be advisable during isoniazid therapy in populations with undernutrition.
+
+◉ Effects in Breastfed Infants
+
+In one uncontrolled study, 6-beta-hydroxycortisol levels were measured in 10 male infants whose mothers had tuberculosis and took ethambutol 1 gram daily plus isoniazid 300 mg daily and the infants of mothers (apparently without tuberculosis) who took no chronic drug therapy. The infants of mothers taking the antituberculars had consistently lower 6-beta-hydroxycortisol levels on 8 occasions at 15-day intervals from 90 to 195 days of age, but these differences were statistically significant on days 120 and 195 only. The authors attributed the lower levels to inhibition of hepatic metabolism of cortisol to 6-beta-hydroxycortisol by the antitubercular drugs in milk. However, ethambutol is not known to inhibit drug metabolism, so if the effect occurs it is more likely caused by isoniazid.
+
+Isoniazid was used as part of multi-drug regimens to treat 2 pregnant women with multidrug-resistant tuberculosis during the second and third trimesters of pregnancy and postpartum. Their two infants were breastfed (extent and duration not stated). At age 3.9 and 4.6 years, the children were developing normally except for a mild speech delay in one.
+
+◉ Effects on Lactation and Breastmilk
+
+#### Exposure Routes
+
+The substance can be absorbed into the body by ingestion.
+
+#### Signs and Symptoms
+
+Sore throat. Cough. Nausea. Vomiting. Hallucinations. Tremor.
+
+Redness. Pain.
+
+Dizziness. Confusion. Nausea. Vomiting. Weakness. Convulsions. Unconsciousness.
+
+#### Adverse Effects
+
+Occupational hepatotoxin - Secondary hepatotoxins: the potential for toxic effect in the occupational setting is based on cases of poisoning by human ingestion or animal experimentation.
+
+Various adverse effects have been reported with INH use; most are transient and low-grade. Patients commonly experience gastrointestinal effects; some also report rash and pruritus. Peripheral neuropathy is also a commonly associated adverse event of INH therapy, although its incidence is less than 0.2%. The risk may increase in patients with diabetes, HIV, nutritional deficiency, renal failure, alcoholism, and in women who are pregnant or breastfeeding. The mechanism of INH-induced peripheral neuropathy appears to involve interference of INH metabolites with vitamin B6 (pyridoxine) metabolism, resulting in decreased amounts of biologically active B6. Thus, the treatment and prevention of peripheral neuropathy caused by INH is pyridoxine supplementation during treatment.
+
+INH is also a CYP450 inhibitor (2C19: moderate, 3A4: weak), potentially resulting in elevated serum concentrations of concurrent drugs such as phenytoin, carbamazepine, diazepam, and primidone. Slow acetylation may be at a higher risk for these drug-drug interactions.
+
+Drug-induced lupus erythematosus (DILE) has been reported in up to 1% of patients taking INH. Half of the patients in these cases present with fever and pleuritis, and 30% with pericarditis. Some experts think that slow acetylation poses an increased risk for the development of INH-induced lupus. Anti-histone antibodies are positive in most cases of drug-induced lupus. Patients on chronic hemodialysis are at increased risk of developing severe encephalopathy.
+
+Drug-Drug Interactions
+
+* INH is a CYP450 inhibitor, potentially resulting in elevated serum concentrations of drugs such as diazepam and primidone. Slow acetylators may be at a higher risk for these drug-drug interactions.
+
+* INH increases the plasma concentration of phenytoin. Therefore, to avoid phenytoin toxicity, phenytoin dose adjustment is advised.
+
+* Increased acetaminophen toxicity is reported with concurrent administration of INH. INH increases the metabolism of acetaminophen, resulting in a reduction of glutathione. INH is also a potent inducer of CYP2E1, forming toxic metabolites and subsequent hepatotoxicity.
+
+* INH inhibits the metabolism of carbamazepine, resulting in increased concentration and toxicity of carbamazepine. Therefore, the dose adjustment of carbamazepine is recommended.
+
+* Administration of INH with theophylline may cause increased plasma levels of theophylline. As theophylline has a narrow therapeutic index, therapeutic drug monitoring is recommended.
+
+* Intravesical bacillus Calmette–Guérin (BCG) vaccination is contraindicated with concurrent use of INH.
+
+#### Acute Effects
+
+#### Toxicity Data and Values
+
+Isoniazid
+
+7.0
+
+29.6
+
+5 mg/kg up to 300 mg daily in a single dose; or 15 mg/kg up to 900 mg/day, two or three times/week. (LDD calculated assuming 80 kg adult.)
+
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 300 mg/day, Lowest Therapeutic Dose (LTD): 3.8 mg/kg-day, and Screening Dose: 0.001 mg/kg-day.
+
+26-Mar-18
+
+##### Toxicity Data
+
+LD<sub>50</sub> 100 mg/kg (Human, oral).
+
+##### Non-Human Toxicity Values
+
+LD50 Mouse ip 100 mg/kg
+
+LD50 Rat oral 650 mg/kg
+
+##### Lethal Dose
+
+#### Interactions
+
+Concurrent use of prednisolone, and probably other related adrenocorticoids, with isoniazid may increase hepatic metabolism and/or excretion of isoniazid, leading to decreased plasma concentration and effectiveness of isoniazid, especially in patients who are rapid acetylators; isoniazid dosage adjustments may be required.
+
+Concurrent daily use of alcohol may result in increased incidence of isoniazid-induced hepatotoxicity and increased metabolism of isoniazid; dosage adjustments of isoniazid may be necessary; patients should be monitored closely for signs of hepatotoxicity and should be advised to restrict intake of alcoholic beverages.
+
+Chronic preoperative or perioperative use of isoniazid, a hepatic enzyme inhibitor, may decrease the plasma clearance and prolong the duration of action of alfentanil.
+
+Antacids may delay and decrease absorption and serum concentrations of orally administered isoniazid; concurrent use should be avoided, or patients should be advised to take oral isoniazid at least 1 hour before aluminum-containing antacids.
+
+For more Interactions (Complete) data for ISONIAZID (23 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+Emergency and supportive measures; 1. Maintain an open airway and assist ventilation if necessary. 2. Treat coma, seizures, and metabolic acidosis if they occur. Administer diazepam, 0.1-0.2 mg/kg IV, for treatment of seizures.
+
+Specific drugs and antidotes. Pyridoxine (vitamin B6) is specific antidote and usually terminates diazepam-resistant seizures and results in improved mental status. Administer at least 5 g IV if the amount of INH ingested is not know; if the amount is known, give an equivalent amount in grams of pyridoxine to grams of ingested INH. Concomitant treatment with diazepam may improve outcome. If no pyridoxine is available, high-dose diazepam (0.3-0.4 mg/kg) may be effective for status epilepticus. Pyridoxine treatment may also hasten the resolution of metabolic acidosis.
+
+Decontamination; 1. Prehospital. Administer activated charcoal if available. Do not induce vomiting because of the risk of rapid onset of coma and seizures. 2. Hospital. Administer activated charcoal. Consider gastric lavage for massive ingestions.
+
+Enhanced elimination; Forced diuresis and hemodialysis have been reported to be successful, but are unnecessary for most cases, because the half-life of INH is relatively short (1-5 hours, depending on acetylator status), and toxicity can usually be easily managed with pyridoxine and diazepam. Symptoms generally resolve over a course of 8-24 hours.
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Patients may be asymptomatic for 30 minutes to 2 hours after an acute overdose. Early symptoms include nausea and vomiting, dizziness, slurred speech, lethargy, disorientation, and hyperreflexia. Seizures usually occur within 1 to 3 hours after ingestion, and are often repetitive and refractory to usual anticonvulsants. Lactic acid accumulation produces an anion gap metabolic acidosis within a few hours, which is often severe and refractory to sodium bicarbonate. Hyperglycemia, glycosuria, and ketonuria have also been reported.
+
+/SIGNS AND SYMPTOMS/ Overdosage of isoniazid has produced nausea, vomiting, dizziness. slurred speech, blurred vision, and visual hallucinations (including bright colors and strange designs). Symptoms of overdosage usually occur within 30 minutes to 3 hours following ingestion of the drug. After marked overdosage, respiratory distress and CNS depression, progressing rapidly from stupor to coma, severe intractable seizures, metabolic acidosis, acetonuria, and hyperglycemia have occurred. If untreated or treated inadequately, isoniazid overdosage may be fatal. Isoniazid-induced seizures are thought to be associated with decreased gamma-aminobutyric acid (GABA) concentrations in the CNS, possibly resulting from inhibition by isoniazid of brain pyridoxal-5-phosphate activity.
+
+/CASE REPORTS/ Accidental or intentional isoniazid overdose is not uncommon. Two patients suffering from pulmonary tuberculosis ingested isoniazid (9 g and 12 g respectively) intentionally following acute personal stress. One patient presented with oliguria and coma whereas seizures were the dominant feature in the second case. Serum levels of isoniazid were high in both cases. Satisfactory clinical recovery followed after the administration of iv pyridoxine.
+
+/CASE REPORTS/ Two cases of acute isoniazid poisoning in patients who ingested 7.5 g and 5.0 g of isoniazid respectively, with the intention of committing suicide are presented. Both were admitted unconscious, with ventilatory insufficiency and convulsions. Hepatic dysfunction and peripheral neuropathy were notable complications.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ In rabbits isoniazid penetrates readily into the eye either following topical orsystemic administration but without notable toxic effect. Massive doses injected SC in rabbits have been shown to cause hemorrhage in the meninges at the base of the brain and in the region of the optic nerves, but no inflammatory or degenerative changes in the nerves themselves. Intrathecal injection of isoniazid in rabbits was more seriously damaging, and it is felt that the route of administration was a critical factor in causing optic neuritis in a series of patients who were treated by intrathecal administration of isoniazid for tuberculous meningitis.
+
+/LABORATORY ANIMALS: Subchronic or Prechronic Exposure/ The subacute effect of a low dose of isoniazid (10 mg/kg/day for 11 days) in phenobarbitone sodium pretreated rabbits (60 mg/kg/day for 4 days) on various lipid parameters in plasma, liver and adipose tissue was investigated. While treatment with phenobarbitone sodium or isoniazid alone did not alter the lipid levels in plasma and tissues, isoniazid treatment in phenobarbitone sodium pretreated rabbits elevated the levels of plasma total lipid and cholesterol. In adipose tissue there was a decrease in total lipid, triglyceride and cholesterol and an elevation in free fatty acid. In contrast, all these parameters were found to be elevated in the liver. It is proposed that the enhanced release of primary amine functional groups from isoniazid during microsomal induction by phenobarbitone sodium treatment caused increased deposition of lipids in the liver, which is presumably an outcome of enhanced breakdown and mobilization of lipids from the adipose tissue.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ ... CB/SE RATS /WERE GIVEN/ DAILY DOSES OF ABOUT 35 MG INH IN DRINKING WATER FOR 48 WEEKS. OF MALES, 1/49 DEVELOPED LIVER TUMOR AND 2/49 ... LUNG TUMORS. OF FEMALES, 11/40 HAD FIBROADENOMAS OF MAMMARY GLAND. NO ... TUMORS WERE FOUND IN ... CONTROLS ... KILLED AT 104 WEEKS.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ ... DD MICE /WERE INJECTED/ SC WITH 2 MG INH EVERY 2 DAYS FOR 18 WEEKS. INCIDENCE OF PULMONARY TUMORS (ADENOMAS) IN 15 ANIMALS SURVIVING 7 MON WAS 53% IN EXPTL GROUP AND 11% IN 9 CONTROL ANIMALS.
+
+For more Non-Human Toxicity Excerpts (Complete) data for ISONIAZID (13 total), please visit the HSDB record page.
+
+... ... Isonicotinic acid hydrazide (INH) was ... selected for immunotoxicity studies /using female B6C3F1 mice/. Female B6C3F1 mice ... were administered isonicotinic acid hydrazide daily for 14 days at doses of 25, 50 and 100 mg/kg by oral gavage. In some of the studies, an additional 150 mg/kg dose group was added to better characterize the dose-response relationship for the assay. ... Daily oral administration of isonicotinic acid hydrazide to female B6C3F1 mice for 14 days at 25, 50 and 100 mg/kg (and 150 mg/kg for a standard toxicity evaluation) did not affect body weight gain/loss nor was any organ gross pathology observed. There was a modest increase in liver and kidney weight in animals exposed to 150 mg/kg and a small, but significant, increase in spleen weight in the 100 mg/kg group only. Hematology was unremarkable. ... B cell and T cell numbers including T cell subsets were not altered by isonicotinic acid hydrazide. Serum titers of IgM anti-sRBC were decreased 33% in animals given 100 mg/kg isonicotinic acid hydrazide and the results of trend analysis were positive. isonicotinic acid hydrazide exposure for 14 days did not alter spleen IgM antibody-forming cell activity. The mixed leukocyte response was essentially normal. Cytotoxic T cell activity appeared to be stimulated at 25 and 50 mg/kg, but no effect was detected at 100 mg/kg. Natural killer cell activity remained normal at all isonicotinic acid hydrazide dose levels nor was the functional activity of the reticuloendothelial system affected. ... Isonicotinic acid hydrazide had essentially no effect in the B16F10 melanoma and Listeria monocytogenes host resistance assays. However, isonicotinic acid hydrazide at 100 mg/kg did tend to afford some protection in the Streptococcus pneumonia host resistance assay. Overall, at relatively high exposure levels, isonicotinic acid hydrazide may adversely affect the antibody cell response while stimulating cytotoxic T cell activity.
+
+... Isonicotinic acid hydrazide (INH) was ... selected for immunotoxicity studies /using female B6C3F1 mice/. There were no significant changes in body weights for any isonicotinic acid hydrazide-treated group compared to controls. However, trend analysis of body weight changes over weekly intervals as a function of exposure revealed a tendency toward a reduced rate of weight gain for days 8 through 22 of exposure. Slight hepatomegaly was observed at the highest dose level. The WBC count was reduced by about 25% in the low dose group only. Mean corpuscular hemaglobin (MCH) and mean corpuscular hemaglobin concentration (MCHC) increased slightly, but significantly, in the high dose group (150 mg/kg). SGPT levels were significantly decreased in two of the four dose groups. SGPT values for the low (25 mg/kg) dose group were decreased 20% compared to the vehicle controls. At the 150 mg/kg dose level, the decrease was 24%. Exposure to isonicotinic acid hydrazide decreased the albumin to globulin ratio 24% in the high dose group. ... The absolute number of TH cells was decreased by 35% at the low dose only, and the total number of T cells was increased by 17% at the 50 mg/kg exposure only when expressed as a percent value. All other cell assessments were unaffected. No significant effect of isonicotinic acid hydrazide exposure was evident when each exposure group was compared to controls. However, trend analysis indicated an impaired AFC response over the isonicotinic acid hydrazide dose range tested. Isonicotinic acid hydrazide significantly reduced serum anti-sRBC titer over the dose range tested even though the spleen AFC response was only marginally affected. Isonicotinic acid hydrazide was without effect on the MLR. A 44% increase in cytotoxic T cell activity was seen at the 50 mg/kg dose level, but only at an E:T ratio of 1.5:1. This effect appears to be spurious given an absence of effect under all other conditions. There was no effect of isonicotinic acid hydrazide on the vascular clearance rate as reflected in the lack of effect on the half-life of the radiolabled sheep erythrocytes, even though hepatic uptake was marginally decreased in the 100 mg/kg group when expressed as cpm/mg. Isonicotinic acid hydrazide exposure had no effect on NK cell activity. ... Isonicotinic acid hydrazide exposure had no effect on the outcome of the Streptococcus pneumoniae host resistance assay. In summary, the data derived from this study indicate a low order of toxicity for isonicotinic acid hydrazide. Isonicotinic acid hydrazide significantly impaired an antibody response to the antigen sRBC, as reflected in serum anti-sRBC titers. The AFC response to sRBC was also decreased as shown by trend analysis. All other immunological parameters assessed were essentially normal.
+
+### Ecological Information
+
+#### Milk Concentrations
+
+Hepatotoxic metabolite acetylisoniazid found in breast milk but no documented problems. Concentration in milk is equal that in plasma.
+
+#### Probable Routes of Human Exposure
+
+NIOSH (NOES Survey 1981-1983) has statistically estimated that 2,924 workers (1,480 of these are female) are potentially exposed to isoniazid in the US(1).

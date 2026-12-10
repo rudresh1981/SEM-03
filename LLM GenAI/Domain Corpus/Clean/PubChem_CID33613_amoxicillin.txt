@@ -1,0 +1,521 @@
+# Amoxicillin (PubChem CID 33613)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Amoxicillin alone is indicated to treat susceptible bacterial infections of the ear, nose, throat, genitourinary tract, skin, skin structure, and lower respiratory tract. Amoxicillin is given with calvulanic acid to treat acute bacterial sinusitis, community acquired pneumonia, lower respiratory tract infections, acute bacterial otitis media, skin and skin structure infections, and urinary tract infections. Amoxicillin is given with omeprazole in the treatment of _Helicobacter pylori_ (_H. pylori_) infection. Amoxicillin is used in combination with [vonoprazan] and [clarithromycin] as co-packaged triple therapy or in combination with [vonoprazan] as co-packaged dual therapy to treat _H. pylori_ infection in adults.
+
+FDA Label
+
+Amoxicillin is a widely utilized beta-lactam antimicrobial drug approved by the U.S. Food and Drug Administration (FDA) for use in the primary care setting. Amoxicillin is an aminopenicillin created by adding an extra amino group to penicillin to battle antibiotic resistance. The medication is effective against a wide range of gram-positive bacteria, offering additional coverage against some gram-negative organisms compared to penicillin. Amoxicillin's spectrum of activity includes coverage against Streptococcus species, with heightened efficacy against Listeria monocytogenes and Enterococcus spp. Furthermore, amoxicillin also demonstrates effectiveness against Haemophilus influenzae, select Escherichia coli strains, Actinomyces spp., Clostridium species, Salmonella spp., Shigella spp., and Corynebacteria spp.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anti-infective Agents; Antibacterial Agents; Penicillins
+
+Antiinfective Agents
+
+### WHO Essential Medicines
+
+Amoxicillin
+
+Amoxicillin
+
+Access group antibiotics
+
+Medicines for bacterial central nervous system infections
+
+(1) Oral - Liquid: 125 mg per 5 mL (as trihydrate) powder for oral liquid; 250 mg per 5 mL (as trihydrate) powder for oral liquid; (2) Parenteral - General injections - unspecified: 250 mg in vial (as sodium) powder for injection; 500 mg in vial (as sodium) powder for injection; 1 g in vial (as sodium) powder for injection; (3) Oral - Solid - dispersible tablet: 250 mg (scored) (as trihydrate); 500 mg (scored) (as trihydrate); (4) Oral - Solid - dosage form: 250 mg (as trihydrate); 500 mg (as trihydrate); (5) Oral - Solid - dosage form: 250 mg (as trihydrate); 500 mg (as trihydrate); 1 g (as trihydrate); (6) Oral - Liquid: 125 mg per 5 mL (anhydrous) powder for oral liquid; 250 mg per 5 mL (anhydrous) powder for oral liquid
+
+(1) Oral - Liquid: 125 mg per 5 mL (as trihydrate) powder for oral liquid; 250 mg per 5 mL (as trihydrate) powder for oral liquid; (2) Parenteral - General injections - unspecified: 250 mg in vial (as sodium) powder for injection; 500 mg in vial (as sodium) powder for injection; 1 g in vial (as sodium) powder for injection; (3) Oral - Solid - dispersible tablet: 250 mg (scored) (as trihydrate); 500 mg (scored) (as trihydrate); (4) Oral - Solid - dosage form: 250 mg (as trihydrate); 500 mg (as trihydrate)
+
+(1) Acute pharyngitis; (2) Periapical abscess without sinus; (3) Acute sinusitis; (4) Acute otitis media; (5) Chronic obstructive pulmonary disease with acute exacerbation; (6) Sepsis without septic shock [co-prescribed with gentamicin]; (7) Acute malnutrition in infants, children or adolescents (uncomplicated) [children]; (8) Acute malnutrition in infants, children or adolescents (complicated) [children]; (9) Bacterial pneumonia (Community-acquired pneumonia - mild to moderate); (10) Bacterial pneumonia (Community-acquired pneumonia - severe) [children]; (11) Bacterial meningitis; (12) Bacterial infection of unspecified site; (13) Infectious cystitis
+
+Bacterial meningitis
+
+### FDA Approved Drugs
+
+### FDA Orange Book
+
+### FDA National Drug Code Directory
+
+### FDA Green Book
+
+### Drug Labels
+
+Amoxicillin is an antibacterial prescription medicine approved by the U.S. Food and Drug Administration (FDA) for the treatment of certain bacterial infections, such as infections of the ear, nose and throat; genitourinary tract; skin; and respiratory tract (including pneumonia).
+
+Community-acquired pneumonia, a bacterial respiratory disease, can be an opportunistic infection (OI) of HIV.
+
+Antibacterial (Penicillin)
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Amoxicillin (Class: Other Substances, Added Date: 11-1999)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Anti-Bacterial Agents
+
+Infections of the Ear, Nose, and Throat: Amoxicillin capsules are indicated in the treatment of infections due to susceptible (ONLY beta-lactamase-negative) isolates of Streptococcus species. (alpha- and beta-hemolytic isolates only), Streptococcus pneumoniae, Staphylococcus spp., or Haemophilus influenzae. /Included in US product labeling/
+
+Infections of the Genitourinary Tract: Amoxicillin capsules are indicated in the treatment of infections due to susceptible (ONLY beta-lactamase-negative) isolates of Escherichia coli, Proteus mirabilis, or Enterococcus faecalis. /Included in US product labeling/
+
+Infections of the Skin and Skin Structure: Amoxicillin capsules are indicated in the treatment of infections due to susceptible (ONLY beta-lactamase-negative) isolates of Streptococcus spp. (alpha- and beta-hemolytic isolates only), Staphylococcus spp., or E. coli. /Included in US product labeling/
+
+For more Therapeutic Uses (Complete) data for AMOXICILLIN (17 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral
+
+### Drug Warnings
+
+Reproduction studies have been performed in mice and rats /and/ there was no evidence of harm to the fetus due to amoxicillin. There are, however, no adequate and well-controlled studies in pregnant women. Because animal reproduction studies are not always predictive of human response, amoxicillin should be used during pregnancy only if clearly needed.
+
+A high percentage of patients with mononucleosis who receive amoxicillin develop an erythematous skin rash. Thus amoxicillin should not be administered to patients with mononucleosis.
+
+Oral ampicillin is poorly absorbed during labor. It is not known whether use of amoxicillin in humans during labor or delivery has immediate or delayed adverse effects on the fetus, prolongs the duration of labor, or increases the likelihood of the necessity for an obstetrical intervention.
+
+Because amoxicillin is distributed into milk and may lead to sensitization of infants, the drug should be used with caution in nursing women. Because of its general safety in infants, the CDC states that amoxicillin is an option for anti-infective prophylaxis in breast-feeding women when Bacillus anthracis is known to be penicillin susceptible and there is no contraindication to maternal amoxicillin use.
+
+For more Drug Warnings (Complete) data for AMOXICILLIN (21 total), please visit the HSDB record page.
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Take with food.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Amoxicillin competitively inhibit penicillin binding proteins, leading to upregulation of autolytic enzymes and inhibition of cell wall synthesis. Amoxicillin has a long duration of action as it is usually given twice daily. Amoxicillin has a wide therapeutic range as mild overdoses are not associated with significant toxicity. Patients should be counselled regarding the risk of anaphylaxis, _Clostridium difficile_ infections, and bacterial resistance.
+
+### MeSH Pharmacological Classification
+
+### FDA Pharmacological Classification
+
+9EM05410Q9
+
+AMOXICILLIN ANHYDROUS
+
+Established Pharmacologic Class [EPC] - Penicillin-class Antibacterial
+
+Chemical Structure [CS] - Penicillins
+
+Amoxicillin anhydrous is a Penicillin-class Antibacterial.
+
+AMOXICILLIN
+
+Penicillins [CS]; Penicillin-class Antibacterial [EPC]
+
+AMOXICILLIN ORAL SUSP
+
+### ATC Code
+
+J01CA04
+
+J - Antiinfectives for systemic use
+
+J01 - Antibacterials for systemic use
+
+J01C - Beta-lactam antibacterials, penicillins
+
+J01CA - Penicillins with extended spectrum
+
+J01CA04 - Amoxicillin
+
+QG - Genito urinary system and sex hormones
+
+QG51 - Antiinfectives and antiseptics for intrauterine use
+
+QG51A - Antiinfectives and antiseptics for intrauterine use
+
+QG51AA - Antibacterials
+
+QG51AA03 - Amoxicillin
+
+QJ - Antiinfectives for systemic use
+
+QJ01 - Antibacterials for systemic use
+
+QJ01C - Beta-lactam antibacterials, penicillins
+
+QJ01CA - Penicillins with extended spectrum
+
+QJ01CA04 - Amoxicillin
+
+J01CA04
+
+Amoxicillin is approximately 60% bioavailable. A 250mg dose of oral amoxicillin reaches a Cmax 3.93±1.13mg/L with a Tmax 1.31±0.33h and an AUC of 27.29±4.72mg\*h/L. A 875mg dose of oral amoxicillin reaches a Cmax 11.21±3.42mg/L with a Tmax 1.52±0.40h and an AUC of 55.04±12.68mg\*h/L.
+
+125mg to 1g doses of amoxicillin are 70-78% eliminated in the urine after 6 hours.
+
+The central volume of distribution of amoxicillin is 27.7L.
+
+The mean clearance of amoxicillin is 21.3L/h.
+
+... A 48 year-old woman was admitted because of pneumococcal meningitis. After 4 days on high-dose amoxicillin (320 mg/kg/day), she developed acute oliguric renal failure and amoxicillin crystallization was documented by infrared spectrometry. The outcome was favorable after amoxicillin dosage tapering, together with one single hemodialysis session and further hydratation. Amoxicillin is mainly excreted in the urine in its unchanged form.
+
+Amoxicillin diffuses readily into most body tissues and fluids, with the exception of brain and spinal fluid, except when meninges are inflamed. In blood serum, amoxicillin is approximately 20% protein-bound. Following a 1 gram dose and utilizing a special skin window technique to determine levels of the antibiotic, it was noted that therapeutic levels were found in the interstitial fluid.
+
+Although presence of food in the GI tract reportedly results in lower and delayed peak serum concentrations of amoxicillin, the total amount of drug absorbed does not appear to be affected.
+
+Amoxicillin was studied in normal subjects after intravenous, oral, and intramuscular administration of 250-, 500-, and 1,000-mg doses. Serum drug levels were analyzed using a two-compartment open model, as well as area under the curve (AUC) and urinary recovery. The variations of these pharmacokinetic parameters were then examined using the three-way analysis of variance and linear regression equations. These results confirmed nearly complete oral absorption: AUC was 93% of intravenous absorption, and urinary recovery was 86%. The intramuscular administration of amoxicillin results in complete and reliable absorption with peak drug levels, AUCs, and urinary recovery equivalent to oral dosage. The absorption of lyophilized amoxicillin after intramuscular injection resulted in an AUC that was 92% of intravenous absorption and urinary recovery of 91%. The peak serum levels, time to peak, and other pharmacokinetic parameters for intramuscular injection were nearly identical to those for oral administration. Kinetics of both intramuscular and oral administration exhibited dose-dependent absorption (absorption rate constant, 1.3/hr for 250 mg and 0.7/hr for 1,000 mg). This resulted in relatively later and lower peak serum levels for increasing dose. Total absorption, however, showed no dose dependence, as indicated by urinary recovery and AUC, which changed by less than 10%.
+
+For more Absorption, Distribution and Excretion (Complete) data for AMOXICILLIN (10 total), please visit the HSDB record page.
+
+### Protein Binding
+
+Amoxicillin is 17% protein bound in serum.
+
+### Metabolism/Metabolites
+
+Incubation with human liver microsomes has lead to the detection of 7 metabolites. The M1 metabolite has undergone hydroxylation, M2 has undergone oxidative deamination, M3 to M5 have undergone oxidation of the aliphatic chain, M6 has undergone decarboxylation, and M7 has undergone glucuronidation.
+
+### Biological Half-Life
+
+The half life of amoxicillin is 61.3 minutes.
+
+### Mechanism of Action
+
+Amoxicillin competitively inhibits penicillin-binding protein 1 and other high molecular weight penicillin binding proteins. Penicillin bind proteins are responsible for glycosyltransferase and transpeptidase reactions that lead to cross-linking of D-alanine and D-aspartic acid in bacterial cell walls. Without the action of penicillin binding proteins, bacteria upregulate autolytic enzymes and are unable to build and repair the cell wall, leading to bacteriocidal action.
+
+The penicillins and their metabolites are potent immunogens because of their ability to combine with proteins and act as haptens for acute antibody-mediated reactions. The most frequent (about 95 percent) or "major" determinant of penicillin allergy is the penicilloyl determinant produced by opening the beta-lactam ring of the penicillin. This allows linkage of the penicillin to protein at the amide group. "Minor" determinants (less frequent) are the other metabolites formed, including native penicillin and penicilloic acids. /Penicillins/
+
+Amoxicillin is similar to penicillin in its bactericidal action against susceptible bacteria during the stage of active multiplication. It acts through the inhibition of cell wall biosynthesis that leads to the death of the bacteria.
+
+### Human Metabolite Information
+
+#### Cellular Locations
+
+Cytoplasm
+
+Membrane
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION AND USE: Amoxicillin is a semi-synthetic antibiotic related to penicillin. HUMAN EXPOSURE AND TOXICITY: Serious and occasionally fatal hypersensitivity (anaphylactic) reactions have been reported in patients on penicillin therapy including amoxicillin. Although anaphylaxis is more frequent following parenteral therapy, it has occurred in patients on oral penicillins. These reactions are more likely to occur in individuals with a history of penicillin hypersensitivity and/or a history of sensitivity to multiple allergens. There have been reports of individuals with a history of penicillin hypersensitivity who have experienced severe reactions when treated with cephalosporins. Before initiating therapy with amoxicillin, careful inquiry should be made regarding previous hypersensitivity reactions to penicillins, cephalosporins, or other allergens. If an allergic reaction occurs, amoxicillin should be discontinued and appropriate therapy instituted. There was no evidence of any association between use of these drugs and the incidence or type of congenital malformation. There was no association with use of these drugs and intrauterine growth retardation or perinatal death, but there was a significant difference in the rate of prematurity in the users (8.9%) compared with nonusers (6.5%). ANIMAL STUDIES: Reproduction studies have been performed in mice and rats at doses up to 2000 mg/kg. There was no evidence of harm to the fetus due to amoxicillin. However, 100 ug/mL amoxicillin altered rat renal development in vitro. Prolonged use of amoxicillin might have a negative effect on bone formation around implants. Studies to detect mutagenic potential of amoxicillin alone have not been conducted; however, the following information is available from tests on a 4:1 mixture of amoxicillin and potassium clavulanate. Amoxicillin and potassium clavulanate was non-mutagenic in the Ames bacterial mutation assay, and the yeast gene conversion assay. Amoxicillin and potassium clavulanate was weakly positive in the mouse lymphoma assay. Amoxicillin and potassium clavulanate was negative in the mouse micronucleus test and in the dominant lethal assay in mice.
+
+A prospective study of 51 pediatric patients at a poison control center suggested that amoxicillin overdoses of less than 250 mg/kg are not associated with significant clinical symptoms, as per the FDA product labeling.
+
+Signs and Symptoms of Overdose
+
+* Interstitial nephritis leading to oliguric renal failure has been reported in a small number of patients following overdosage with amoxicillin.
+
+* Crystalluria leading to renal failure has been reported in both adult and pediatric patients following amoxicillin overdosage.
+
+Management of Overdose
+
+* In case of amoxicillin overdose, clinicians should discontinue amoxicillin therapy and provide supportive care to patients.
+
+* Clinicians should maintain the patient's airway, breathing, and circulation.
+
+* Healthcare providers should ensure the patient maintains adequate fluid intake to mitigate the risk of amoxicillin crystalluria.
+
+* Renal impairment appears to be reversible with the cessation of drug administration.
+
+* Amoxicillin may be removed from circulation by hemodialysis.
+
+* Individuals should contact a poison control center at 1-800-222-1222 for updated information about an amoxicillin overdose.
+
+#### Hepatotoxicity
+
+Rare instances of idiosyncratic liver injury have been reported in persons receiving the aminopenicillins including amoxicillin. Cases are characterized by a short latency period of a few days to as long as two weeks. The onset of liver injury can occur after the antibiotic is stopped. The serum enzyme pattern associated with aminopenicillin liver injury has included a hepatocellular pattern with marked elevations in ALT and AST, and minimal elevations in alkaline phosphatase and rapid recovery after withdrawal. In addition, cholestatic forms of hepatic injury with marked alkaline phosphatase elevations (as also seen with penicillin-induced liver injury) have also been described, some of which have been associated with prolonged cholestasis (Case 1). The onset of hepatic injury may be accompanied by signs or symptoms of hypersensitivity such as eosinophilia, rash and arthralgias, and in some cases is accompanied by toxic epidermal necrolysis or Stevens Johnson syndrome.
+
+Much more common than liver injury from amoxicillin alone is the typically cholestatic hepatitis that occurs after treatment with the combination of amoxicillin and clavulanate. Indeed, this combination is currently the most common cause of idiosyncratic acute liver injury in the United States, Europe and Australia. The injury, however, is usually attributed to the clavulanate rather than amoxicillin. The clinical features are similar but perhaps not completely the same. In cases of liver injury seeming due to amoxicillin, an extra effort should be made to make sure that it was not amoxicillin-clavulanate [Augmentin] that was taken.
+
+Likelihood score: B (highly likely but rare cause of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+Amoxicillin
+
+vLess-DILI-concern
+
+5
+
+Adverse reactions
+
+DOI:10.1016/j.drudis.2016.02.015
+
+amoxicillin
+
+DisperMox®
+
+Antibacterials
+
+3
+
+less-DILI-concern drugs
+
+Warnings and Precautions
+
+DOI:10.1016/j.drudis.2011.05.007
+
+amoxicillin
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+◉ Summary of Use during Lactation
+
+Amoxicillin produces low levels in milk that are not expected to cause adverse effects in breastfed infants. Occasionally, rash and disruption of the infant's gastrointestinal flora, resulting in diarrhea or thrush, have been reported, but these effects have not been adequately evaluated. Amoxicillin is acceptable in nursing mothers. Amoxicillin powder for suspension reconstituted with breastmilk is absorbed as well as the powder reconstituted with water.
+
+◉ Effects in Breastfed Infants
+
+In a telephone follow-up study, 25 nursing mothers reported taking amoxicillin (dosage unspecified). Three mothers reported diarrhea in their infants. No rashes or candidiasis were reported among the exposed infants.
+
+In contrast, a small, controlled, prospective study had mothers monitor their infants for signs of adverse effects (furring of the tongue, feeding difficulties, changes in stool frequency and consistency, diaper rash, and skin rash). Weight change and the development of jaundice were also recorded. No statistical differences in these parameters were found between the infants of the control mothers and those of mothers taking the related antibiotics, ampicillin or ampicillin-clavulanate.
+
+A prospective, controlled study asked mothers who called an information service about adverse reactions experienced by their breastfed infants. Of 40 infants exposed to amoxicillin in breastmilk, 2 developed diarrhea and 1 developed a rash.
+
+A study compared the breastfed infants of mothers taking amoxicillin to those taking a macrolide antibiotic. Adverse reactions occurred in 8.3% of the infants exposed to amoxicillin, which was similar to the rate in macrolide-exposed infants. Reactions included rash and somnolence.
+
+A 2-month-old infant was breastfed since birth. His mother had taken many medications during pregnancy, but she did not recall their identity. She developed mastitis and was treated with amoxicillin/clavulanic acid 1 gram orally every 12 hours and gentamicin 160 mg intramuscularly once daily. The infant was breastfed for 10 minutes starting 15 minutes after the first dose of both drugs. About 20 minutes later, the infant developed a generalized urticaria which disappeared after 30 minutes. A few hours later, the infant breastfed again and the urticaria reappeared after 15 minutes and disappeared after an hour. After switching to formula feeding and no further infant exposure to penicillins, the reaction did not reappear with follow-up to 16 months of age. The adverse reaction was probably caused by the antibiotics in breastmilk. The drug that caused the reaction cannot be determined, but it was most likely the amoxicillin/clavulanic acid.
+
+A mother was taking amoxicillin, and acetaminophen plus codeine. She reported that her 11-month-old infant breastfed (extent not known) experienced diarrhea. The reaction was rated as possible or probable, but mild.
+
+A study of 25 breastfeeding mothers who had been taking amoxicillin for at least 2 days, with infants older than 4 weeks had 75 milk samples collected at multiple time points following amoxicillin administration. No adverse effects were reported in infants.
+
+◉ Effects on Lactation and Breastmilk
+
+A study of 25 breastfeeding mothers who had been taking amoxicillin for at least 2 days, with infants older than 4 weeks had 75 milk samples collected at multiple time points following amoxicillin administration. No impact was reported on maternal milk supply.
+
+#### Adverse Effects
+
+Common Adverse Drug Reactions
+
+Although generally well-tolerated, amoxicillin may lead to common gastrointestinal symptoms, including nausea, vomiting, and diarrhea. Additional adverse drug reactions associated with amoxicillin are listed below.
+
+Superinfections: Mucocutaneous candidiasis and Clostridium difficile–associated diarrhea (CDAD) are potential adverse effects of amoxicillin. Notably, individuals taking amoxicillin may experience less diarrhea than those taking ampicillin due to better absorption in the gut.
+
+Nephrotoxicity: Amoxicillin may cause crystalluria and interstitial nephritis.
+
+Hypersensitivity reactions: Amoxicillin has the potential to cause hypersensitivity reactions categorized as type I, II, III, or IV. Differentiating between a type-I and type-IV reaction is crucial due to varying danger levels. A type-I hypersensitivity reaction involves an IgE-mediated response in sensitized patients, inducing widespread histamine release, resulting in an urticarial-like pruritic rash or severe anaphylaxis. In contrast, a type-IV hypersensitivity reaction is not mediated by histamine release and typically presents as a more papular or morbilliform rash, often without itching. Notably, almost all patients receiving amoxicillin inadvertently for infectious mononucleosis may develop a maculopapular rash attributed to a type IV–mediated hypersensitivity reaction. Notably, reactions of this type are not associated with anaphylaxis.
+
+Hepatotoxicity: Cases of idiosyncratic liver injury have been reported in individuals receiving amoxicillin. The associated serum enzyme pattern reveals a hepatocellular pattern characterized by significant elevations in aspartate transaminase (AST) and alanine transaminase (ALT), with minimal increases in alkaline phosphatase. Most patients experience rapid recovery upon withdrawal of amoxicillin. The cause of liver injury associated with amoxicillin use is attributed to hypersensitivity. Although rare, cases of acute liver failure and vanishing bile duct syndrome have been reported. Corticosteroids are often used to treat allergic reactions caused by penicillin-related immunoallergic hepatitis, which is a rare cause of clinically apparent liver injury, with a likelihood score of B.
+
+Postmarketing Adverse Drug Reactions
+
+Gastrointestinal: Gastrointestinal effects may include black hairy tongue, pseudomembranous colitis, and hemorrhagic colitis.
+
+Neurological: Neurological effects may encompass reversible hyperactivity, agitation, anxiety, insomnia, confusion, convulsions, and aseptic meningitis.
+
+Hematological: Hematological effects may include hemolytic anemia, thrombocytopenia, thrombocytopenic purpura, eosinophilia, leukopenia, and neutropenia.
+
+Dermatological: Dermatological effects may manifest as serum sickness-like reactions, erythematous maculopapular rashes, exfoliative dermatitis, toxic epidermal necrolysis, and hypersensitivity vasculitis.
+
+Drug-Drug Interactions
+
+* Concomitant use of probenecid diminishes the renal tubular secretion of amoxicillin, leading to increased and prolonged amoxicillin blood levels.
+
+* Amoxicillin can induce abnormal prolongation of prothrombin time (increased INR) in patients taking oral anticoagulants, requiring meticulous monitoring and potential dosage adjustments for anticoagulation.
+
+* Concurrent administration of amoxicillin and allopurinol increases the incidence of rashes compared to amoxicillin alone.
+
+* Amoxicillin may alter intestinal flora, leading to reduced estrogen reabsorption and potentially diminishing the efficacy of combined oral estrogen or progesterone contraceptives.
+
+* Chloramphenicol, macrolides, sulfonamides, and tetracyclines can interfere with the bactericidal effects of penicillin, although the clinical significance of this interaction is not extensively documented. In general, clinicians are advised to avoid combining bacteriostatic and bactericidal drugs.
+
+* Intravesical BCG therapy should not be administered concomitantly with antibiotics, including amoxicillin, to mitigate the potential risk of interference with the clinical response to intravesical BCG.
+
+Drug-Laboratory Test Interactions
+
+High urine concentrations of amoxicillin can cause false-positive reactions in urine glucose tests using certain detection methods. Clinicians should consider using alternative enzymatic glucose oxidase-based tests.
+
+#### Acute Effects
+
+#### Toxicity Data and Values
+
+##### Acceptable Daily Intakes
+
+Amoxicillin
+
+17.5
+
+74.0
+
+Usual adult dose for most infections is 500 mg every 12 hours or 250 mg every 8 hours.
+
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 750 mg/day, Lowest Therapeutic Dose (LTD): 9.4 mg/kg-day, and Screening Dose: 0.003 mg/kg-day.
+
+19-May-08
+
+##### Lethal Dose
+
+##### Reference and Risk Values
+
+#### Interactions
+
+Amoxicillin may affect the gut flora, leading to lower estrogen reabsorption and reduced efficacy of combined oral estrogen/progesterone contraceptives.
+
+Concomitant use of penicillins (e.g., amoxicillin, carbenicillin) may decrease renal clearance of methotrexate, presumably by inhibiting renal tubular secretion of the drug. Increased serum concentrations of methotrexate, resulting in GI or hematologic toxicity, have been reported in patients receiving concomitant administration of low- or high-dose methotrexate therapy with penicillins. Patients receiving methotrexate and penicillins concomitantly should be monitored carefully.
+
+Chloramphenicol, macrolides, sulfonamides, and tetracyclines may interfere with the bactericidal effects of penicillin. This has been demonstrated in vitro; however, the clinical significance of this interaction is not well documented.
+
+Probenecid decreases the renal tubular secretion of amoxicillin. Concurrent use of amoxicillin and probenecid may result in increased and prolonged blood levels of amoxicillin.
+
+For more Interactions (Complete) data for AMOXICILLIN (7 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+Emergency and supportive measures: 1. Maintain an open airway and assist ventilation if necessary. 2. Treat coma, seizures, hypotension, anaphylaxis, and hemolysis if they occur. 3. Replace fluid losses resulting from gastroenteritis with IV crystalloids. 4. Maintain steady urine flow with fluids to alleviate crystalluria from overdoses of sulfonamides, ampicillin, or amoxicillin. /Antibacterial agents/
+
+For more Antidote and Emergency Treatment (Complete) data for AMOXICILLIN (6 total), please visit the HSDB record page.
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Serious and occasionally fatal hypersensitivity (anaphylactic) reactions have been reported in patients on penicillin therapy including amoxicillin. Although anaphylaxis is more frequent following parenteral therapy, it has occurred in patients on oral penicillins. These reactions are more likely to occur in individuals with a history of penicillin hypersensitivity and/or a history of sensitivity to multiple allergens. There have been reports of individuals with a history of penicillin hypersensitivity who have experienced severe reactions when treated with cephalosporins. Before initiating therapy with amoxicillin, careful inquiry should be made regarding previous hypersensitivity reactions to penicillins, cephalosporins, or other allergens. If an allergic reaction occurs, amoxicillin should be discontinued and appropriate therapy instituted.
+
+/SIGNS AND SYMPTOMS/ Clostridium difficile associated diarrhea (CDAD) has been reported with use of nearly all antibacterial agents, including amoxicillin, and may range in severity from mild diarrhea to fatal colitis. Treatment with antibacterial agents alters the normal flora of the colon leading to overgrowth of C. difficile. C. difficile produces toxins A and B which contribute to the development of CDAD. Hypertoxin-producing strains of C. difficile cause increased morbidity and mortality, as these infections can be refractory to antimicrobial therapy and may require colectomy. CDAD must be considered in all patients who present with diarrhea following antibacterial use. Careful medical history is necessary since CDAD has been reported to occur over 2 months after the administration of antibacterial agents. If CDAD is suspected or confirmed, ongoing antibiotic use not directed against C. difficile may need to be discontinued. Appropriate fluid and electrolyte management, protein supplementation, antibiotic treatment of C. difficile, and surgical evaluation should be instituted as clinically indicated.
+
+/CASE REPORTS/ ... A 48 year-old woman was admitted because of pneumococcal meningitis. After 4 days on high-dose amoxicillin (320 mg/kg/day), she developed acute oliguric renal failure and amoxicillin crystallization was documented by infrared spectrometry. The outcome was favorable after amoxicillin dosage tapering, together with one single hemodialysis session and further hydratation. Amoxicillin is mainly excreted in the urine in its unchanged form.
+
+/CASE REPORTS/ ...a newborn, born at gestational age of 29 weeks, who died at 11 days of life with hypoxic-ischaemic cerebral injuries as a consequence of maternal anaphylaxis following the administration of amoxicillin in the community setting.
+
+For more Human Toxicity Excerpts (Complete) data for AMOXICILLIN (12 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ The purpose of this study was to investigate the effect of amoxicillin on rat incisor odontogenesis. Male Wistar rats weighing approximately 100 g were given a single intraperitoneal injection of 3.0 g/kg body weight amoxicillin. One week after injection, the rats were fixed, and the lower incisors were demineralized and prepared into paraffin sections for light microscopy (LM) and immunohistochemistry. Undemineralized samples were embedded in resin and ground for processing for contact microradiography (CMR) and scanning electron microscopy (SEM). Serum calcium, phosphate, and magnesium concentrations were measured. At 1 week after amoxicillin administration, LM, CMR, and SEM revealed a clear increase in the area of interglobular dentin, representing disruption of mineralization by odontoblasts. Immunohistochemistry demonstrated moderate levels of the small integrin-binding ligand N-linked glycoprotein family dentin matrix protein 1 in large areas of interglobular dentin. On the other hand, no morphological alteration or hypomineralization was observed in the enamel. Serum calcium values showed no significant differences between the control and experimental rats during the experimental period although both serum phosphate and magnesium levels increased at day 1 after amoxicillin injection.
+
+/LABORATORY ANIMALS: Acute Exposure/ The objective of this study was to evaluate the influence of 4 different amoxicillin administration protocols on osseointegration of dental implants. Thirty-five Wistar rats received an implant in the right tibia and were divided into 5 groups (n = 7): the control group (G1), a group that received a single dose of amoxicillin suspension (40 mg/kg) hour before surgery (G2), a group that received amoxicillin suspension 1 hour before surgery and a 10-mg/kg dose every 12 hours for 3 days (G3), a group that received amoxicillin suspension 1 hour before surgery and a 10-mg/kg dose every 12 hours for 5 days (G4), and a group that received amoxicillin suspension 1 hour before surgery and a 10-mg/kg dose every 12 hours for 7 days (G5). The animals were sacrificed by anesthesia overdose 28 days after implant placement. The samples were retrieved for bone-to-implant contact (BIC) and bone area fraction occupancy (BAFO) analyses. BIC analysis indicated 3 different statistical groups: G1 plus G2, G3, and G4 plus G5. There was no statistical difference between G1 and G2 or between G4 and G5. G3 presented lower values, with statistical difference for G1 plus G2 and G4 plus G5. Also, a statistical difference was found between G1 plus G2 and G4 plus G5. For BAFO evaluation, no statistical difference was found for the experimental groups. The results of this study suggest that prolonged use of amoxicillin might have a negative effect on bone formation around implants.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ beta-Lactam antibiotics are widely used because of their lack of toxicity in humans. However, during pregnancy, exposure of the fetus is likely to occur because beta-lactam antibiotics cross the placenta. The potential adverse effects of two penicillins (ampicillin, amoxicillin) and of one cephalosporin (ceftriaxone) were examined in rat kidney development. Two experimental approaches were used: metanephros organ cultures to analyze the direct effect of the drug and maternal treatment to assess the consequences of in utero exposure. For in vitro experiments, metanephroi were removed from 14-d-old fetuses and grown with or without the antibiotic at a concentration ranging from 10 to 1000 ug/mL for 6 d. For in vivo experiments, pregnant rats were treated with penicillin at 100 mg/kg per d for 5 d, a period overlapping early renal organogenesis. Both penicillins alter renal development in vitro in a dose-dependent manner, from a dose of 10 ug/mL for ampicillin and 100 ug/mL for amoxicillin. In young animals exposed to penicillins in utero, a mild oligonephronia was present and cystic tubule dilation was observed in newborn and in young animals as well. Ceftriaxone weakly impairs in vitro nephrogenesis except at the dose of 1000 ug/mL that blocks kidney development completely. No effect on nephron ontogeny was observed following in utero exposure, but an interstitial inflammation was present in the medulla of 2-wk-old rats. In conclusion, these data show that beta-lactams, at therapeutic doses, are harmful to fetal rat kidneys.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Reproduction studies have been performed in mice and rats at doses up to 2000 mg/kg (3 and 6 times the 3 g human dose, based on body surface area). There was no evidence of harm to the fetus due to amoxicillin.
+
+For more Non-Human Toxicity Excerpts (Complete) data for AMOXICILLIN (7 total), please visit the HSDB record page.
+
+#### Ongoing Test Status
+
+EPA has released the Interactive Chemical Safety for Sustainability (iCSS) Dashboard. The iCSS Dashboard provides an interactive tool to explore rapid, automated (or in vitro high-throughput) chemical screening data generated by the Toxicity Forecaster (ToxCast) project and the federal Toxicity Testing in the 21st century (Tox21) collaboration. /The title compound was tested by ToxCast and/or Tox21 assays/[USEPA; ICSS Dashboard Application; Available from, as of October 28, 2016: http://actor.epa.gov/dashboard/]
+
+#### Populations at Special Risk
+
+Because of incompletely developed renal function in neonates and young infants, the elimination of amoxicillin may be delayed. Dosing of amoxicillin should be modified in pediatric patients 12 weeks or younger (</= 3 months).
+
+An analysis of clinical studies of amoxicillin was conducted to determine whether subjects aged 65 and over respond differently from younger subjects. These analyses have not identified differences in responses between the elderly and younger patients, but a greater sensitivity of some older individuals cannot be ruled out. This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
+
+Individuals with phenylketonuria (i.e., homozygous genetic deficiency of phenylalanine hydroxylase) and other individuals who must restrict their intake of phenylalanine should be warned that the amoxicillin 200- and 400-mg chewable tablets contain aspartame which is metabolized in the GI tract to provide 1.82 or 3.64 mg of phenylalanine, respectively, following oral administration. Amoxicillin powder for oral suspension does not contain aspartame. Renal, hepatic, and hematologic systems should be evaluated periodically during prolonged therapy with amoxicillin.
+
+Prior studies have suggested an increased risk of oral clefts after exposure to amoxicillin in early pregnancy, but findings have been inconsistent. Among participants in the Slone Epidemiology Center Birth Defects Study from 1994 to 2008, we identified 877 infants with cleft lip with/without cleft palate and 471 with cleft palate alone. Controls included 6952 nonmalformed infants. Mothers were interviewed about demographic, reproductive and medical factors, and details of medication use. We estimated odds ratios (ORs) and 95% confidence intervals (CIs) associated with use of amoxicillin in the first trimester using conditional logistic regression and adjusting for known risk factors for oral clefts, as well as for infections, fever, and concomitant treatments. In the control group, 2.1% of women had used amoxicillin in the first trimester. Maternal use of amoxicillin was associated with an increased risk of cleft lip with/without cleft palate (adjusted OR = 2.0 [95% confidence interval = 1.0-4.1]), with an OR of 4.3 (1.4-13.0) for third-gestational-month use. Risks were not elevated for use of other penicillins or cephalosporins. For cleft palate, the OR for first-trimester amoxicillin was 1.0 (0.4-2.3) with an OR of 7.1 (1.4-36) for third-gestational month use. Amoxicillin use in early pregnancy may be associated with an increased risk of oral clefts.
+
+### Ecological Information
+
+#### Ecotoxicity Values
+
+EC50; Species: Microcystis aeruginosa (Blue-Green Algae) exponential growth phase, nonaxenic, 2X10+6 cells/mL; Conditions: freshwater, static, 21 °C, pH 7.9; Concentration: 3.7 ug/L for 7 days; Effect: population, increased chlorophyll A concentration />99.9% purity/
+
+EC50; Species: Anabaena sp. (Blue-Green Algae) PCC 7120, strain CPB4337; Conditions: freshwater, static, 28 °C; Concentration: 56300 ug/L for 72 hr; Effect: population, decreased population growth rate /> or =90% purity/
+
+EC50; Species: Pseudokirchneriella subcapitata (Green Algae); Conditions: freshwater, static, 22 °C; Concentration: >1500000 ug/L for 72 hr; Effect: population, decreased population growth rate /> or =90% purity/
+
+EC50; Species: Danio rerio (Zebra Danio) embryo, newly fertilized eggs; Conditions: freshwater, static, 27 °C, pH 7.5; Concentration: 132400 ug/L for 48 hr; Effect: increased hatch mortality /formulation/
+
+For more Ecotoxicity Values (Complete) data for AMOXICILLIN (11 total), please visit the HSDB record page.
+
+#### Ecotoxicity Excerpts
+
+/AQUATIC SPECIES/ Amoxicillin (AMX) is one of the most commonly prescribed antibiotics around the world due to its broad-spectrum activity against different bacterial strains as well as its use as a growth promoter in animal husbandry. Although residues of this antibacterial agent have been found in water bodies in diverse countries, there is not enough information on its potential toxicity to aquatic organisms such as the common carp Cyprinus carpio. This study aimed to evaluate AMX-induced oxidative stress in brain, gill, liver and kidney of C. carpio. Carp were exposed to three different concentrations of AMX (10 ng/L, 10 ug/L, 10 mg/L) for 12, 24, 48, 72, and 96 hr, and the following biomarkers were evaluated: lipid peroxidation (LPX), hydroperoxide content (HPC), protein carbonyl content (PCC) and activity of the antioxidant enzymes superoxide dismutase (SOD), catalase (CAT), and glutathione peroxidase (GPx). Amoxicillin and its main degradation product amoxicilloic acid (AMA) were determined by high performance liquid chromatography coupled with electrochemical detection and UV detection (HPLC-EC-UV). Significant increases in LPX, HPC, and PCC (P<0.05) were found in all study organs, particularly kidney, as well as significant changes in antioxidant enzymes activity. Amoxicilloic acid in water is concluded to induce oxidative stress in C. carpio, this damage being highest in kidney. The biomarkers used are effective for the assessment of the environmental impact of this agent on aquatic species.[Elizalde-Velazquez A et al; Environ Toxicol
+
+/AQUATIC SPECIES/ Antibiotics have been widely used in human and veterinary medicine to treat or prevent diseases. Residues of antibiotics have been found in aquatic environments, but their effects on fish have been not properly investigated. This work aimed to assess the sub-lethal effects of oxytetracycline and amoxicillin on zebrafish development and biomarkers. Embryos and adults were exposed during 96 hr to amoxicillin and oxytetracycline following OECD guidelines. Tissues of adults and pools of embryos were used for catalase, glutathione-S-transferases and lactate dehydrogenase determinations. Amoxicillin caused premature hatching (48 hr-EC50=132.4 mg/L) whereas oxytetracycline cause delayed hatching of embryos (72 hr-EC50=127.6 mg/L). Moreover, both antibiotics inhibited catalase and induced glutathione-S-transferases in zebrafish adults. However, only oxytetracycline induced lactate dehydrogenase. Short-term effects of antibiotics were observed at high doses (mg/l) indicating that physiological impairment in fish populations is unlike to occur. However, effects of chronic exposures to low doses of ABs must be investigated.
+
+/AQUATIC SPECIES/ Pharmaceuticals are found in the aquatic environment but their potential effects on non-target species like fish remain unknown. This in vitro study is a first approach in the toxicity assessment of human drugs on fish. Nine pharmaceuticals were tested on two fish hepatocyte models: primary cultures of rainbow trout hepatocytes (PRTH) and PLHC-1 fish cell line. Cell viability, interaction with cytochrome P450 1A (CYP1A) enzyme and oxidative stress were assessed by using 3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyltetrasodium bromide tetrazolium (MTT), 7-ethoxyresorufin-o-deethylase (EROD) and dichlorofluorescein (DCFH-DA) assays, respectively. The tested drugs were clofibrate (CF), fenofibrate (FF), carbamazepine (CBZ), fluoxetine (FX), diclofenac (DiCF), propranolol (POH), sulfamethoxazole (SFX), amoxicillin (AMX) and gadolinium chloride (GdCl(3)). All substances were cytotoxic, except AMX at concentration up to 500 uM. The calculated MTT EC(50) values ranged from 2 uM (CF) to 651 uM (CBZ) in PLHC-1, and from 53 uM (FF) to 962 uM (GdCl(3)) in PRTH. CF, FF, and FX were the most cytotoxic drugs and induced oxidative stress before being cytotoxic. Compared to hepatocytes from human and dog, fish hepatocytes seemed to be more susceptible to the peroxisome proliferators (PPs) CF and FF. In PLHC-1 cells none of the tested drugs induced the EROD activity whereas POH appeared as a weak EROD inducer in PRTH. Moreover, in PRTH, SFX, DiCF, CBZ and to a lesser extend, FF and CF inhibited the basal EROD activity at clearly sublethal concentrations which may be of concern at the biological and chemical levels in a multipollution context.
+
+/AQUATIC SPECIES/ In aquaculture, disinfection of facilities, prevention of fish diseases, and stimulation of fish growth are priority goals and the most important sources of toxic substances to the environment, together with excretory products from fish. In the present study, embryos of two species of sea urchin (Paracentrotus lividus and Arbacia lixula) were exposed to serial dilutions of six antibiotics (amoxicillin (AMOX), ampicillin, flumequine (FLU), oxytetracycline (OTC), streptomycin (ST), and sulfadiazine [SFD]) and two disinfectants (sodium hypochlorite (NaClO) and formaldehyde [CH(2)O]). Alterations in larval development were studied, and the effective concentrations (ECs) were calculated to evaluate the toxicity of the substances. Both species showed similar sensitivities to all substances tested. Disinfectants (EC(50) = 1.78 and 1.79 mg/L for CH(2)O; EC(50) = 10.15 and 11.1 mg/L for NaClO) were found to be more toxic than antibiotics. AMOX, OTC, and ST caused <20% of alterations, even at the highest concentrations tested. FLU was the most toxic to P. lividus (EC(50) = 31.0 mg/L) and SFD to A. lixula (EC(50) = 12.7 mg/L). The sea urchin bioassay should be considered within toxicity assessment-monitoring plans because of the sensitivity of larvae to disinfectants.
+
+Amoxicillin's production and administration as an antibiotic may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 4.7X10-17 mm Hg at 25 °C indicates amoxicillin will exist solely in the particulate phase in the atmosphere. Particulate-phase amoxicillin will be removed from the atmosphere by wet and dry deposition. Amoxicillin absorbs UV light at wavelengths >290 nm and, therefore, may be susceptible to direct photolysis by sunlight. If released to soil, amoxicillin is expected to have high mobility based upon an estimated Koc of 100. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 2.5X10-21 atm-cu m/mole. Amoxicillin is not expected to volatilize from dry soil surfaces based upon its vapor pressure. Using the Closed Bottle test, amoxicillin was not biodegraded, suggesting that biodegradation is not an important environmental fate process in soil and water. If released into water, amoxicillin is not expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 3 suggests the potential for bioconcentration in aquatic organisms is low. Hydrolysis is expected to be an important environmental fate process since this compound was shown to completely hydrolyze in degradation tests. Occupational exposure to amoxicillin may occur through inhalation and dermal contact with this compound at workplaces where amoxicillin is produced or used. The general public is not likely to be exposed to amoxicillin unless by direct medical treatment. (SRC)
+
+#### Artificial Pollution Sources
+
+Amoxicillin's production and administration as an antibiotic(1) may result in its release to the environment through various waste streams(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 100(SRC), determined from a structure estimation method(2), indicates that amoxicillin is expected to have high mobility in soil(SRC). Volatilization of amoxicillin from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 2.5X10-21 atm-cu m/mole(SRC), using a fragment constant estimation method(3). Amoxicillin is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 4.7X10-17 mm Hg at 25 °C(SRC), determined from a fragment constant method(2). Using the Closed Bottle test, amoxicillin, present at 3.27 mg/L, was not biodegraded(4), suggesting that biodegradation is not an important environmental fate process in soil(SRC).
+
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 100(SRC), determined from a structure estimation method(2), indicates that amoxicillin is not expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(3) based upon an estimated Henry's Law constant of 2.5X10-21 atm-cu m/mole(SRC), developed using a fragment constant estimation method(4). According to a classification scheme(5), an estimated BCF of 3(SRC), from its log Kow of 0.87(6) and a regression-derived equation(2), suggests the potential for bioconcentration in aquatic organisms is low(SRC). Using the Closed Bottle test, amoxicillin, present at 3.27 mg/L, was not biodegraded(7), suggesting that biodegradation is not an important environmental fate process in water(SRC). Using the Zahn-Wellens test in combination with HPLC-UV-VIS, 94% loss was observed. This complete mineralization was attributed to hydrolysis(7).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), amoxicillin, which has an estimated vapor pressure of 4.7X10-17 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), is expected to exist solely in the particulate phase in the ambient atmosphere. Particulate-phase amoxicillin may be removed from the air by wet and dry deposition(SRC). Amoxicillin contains chromophores that absorb at wavelengths >290 nm(4) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Biodegradation
+
+AEROBIC: Amoxicillin, present at 5.14 mg/L, reached 3 and 5% of its Theoretical BOD in 14 and 28 days, respectively, using effluent inoculum from a municipal wastewater treatment plant in Wyhl, Germany in the Closed Bottle test. Test results suggest amoxicillin is not readily biodegradable. A 92% decrease in the concentration of amoxicillin was attributed to abiotic processes(1). Amoxicillin has been reported to degrade very quickly in soil with a half-life of <1 day(2). Using the Closed Bottle test, amoxicillin, present at 3.27 mg/L, was not biodegraded. Using the Zahn-Wellens test in combination with HPLC-UV-VIS, 94% loss was observed. Complete mineralization by hydrolysis was reported using these two biodegradability tests(3).
+
+PURE CULTURE: Amoxicillin was shown to be biodegradable by Bacillis cereus, Enterobacter ludmigii and Enterobacter sp. strains which have previously been shown to biodegrade crude oil(1).
+
+#### Environmental Abiotic Degradation
+
+Amoxicillin is expected to undergo hydrolysis in the environment due to the presence of functional groups that hydrolyze under environmental conditions(1). Completed mineralization by hydrolysis has been reported using the two biodegradability tests(2). Hydroylsis rate constants of 1.46X10-3/hr and 3.7X10-3/hr at pH 5.5 amd 7.5, respectively, were reported(3). Amoxicillin absorbs UV light at wavelengths >290 nm(3) and, therefore, may be susceptible to direct photolysis by sunlight(SRC). Predicted photolysis half-lives of 9 and 2 days in winter and summer (Naples, Italy), respectively, have been calculated(3). Amoxicillin, present at 10 mg/L, was removed easily in two biological wastewater reclamation systems, <0.15 and 0.10 mg/L in outflow; removal was attributed in part to bacterial hydrolysis and UV degradation(4). However, when present at 10 mg/L as a mixture component in urban wastewater, amoxicillin did not photodegrade(5).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 3 was calculated in fish for amoxicillin(SRC), using a log Kow of 0.87(1) and a regression-derived equation(2). According to a classification scheme(3), this BCF suggests the potential for bioconcentration in aquatic organisms is low(SRC).
+
+#### Soil Adsorption/Mobility
+
+Using a structure estimation method based on molecular connectivity indices(1), the Koc of amoxicillin can be estimated to be 100(SRC). According to a classification scheme(2), this estimated Koc value suggests that amoxicillin is expected to have high mobility in soil. An estimated Koc of 865.0 was reported in sludge(3).
+
+#### Volatilization from Water/Soil
+
+The Henry's Law constant for amoxicillin is estimated as 2.5X10-21 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that amoxicillin is expected to be essentially nonvolatile from water and moist soil surfaces(2). Amoxicillin is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 4.7X10-17 mm Hg(SRC), determined from a fragment constant method(3).
+
+#### Environmental Water Concentrations
+
+SURFACE WATER: Amoxicillin was not detected in surface water samples from The Netherlands tested from 1996 to 2005(1). The compound was tested for but not detected in samples from the Lambro and Po Rivers, Italy(2). However, the compound was reported to have a mean detection frequency in river systems of 29.8%, with a median concentration of 59.9 ng/L, based on 5 observations(3). Amoxicillin was tested for but not detected in water samples from 18 sites from 8 north-central and northwestern Arkansas streams tested during March, April and August 2004(4).
+
+#### Effluent Concentrations
+
+Based on an annual consumption of 198,086.80 kg/yr, the estimated amoxycillin elimination from primary and secondary treatment processes was 0.27 and 88%, respectively, from wastewater facilities in Spain in 2009, giving a predicted environmental occurrence of 326.70 ng/L. A measured value of 40 ng/L was reported for an unspecified aquatic environment(1). Amoxicillin was not detected in effluent or industrial wastewater samples from The Netherlands tested in 2002(2). The median influent and effluent loads of six wastewater treatment plants in Italy were 13 mg/day/1000 inhabitants and not detected, respectively, sampled in winter and summer 2004(3). The compound was present at a median concentration of 4.7 ng/L in effluent from 9 sewage treatment plants in Italy(4).
+
+#### Plant Concentrations
+
+Amoxicillin, present at 1 mg/kg soil, was not detected in carrots and lettuce grown on light loamy sand soil (90.14% sand, 6.26% silt, 3.60% clay, pH 6.3, 0.4% organic carbon; Church Warsop, Nottinghamshire, UK collected in summer 2004); the study simulated soil treated with manure from animals administered veterinary medicines(1).
+
+#### Fish/Seafood Concentrations
+
+Amoxicillin was tested for but not detected in Australian farmed yellowtail kingfish (Seriola lalandi) and mulloway (Argyrosomus hololepidotus), from operations located in Arno Bay and Whyalla in the Spencer Gulf region of South Australia, sampled between Spet 2003 and July 2004(1).
+
+#### Milk Concentrations
+
+#### Probable Routes of Human Exposure
+
+Occupational exposure to amoxicillin may occur through inhalation and dermal contact with this compound at workplaces where amoxicillin is produced or used. The general public is not likely to be exposed to amoxicillin unless by direct medical treatment. (SRC)
+
+#### Body Burden
+
+It has been reported that 60% of amoxicillin ingested is excreted in urine from the human body(1).

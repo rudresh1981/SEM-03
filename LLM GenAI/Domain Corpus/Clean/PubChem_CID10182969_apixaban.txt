@@ -1,0 +1,353 @@
+# Apixaban (PubChem CID 10182969)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Apixaban is indicated for reducing the risk of stroke and systemic embolism in patients who have nonvalvular atrial fibrillation, prophylaxis of deep vein thrombosis(DVT) leading to pulmonary embolism(PE) in patients after a hip or knee replacement surgery, and treatment of DVT and PE to reduce the risk of recurrence.
+
+FDA Label
+
+Apixaban is a novel oral anticoagulant (NOAC) approved by the US Food and Drug Administration (FDA) in 2012 for use in patients with nonvalvular atrial fibrillation to reduce the risk of stroke and blood clots, as mentioned below. This medication is approved for various other indications, as described below.
+
+### LiverTox Summary
+
+Apixaban is an oral anticoagulant and direct inhibitor of factor Xa which is used to decrease the risk of venous thromboses, systemic embolization and stroke in patients with atrial fibrillation, and lower the risk of deep vein thrombosis and pulmonary embolus after knee or hip replacement surgery. Apixaban has been linked to a low rate of serum aminotransferase elevations during therapy and to rare instances of clinically apparent liver injury.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anticoagulants; Antithrombins
+
+Antithrombotic Agents
+
+### FDA Medication Guides
+
+ELIQUIS
+
+Apixaban
+
+TABLET;ORAL
+
+BRISTOL MYERS SQUIBB
+
+2021-10-12
+
+### WHO Essential Medicines
+
+Apixaban
+
+Medicines affecting coagulation
+
+(1) Other specified atrial fibrillation; (2) Venous thromboembolism
+
+### FDA Approved Drugs
+
+### FDA Orange Book
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+#### NIPH Clinical Trials Search of Japan
+
+### DEA Drug and Chemical Information
+
+Apixaban (Class: Other Substances, Added Date: 11-2017)
+
+### EMA Drug Information
+
+### Japan PMDA Drugs
+
+Eliquis
+
+Apixaban
+
+December 2012
+
+PDF
+
+### Therapeutic Uses
+
+Eliquis (apixaban) is indicated to reduce the risk of stroke and systemic embolism in patients with nonvalvular atrial fibrillation. /Included in US product label/
+
+Eliquis is indicated for the prophylaxis of deep vein thrombosis (DVT), which may lead to pulmonary embolism (PE), in patients who have undergone hip or knee replacement surgery. /Included in US product label/
+
+Eliquis is indicated for the treatment of pulmonary embolism (PE). /Included in US product label/
+
+Eliquis is indicated for the treatment of deep vein thrombosis (DVT). /Included in US product label/
+
+For more Therapeutic Uses (Complete) data for Apixaban (7 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral
+
+### Drug Warnings
+
+/BOXED WARNING/ WARNING: PREMATURE DISCONTINUATION OF ELIQUIS INCREASES THE RISK OF THROMBOTIC EVENTS. Premature discontinuation of any oral anticoagulant, including Eliquis, increases the risk of thrombotic events. If anticoagulation with Eliquis is discontinued for a reason other than pathological bleeding or completion of a course of therapy, consider coverage with another anticoagulant.
+
+/BOXED WARNING/ WARNING: SPINAL/EPIDURAL HEMATOMA. Epidural or spinal hematomas may occur in patients treated with Eliquis who are receiving neuraxial anesthesia or undergoing spinal puncture. These hematomas may result in long-term or permanent paralysis. Consider these risks when scheduling patients for spinal procedures. Factors that can increase the risk of developing epidural or spinal hematomas in these patients include: use of indwelling epidural catheters concomitant use of other drugs that affect hemostasis, such as nonsteroidal anti-inflammatory drugs (NSAIDs), platelet inhibitors, other anticoagulants a history of traumatic or repeated epidural or spinal punctures a history of spinal deformity or spinal surgery optimal timing between the administration of Eliquis and neuraxial procedures is not known. Monitor patients frequently for signs and symptoms of neurological impairment. If neurological compromise is noted, urgent treatment is necessary. Consider the benefits and risks before neuraxial intervention in patients anticoagulated or to be anticoagulated.
+
+FDA Pregnancy Risk Category: B /NO EVIDENCE OF RISK IN HUMANS. Adequate, well controlled studies in pregnant women have not shown increased risk of fetal abnormalities despite adverse findings in animals, or, in the absence of adequate human studies, animal studies show no fetal risk. The chance of fetal harm is remote but remains a possibility./
+
+It is unknown whether apixaban or its metabolites are excreted in human milk. Rats excrete apixaban in milk (12% of the maternal dose). Women should be instructed either to discontinue breastfeeding or to discontinue Eliquis therapy, taking into account the importance of the drug to the mother.
+
+For more Drug Warnings (Complete) data for Apixaban (17 total), please visit the HSDB record page.
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Avoid grapefruit products.
+
+Avoid herbs and supplements with anticoagulant/antiplatelet activity. Examples include garlic, ginger, bilberry, danshen, piracetam, and ginkgo biloba.
+
+Avoid St. John's Wort. St. John's Wort will decrease levels of this medication.
+
+Take with or without food.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Apixaban selectively inhibits factor Xa in its free and bound forms, independant of antithrombin III. Apixaban also inhibits prothrominase. These effects prevent the formation of a thrombus.
+
+### MeSH Pharmacological Classification
+
+Endogenous factors and drugs that inhibit or block the activity of FACTOR XA.
+
+### FDA Pharmacological Classification
+
+3Z9Y7UWC1J
+
+APIXABAN
+
+Established Pharmacologic Class [EPC] - Factor Xa Inhibitor
+
+Mechanisms of Action [MoA] - Factor Xa Inhibitors
+
+Apixaban is a Factor Xa Inhibitor. The mechanism of action of apixaban is as a Factor Xa Inhibitor.
+
+APIXABAN
+
+Factor Xa Inhibitors [MoA]; Factor Xa Inhibitor [EPC]
+
+### ATC Code
+
+B01AF02
+
+B - Blood and blood forming organs
+
+B01 - Antithrombotic agents
+
+B01A - Antithrombotic agents
+
+B01AF - Direct factor xa inhibitors
+
+B01AF02 - Apixaban
+
+QB - Blood and blood forming organs
+
+QB01 - Antithrombotic agents
+
+QB01A - Antithrombotic agents
+
+QB01AF - Direct factor xa inhibitors
+
+QB01AF02 - Apixaban
+
+### Absorption, Distribution and Excretion
+
+Apixaban is approximately 50% bioavailable though other studies report 43-46% oral bioavailability.
+
+56% of an orally administered dose is recovered in the feces and 24.5-28.8% of the dose is recovered in the urine. 83-88% of the dose recovered in the urine was the unchanged parent compound.
+
+Approximately 21L.
+
+3.3L/h though other studies report 4876mL/h.
+
+Distribution in pregnant rats/fetuses: Cmax in amnion was high. Significant concentrations were found in placenta and fetal blood, kidney and liver. Toxicokinetic data collected in the reproductive and developmental toxicity studies in rats, mice and rabbits showed that generally fetal plasma concentrations of apixaban were lower than those in the dams.
+
+Two single dose radiolabel distribution studies were provided in rats. The data show a wide distribution, with the highest values in excretory organs (liver, kidney, urinary bladder (and contents), bile) and intestinal tract (and contents). After a dose of 20 mg/kg in male Long-Evans rats also relatively high Cmax and AUC were found in adrenals, lungs, thyroid gland, but after a dose of 5 mg/kg in Sprague Dawley rats (both sexes) these organs showed Cmax similar to most other organs and tissues. There was no qualitative difference in distribution between male and female rats, but the female rats showed higher Cmax values in the intestinal tract.
+
+Protein binding differs between the species. The unbound fraction at concentrations of 1-10 uM is about 13% in human vs about 4% in rats and 8% in dogs. At the tested concentrations there was no effect of concentration or gender. In mice protein binding is much lower, with 44-6 % unbound, dependent on the tested concentration (range 100-2000 ng apixaban/mL).
+
+Plasma to blood ratios of about one in dog and human blood indicate uniform distribution between plasma and red blood cells and thus no specific distribution to red blood cells.
+
+For more Absorption, Distribution and Excretion (Complete) data for Apixaban (12 total), please visit the HSDB record page.
+
+### Protein Binding
+
+92-94%.
+
+### Metabolism/Metabolites
+
+50% of the orally administered dose is excreted as the unchanged parent compound, however 25% of the dose is excreted as O-demethyl apixaban sulfate. All apixaban metabolites account for approximately 32% of the excreted dose though the structure of all metabolites are not well defined. Apixaban is mainly metabolized by cytochrome p450(CYP)3A4 and to a lesser extent by CYP1A2, CYP2C8, CYP2C9, CYP2C19, and CYP2J2.
+
+Approximately 25% of an orally administered apixaban dose is recovered in urine and feces as metabolites. Apixaban is metabolized mainly via CYP3A4 with minor contributions from CYP1A2, 2C8, 2C9, 2C19, and 2J2. O-demethylation and hydroxylation at the 3-oxopiperidinyl moiety are the major sites of biotransformation. Unchanged apixaban is the major drug-related component in human plasma; there are no active circulating metabolites.
+
+Apixaban is mainly metabolized by CYP3A4/5 with conjugation via SULT1A1, but several other CYP and SULT isozymes are also involved. No apixaban metabolites were found to have pharmacological activity and there were no unique human metabolites.
+
+The metabolism and disposition of (14)C-apixaban, an orally bioavailable, highly selective, and direct acting/reversible factor Xa inhibitor, was investigated in 10 healthy male subjects without (group 1, n=6) and with bile collection (group 2, n=4) after a single 20-mg oral dose. Urine, blood, and feces samples were collected from all subjects. Bile samples were also collected for 3 to 8 hr after dosing from group 2 subjects. There were no serious adverse events or discontinuations due to adverse effects. In plasma, apixaban was the major circulating component and O-demethyl apixaban sulfate, a stable and water-soluble metabolite, was the significant metabolite. The exposure of apixaban (C(max) and area under the plasma concentration versus time curve) in subjects with bile collection was generally similar to that in subjects without bile collection. The administered dose was recovered in feces (group 1, 56.0%; group 2, 46.7%) and urine (group 1, 24.5%; group 2, 28.8%), with the parent drug representing approximately half of the recovered dose. Biliary excretion represented a minor elimination pathway (2.44% of the administered dose) from group 2 subjects within the limited collection period. Metabolic pathways identified for apixaban included O-demethylation, hydroxylation, and sulfation of hydroxylated O-demethyl apixaban. Thus, apixaban is an orally bioavailable inhibitor of factor Xa with elimination pathways that include metabolism and renal excretion.
+
+The metabolism and disposition of (14)C-apixaban, a potent, reversible, and direct inhibitor of coagulation factor Xa, were investigated in mice, rats, rabbits, dogs, and humans after a single oral administration and in incubations with hepatocytes. In plasma, the parent compound was the major circulating component in mice, rats, dogs, and humans. O-Demethyl apixaban sulfate (M1) represented approximately 25% of the parent area under the time curve in human plasma. This sulfate metabolite was present, but in lower amounts relative to the parent, in plasma from mice, rats, and dogs. Rabbits showed a plasma metabolite profile distinct from that of other species with apixaban as a minor component and M2 (O-demethyl apixaban) and M14 (O-demethyl apixaban glucuronide) as prominent components. The fecal route was a major elimination pathway, accounting for >54% of the dose in animals and >46% in humans. The urinary route accounted for <15% of the dose in animals and 25 to 28% in humans. Apixaban was the major component in feces of every species and in urine of all species except rabbit. M1 and M2 were common prominent metabolites in urine and feces of all species as well as in bile of rats and humans. In vivo metabolite profiles showed quantitative differences between species and from in vitro metabolite profiles, but all human metabolites were found in animal species. After intravenous administration of (14)C-apixaban to bile duct-cannulated rats, the significant portion (approximately 22%) of the dose was recovered as parent drug in the feces, suggesting direct excretion of the drug from gastrointestinal tracts of rats. Overall, apixaban was effectively eliminated via multiple elimination pathways in animals and humans, including oxidative metabolism, and direct renal and intestinal excretion.
+
+... The O-demethyl apixaban sulfate is a major circulating metabolite in humans but circulates at lower concentrations relative to parent in animals. The aim of this study was to identify the sulfotransferases (SULTs) responsible for the sulfation reaction. Apixaban undergoes O-demethylation catalyzed by cytochrome P450 enzymes to O-demethyl apixaban, and then is conjugated by SULTs to form O-demethyl apixaban sulfate. Of the five human cDNA-expressed SULTs tested, SULT1A1 and SULT1A2 exhibited significant levels of catalytic activity for formation of O-demethyl apixaban sulfate, and SULT1A3, SULT1E1, and SULT2A1 showed much lower catalytic activities. In human liver S9, quercetin, a highly selective inhibitor of SULT1A1 and SULT1E1, inhibited O-demethyl apixaban sulfate formation by 99%; 2,6-dichloro-4-nitrophenol, another inhibitor of SULT1A1, also inhibited this reaction by >90%; estrone, a competitive inhibitor for SULT1E1, had no effect on this reaction. The comparable K(m) values for formation of O-demethyl apixaban sulfate were 41.4 microM (human liver S9), 36.8 microM (SULT1A1), and 70.8 microM (SULT1A2). Because of the high level of expression of SULT1A1 in liver and its higher level of catalytic activity for formation of O-demethyl apixaban sulfate, SULT1A1 might play a major role in humans for formation of O-demethyl apixaban sulfate. O-Demethyl apixaban was also investigated in liver S9 of mice, rats, rabbits, dogs, monkeys, and humans. The results indicated that liver S9 samples from dogs, monkeys, and humans had higher activities for formation of O-demethyl apixaban sulfate than those of mice, rats, and rabbits.
+
+### Biological Half-Life
+
+12.7±8.55h.
+
+Apixaban has ... an apparent half-life of approximately 12 hours following oral administration.
+
+In a comparative study elimination half-life in rats (2-3 hrs) was shorter than in dogs (5-6 hrs) and chimpanzees (5-7 hrs). Distribution volume is relatively low in rats (0.31 L/kg), dogs (0.30 L/kg) and chimpanzees (0.17 L/kg).
+
+... After a single oral administration ... the elimination half life of radioactivity in blood was 1.7 to 4.2 hr.
+
+### Mechanism of Action
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION AND USE: Apixaban white to pale-yellow powder formulated into a film-coated tablet. Apixaban is indicated in patients to reduce the risk of stroke and systemic embolism in patients with nonvalvular atrial fibrillation. It is also indicated for the prophylaxis of deep vein thrombosis (DVT), which may lead to pulmonary embolism (PE), in patients who have undergone hip or knee replacement surgery. It is also indicated for the treatment of PE and for the treatment of DVT. Finally, apixaban is indicated it patients to reduce the risk of recurrent DVT and PE following initial therapy. HUMAN EXPOSURE AND TOXICITY: Premature discontinuation of any oral anticoagulant, including apixaban, in the absence of adequate alternative anticoagulation increases the risk of thrombotic events. An increased rate of stroke was observed during the transition from apixaban to warfarin in clinical trials in atrial fibrillation patients. Apixaban increases the risk of hemorrhage and can cause serious, potentially fatal, bleeding. The drug should be discontinued if active pathological hemorrhage occurs. Epidural or spinal hematomas may occur in patients treated with apixaban who are receiving neuraxial anesthesia or undergoing spinal puncture. These hematomas may result in long-term or permanent paralysis. Factors that can increase the risk of developing epidural or spinal hematomas in these patients include: use of indwelling epidural catheters concomitant use of other drugs that affect hemostasis, such as nonsteroidal anti-inflammatory drugs (NSAIDs), platelet inhibitors, other anticoagulants a history of traumatic or repeated epidural or spinal punctures a history of spinal deformity or spinal surgery. Apixaban should not be used in people with mechanical heart valves. ANIMAL STUDIES: Single dose oral studies in mice (up to 4000 mg/kg), rats (up to 4510 mg/kg), dogs (up to 1500 mg/kg) and cynomolgus monkeys (up to 300 mg/kg) revealed no other drug-related effects than those related to the pharmacodynamic action of apixaban. In particular some monkeys died due to excessive bleeding after blood sampling. Apixaban was not carcinogenic when administered to mice and rats for up to 2 years. The systemic exposures (AUCs) of unbound apixaban in male and female mice at the highest doses tested (1500 and 3000 mg/kg/day) were 9 and 20 times, respectively, the human exposure of unbound drug at the MRHD of 10 mg/day. Systemic exposures of unbound apixaban in male and female rats at the highest dose tested (600 mg/kg/day) were 2 and 4 times, respectively, the human exposure. Apixaban had no effect on fertility in male or female rats when given at doses up to 600 mg/kg/day, a dose resulting in exposure levels that are 3 and 4 times, respectively, the human exposure. Apixaban administered to female rats at doses up to 1000 mg/kg/day from implantation through the end of lactation produced no adverse findings in male offspring (F1 generation) at doses up to 1000 mg/kg/day, a dose resulting in exposure that is 5 times the human exposure. Adverse effects in the F1-generation female offspring were limited to decreased mating and fertility indices at 1000 mg/kg/day. Apixaban was neither mutagenic in the bacterial reverse mutation (Ames) assay, nor clastogenic in Chinese hamster ovary cells in vitro, in a 1-month in vivo/in vitro cytogenetics study in rat peripheral blood lymphocytes, or in a rat micronucleus study in vivo.
+
+Prothrombin complex concentrates (PCCs) are a mixture of factors II, IX, and X. Some PCCs include factor VII. Since the 1960s, it has been known to reverse laboratory measures and bleeding from factor Xa inhibitors such as rivaroxaban, apixaban, and edoxaban in healthy volunteers, animal models, and in vitro studies of healthy donor blood. One institution instituted a protocol of administering 4-factor PCC for patients with rivaroxaban-associated or apixaban-associated bleeding requiring immediate reversal. However, whether this strategy results in clinical improvements for such patients has yet to be determined.
+
+Ciraparantag, an investigational therapy, demonstrates a dose-dependent reversal of anticoagulation from steady-state apixaban or rivaroxaban treatment. However, it is important to emphasize that ciraparantag is not yet FDA-approved, stressing the necessity for further research and evaluation, particularly in toxicity.
+
+#### Hepatotoxicity
+
+Apixaban is associated with serum aminotransferase elevations greater than 3 times the upper limit of normal in 1% to 2% of treated patients. This rate is similar or lower than rates with warfarin or comparator arms. In premarketing studies, no instances of clinically apparent liver injury were reported, but subsequent to its approval and more wide scale use, several reports of mild but clinically apparent liver injury have been published. The liver injury arose within days of starting apixaban and the pattern of liver enzyme elevations was hepatocellular. Immunoallergic and autoimmune features were not present. In most cases, recovery was rapid once apixaban was stopped. In one analysis of a national health care database, the incidence of hospitalization for acute liver injury after initiation of apixaban therapy was 1 per 2,200 patients treated, a rate similar to that of rivaroxaban.
+
+Likelihood score: B (possible rare cause of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+Drug Induced Liver Injury Rank (DILIrank 2.0)
+
+Apixaban
+
+vLess-DILI-concern
+
+4
+
+Adverse reactions
+
+DOI:10.1016/j.drudis.2016.02.015
+
+#### Effects During Pregnancy and Lactation
+
+◉ Summary of Use during Lactation
+
+Information from four mothers indicates that apixaban levels in milk are high, potentially resulting in infant anticoagulation and bleeding, which was confirmed with a pharmacokinetic model. An alternate drug is preferred, especially while nursing a newborn or preterm infant.
+
+◉ Effects in Breastfed Infants
+
+Relevant published information was not found as of the revision date.
+
+◉ Effects on Lactation and Breastmilk
+
+#### Adverse Effects
+
+As an anticoagulant, apixaban's most common adverse effect is bleeding (1% to 10%). The risk of major bleeding is 3% or less, and clinically relevant nonmajor bleeding is 2% to 4%. Other less common adverse effects include nausea (3%), gingival hemorrhage (1% or less), hematuria (2% or less), hypermenorrhea (1%), anemia (3%), bruise (1% to 2%), hematoma (1% to 2%), postprocedural hemorrhage (1% or less), rectal hemorrhage (1% or less), increased serum transaminases (1% or less), aspartate aminotransferase increased (1% or less), gamma-glutamyltransferase increased (1% or less), epistaxis (4% or less), and hemoptysis (1% or less). In rare instances (less than 1%), it can cause a hypersensitivity reaction.
+
+According to the FDA, apixaban is not recommended for patients with prosthetic heart valves.
+
+Drug-Drug Interactions
+
+Most apixaban drug interactions are associated with CYP3A4 and permeability glycoprotein (P-gp), as apixaban is a substrate for both. The drugs that inhibit CYP3A4 and P-gp may increase the exposure of apixaban and the associated risk of bleeding. On the contrary, drugs that induce CYP3A4 and P-gp may decrease exposure to apixaban and increase the risk of stroke and other thromboembolic events.
+
+Coadministration of apixaban and P-gp strong CYP3A4 inhibitors: Suppose patients receive apixaban 5 or 10 mg twice daily. In that case, it is recommended to decrease the dose of apixaban by 50% for patients who are also receiving P-gp and potent CYP3A4-inhibiting drugs such as ritonavir, ketoconazole, and itraconazole. However, if patients receive apixaban 2.5 mg twice daily, it is recommended to avoid coadministration for patients who also receive P-gp and potent CYP3A4 inhibitors.
+
+Coadministration of apixaban and P-gp strong CYP3A4 inducers: Coadministration of apixaban with other P-gp and strong CYP3A4-inducing drugs, such as phenytoin, carbamazepine, and rifampin, should be avoided, as these drugs may decrease the exposure to apixaban.
+
+Coadministration of apixaban with other anticoagulants and antiplatelet agents: When apixaban is coadministered with other anticoagulants and antiplatelet agents, such as heparin, aspirin, and chronic nonsteroidal anti-inflammatory drugs (NSAIDs), it may increase the risk of bleeding.
+
+#### Toxicity Data and Values
+
+##### Effect Level
+
+#### Interactions
+
+Current evidence suggests that addition of apixaban to standard antiplatelet therapy (e.g., aspirin, clopidogrel) does not substantially reduce the rate of recurrent ischemic events in patients with acute coronary syndrome (ACS) and may increase the risk of major, sometimes fatal, bleeding. /NOT included in US product label/
+
+In a study in healthy individuals, concomitant administration of apixaban and enoxaparin had no effect on the pharmacokinetics of apixaban, but had an additive effect on anti-factor Xa activity. The increased pharmacodynamic effect was considered to be modest. When administration of apixaban and enoxaparin was separated by 6 hours in this study, the additive effect on anti-factor Xa activity was attenuated.
+
+In the principal efficacy study of apixaban, bleeding risk was increased in patients who received concomitant apixaban and aspirin therapy. Additionally, a placebo-controlled study of patients with acute coronary syndromes was terminated early after an increased risk of bleeding was observed in patients receiving apixaban in combination with aspirin and clopidogrel. In drug interaction studies in healthy individuals, apixaban did not substantially alter the pharmacokinetics of aspirin, and a pharmacodynamic interaction was not observed with such concomitant therapy.
+
+Concomitant use of apixaban and drugs that affect hemostasis (e.g., aspirin or other antiplatelet drugs, heparin or other anticoagulants, fibrinolytics, selective serotonin reuptake inhibitors (SSRIs), serotonin norepinephrine reuptake inhibitors (SNRIs), nonsteroidal anti-inflammatory agents (NSAIAs)) increases the risk of bleeding.
+
+For more Interactions (Complete) data for Apixaban (11 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+/SRP:/ Immediate first aid: Ensure that adequate decontamination has been carried out. If patient is not breathing, start artificial respiration, preferably with a demand valve resuscitator, bag-valve-mask device, or pocket mask, as trained. Perform CPR if necessary. Immediately flush contaminated eyes with gently flowing water. Do not induce vomiting. If vomiting occurs, lean patient forward or place on the left side (head-down position, if possible) to maintain an open airway and prevent aspiration. Keep patient quiet and maintain normal body temperature. Obtain medical attention. /Poisons A and B/
+
+/SRP:/ Basic treatment: Establish a patent airway (oropharyngeal or nasopharyngeal airway, if needed). Suction if necessary. Watch for signs of respiratory insufficiency and assist ventilations if needed. Administer oxygen by nonrebreather mask at 10 to 15 L/min. Monitor for pulmonary edema and treat if necessary ... . Monitor for shock and treat if necessary ... . Anticipate seizures and treat if necessary ... . For eye contamination, flush eyes immediately with water. Irrigate each eye continuously with 0.9% saline (NS) during transport ... . Do not use emetics. For ingestion, rinse mouth and administer 5 mL/kg up to 200 mL of water for dilution if the patient can swallow, has a strong gag reflex, and does not drool ... . Cover skin burns with dry sterile dressings after decontamination ... . /Poisons A and B/
+
+/SRP:/ Advanced treatment: Consider orotracheal or nasotracheal intubation for airway control in the patient who is unconscious, has severe pulmonary edema, or is in severe respiratory distress. Positive-pressure ventilation techniques with a bag valve mask device may be beneficial. Consider drug therapy for pulmonary edema ... . Consider administering a beta agonist such as albuterol for severe bronchospasm ... . Monitor cardiac rhythm and treat arrhythmias as necessary ... . Start IV administration of D5W TKO /SRP: "To keep open", minimal flow rate/. Use 0.9% saline (NS) or lactated Ringer's (LR) if signs of hypovolemia are present. For hypotension with signs of hypovolemia, administer fluid cautiously. Watch for signs of fluid overload ... . Treat seizures with diazepam or lorazepam ... . Use proparacaine hydrochloride to assist eye irrigation ... . /Poisons A and B/
+
+EXPERIMENTAL: Non-specific hemostatic agents, namely activated prothrombin complex concentrate (aPCC), PCC and recombinant activated factor VII (rFVIIa), can be used, off-label, to reverse the effects of factor Xa inhibitors in the rare cases of severe hemorrhages, as no approved specific antidote is available. We have evaluated the ability of aPCC, PCC, and rFVIIa to reverse apixaban. Healthy volunteer whole blood was spiked with therapeutic or supra-therapeutic apixaban concentrations and two doses of aPCC, PCC, or rFVIIa. Tests performed included a turbidimetry assay for fibrin polymerization kinetics analysis, scanning electron microscopy for fibrin network structure observation, thrombin generation assay (TGA), thromboelastometry, prothrombin time and activated partial thromboplastin time. aPCC generated a dense clot constituted of thin and branched fibers similar to that of control without apixaban, increased fibrin polymerization velocity and improved quantitative (endogenous thrombin potential and peak height) as well as latency (clotting and lag times) parameters. Adding PCC also improved the fibrin and increased quantitative parameters, but fibrin polymerization kinetics and latency parameters were not corrected. Finally, rFVIIa improved latency parameters but failed to restore the fibrin network structure, fibrin polymerization velocity and quantitative parameters. aPCC was more effective than PCC or rFVIIa to reverse in vitro the effects of apixaban. aPCC rapidly triggered the development of an apparently normal fibrin network and corrected latency and quantitative parameters, whereas PCC or rFVIIa had only partial effect. ...
+
+For more Antidote and Emergency Treatment (Complete) data for Apixaban (6 total), please visit the HSDB record page.
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Apixaban increases the risk of hemorrhage and can cause serious, potentially fatal, bleeding. The drug should be discontinued if active pathological hemorrhage occurs.
+
+/SIGNS AND SYMPTOMS/ Epidural or spinal hematomas may occur in patients treated with Eliquis who are receiving neuraxial anesthesia or undergoing spinal puncture. These hematomas may result in long-term or permanent paralysis. Consider these risks when scheduling patients for spinal procedures. Factors that can increase the risk of developing epidural or spinal hematomas in these patients include: use of indwelling epidural catheters concomitant use of other drugs that affect hemostasis, such as nonsteroidal anti-inflammatory drugs (NSAIDs), platelet inhibitors, other anticoagulants a history of traumatic or repeated epidural or spinal punctures a history of spinal deformity or spinal surgery optimal timing between the administration of Eliquis and neuraxial procedures is not known. Monitor patients frequently for signs and symptoms of neurological impairment. If neurological compromise is noted, urgent treatment is necessary.
+
+/CASE REPORTS/ Left atrial appendage (LAA) thrombus is associated with atrial fibrillation (AF) and is a powerful predictor of cardiogenic thromboembolism. Warfarin is an established anticoagulant therapy for patients with LAA thrombus to prevent thromboembolic complications. Apixaban is superior to warfarin in the prevention of thromboembolic complications in patients with AF, and there are case reports showing apixaban-associated resolution of LAA thrombus; however, the efficacy and safety of apixaban for the treatment of LAA thrombus remains unproven. Here we report a patient who experienced embolic stroke while taking apixaban for the treatment of LAA thrombus. Thrombolysis therapy was initiated at the onset of stroke and the patient recovered remarkably. Apixaban is known to make thrombi mobile and/or fragile by shifting the coagulation/fibrinolysis balance to a relative predominance of fibrinolytic activity; therefore, it is necessary to monitor for thromboembolic complications after the initiation of apixaban for the treatment of pre-existing LAA thrombus.
+
+For more Human Toxicity Excerpts (Complete) data for Apixaban (7 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ Single dose oral studies in mice (up to 4000 mg/kg), rats (up to 4510 mg/kg), dogs (up to 1500 mg/kg) and cynomolgus monkeys (up to 300 mg/kg) revealed no other drug-related effects than those related to the pharmacodynamic action of apixaban. In particular some monkeys died due to excessive bleeding after blood sampling.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ Apixaban was not carcinogenic when administered to mice and rats for up to 2 years. The systemic exposures (AUCs) of unbound apixaban in male and female mice at the highest doses tested (1500 and 3000 mg/kg/day) were 9 and 20 times, respectively, the human exposure of unbound drug at the MRHD of 10 mg/day. Systemic exposures of unbound apixaban in male and female rats at the highest dose tested (600 mg/kg/day) were 2 and 4 times, respectively, the human exposure.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Apixaban administered to female rats at doses up to 1000 mg/kg/day from implantation through the end of lactation produced no adverse findings in male offspring (F1 generation) at doses up to 1000 mg/kg/day, a dose resulting in exposure that is 5 times the human exposure. Adverse effects in the F1-generation female offspring were limited to decreased mating and fertility indices at 1000 mg/kg/day.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Apixaban had no effect on fertility in male or female rats when given at doses up to 600 mg/kg/day, a dose resulting in exposure levels that are 3 and 4 times, respectively, the human exposure.
+
+/GENOTOXICITY/ Apixaban was neither mutagenic in the bacterial reverse mutation (Ames) assay, nor clastogenic in Chinese hamster ovary cells in vitro, in a 1-month in vivo/in vitro cytogenetics study in rat peripheral blood lymphocytes, or in a rat micronucleus study in vivo.
+
+#### Populations at Special Risk
+
+Safety and efficacy of apixaban have not been established in patients with prosthetic heart valves, and use of apixaban is not recommended in such patients.
+
+### Ecological Information
+
+#### Milk Concentrations
+
+EXPERIMENTAL: It is unknown whether apixaban or its metabolites are excreted in human milk. Rats excrete apixaban in milk (12% of the maternal dose).

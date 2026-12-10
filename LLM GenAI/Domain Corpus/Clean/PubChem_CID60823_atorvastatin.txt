@@ -1,0 +1,451 @@
+# Atorvastatin (PubChem CID 60823)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Atorvastatin is indicated for the treatment of several types of dyslipidemias, including primary hyperlipidemia and mixed dyslipidemia in adults, hypertriglyceridemia, primary dysbetalipoproteinemia, homozygous familial hypercholesterolemia, and heterozygous familial hypercholesterolemia in adolescent patients with failed dietary modifications. Dyslipidemia describes an elevation of plasma cholesterol, triglycerides or both as well as to the presence of low levels of high-density lipoprotein. This condition represents an increased risk for the development of atherosclerosis. Atorvastatin is indicated, in combination with dietary modifications, to prevent cardiovascular events in patients with cardiac risk factors and/or abnormal lipid profiles. Atorvastatin can be used as a preventive agent for myocardial infarction, stroke, revascularization, and angina, in patients without coronary heart disease but with multiple risk factors and in patients with type 2 diabetes without coronary heart disease but multiple risk factors. Atorvastatin may be used as a preventive agent for non-fatal myocardial infarction, fatal and non-fatal stroke, revascularization procedures, hospitalization for congestive heart failure and angina in patients with coronary heart disease. Prescribing of statin medications is considered standard practice following any cardiovascular events and for people with a moderate to high risk of development of CVD. Statin-indicated conditions include diabetes mellitus, clinical atherosclerosis (including myocardial infarction, acute coronary syndromes, stable angina, documented coronary artery disease, stroke, trans ischemic attack (TIA), documented carotid disease, peripheral artery disease, and claudication), abdominal aortic aneurysm, chronic kidney disease, and severely elevated LDL-C levels.
+
+FDA Label
+
+Statins are the first-line treatment for managing dyslipidemia. Combined with dietary modifications, atorvastatin is FDA-approved for the prevention of cardiovascular events in patients with cardiac risk factors and abnormal lipid profiles.
+
+### LiverTox Summary
+
+Atorvastatin is a commonly used cholesterol lowering agent (statin) that is associated with mild, asymptomatic and self-limited serum aminotransferase elevations during therapy and rarely with clinically apparent acute liver injury.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anticholesteremic Agents; Hypolipidemic Agents; Hydroxymethylglutaryl-CoA Reductase Inhibitors
+
+Antilipemic Agents
+
+### WHO Essential Medicines
+
+Atorvastatin
+
+Lipid-lowering agents
+
+(1) Mixed hyperlipidaemia; (2) Coronary atherosclerosis
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Atorvastatin (Class: Other Substances, Added Date: 07-2003)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Anticholesteremic Agents; Hydroxymethylglutaryl-CoA Reductase Inhibitors
+
+In adult patients without clinically evident coronary heart disease, but with multiple risk factors for coronary heart disease such as age, smoking, hypertension, low HDL-C, or a family history of early coronary heart disease, Lipitor is indicated to: Reduce the risk of myocardial infarction; Reduce the risk of stroke; Reduce the risk for revascularization procedures and angina. /Included in US product label/
+
+In patients with type 2 diabetes, and without clinically evident coronary heart disease, but with multiple risk factors for coronary heart disease such as retinopathy, albuminuria, smoking, or hypertension, Lipitor is indicated to: Reduce the risk of myocardial infarction; Reduce the risk of stroke. /Included in US product label/
+
+In patients with clinically evident coronary heart disease, Lipitor is indicated to: Reduce the risk of non-fatal myocardial infarction; Reduce the risk of fatal and non-fatal stroke; Reduce the risk for revascularization procedures; Reduce the risk of hospitalization for congestive heart failure (CHF); Reduce the risk of angina. /Included in US product label/
+
+For more Therapeutic Uses (Complete) data for ATORVASTATIN (15 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral
+
+### Drug Warnings
+
+Lipitor is contraindicated in women who are or may become pregnant. Serum cholesterol and triglycerides increase during normal pregnancy. Lipid lowering drugs offer no benefit during pregnancy because cholesterol and cholesterol derivatives are needed for normal fetal development. Atherosclerosis is a chronic process, and discontinuation of lipid-lowering drugs during pregnancy should have little impact on long-term outcomes of primary hypercholesterolemia therapy.
+
+Statins may cause fetal harm when administered to a pregnant woman. Lipitor should be administered to women of childbearing potential only when such patients are highly unlikely to conceive and have been informed of the potential hazards. If the woman becomes pregnant while taking Lipitor, it should be discontinued immediately and the patient advised again as to the potential hazards to the fetus and the lack of known clinical benefit with continued use during pregnancy.
+
+It is not known whether atorvastatin is excreted in human milk, but a small amount of another drug in this class does pass into breast milk. Nursing rat pups had plasma and liver drug levels of 50% and 40%, respectively, of that in their mother's milk. Animal breast milk drug levels may not accurately reflect human breast milk levels. Because another drug in this class passes into human milk and because statins have a potential to cause serious adverse reactions in nursing infants, women requiring Lipitor treatment should be advised not to nurse their infants.
+
+Myopathy (defined as muscle aches or weakness in conjunction with increases in creatine kinase [CK, creatine phosphokinase, CPK] concentrations exceeding 10 times the upper limit of normal [ULN]) has been reported occasionally in patients receiving statins, including atorvastatin. Rhabdomyolysis with acute renal failure secondary to myoglobinuria also has been reported rarely in patients receiving statins, including atorvastatin.
+
+For more Drug Warnings (Complete) data for ATORVASTATIN (33 total), please visit the HSDB record page.
+
+### Biomarker Information
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Avoid grapefruit products. Grapefruit products may increase the risk for atorvastatin related adverse effects such as myopathy and rhabdomyolysis.
+
+Take with or without food. Food decreases absorption but not to a clinically significant extent.
+
+## Pharmacology and Biochemistry
+
+### Chemical Probe
+
+### Pharmacodynamics
+
+Atorvastatin is an oral antilipemic agent that reversibly inhibits HMG-CoA reductase. It lowers total cholesterol, low-density lipoprotein-cholesterol (LDL-C), apolipoprotein B (apo B), non-high density lipoprotein-cholesterol (non-HDL-C), and triglyceride (TG) plasma concentrations while increasing HDL-C concentrations. High LDL-C, low HDL-C and high TG concentrations in the plasma are associated with increased risk of atherosclerosis and cardiovascular disease. The total cholesterol to HDL-C ratio is a strong predictor of coronary artery disease, and high ratios are associated with a higher risk of disease. Increased levels of HDL-C are associated with lower cardiovascular risk. By decreasing LDL-C and TG and increasing HDL-C, atorvastatin reduces the risk of cardiovascular morbidity and mortality. Elevated cholesterol levels (and high low-density lipoprotein (LDL) levels in particular) are an important risk factor for the development of CVD. Clinical studies have shown that atorvastatin reduces LDL-C and total cholesterol by 36-53%. In patients with dysbetalipoproteinemia, atorvastatin reduced the levels of intermediate-density lipoprotein cholesterol. It has also been suggested that atorvastatin can limit the extent of angiogenesis, which can be useful in the treatment of chronic subdural hematoma. **Myopathy/Rhabdomyolysis** Atorvastatin, like other HMG-CoA reductase inhibitors, is associated with a risk of drug-induced myopathy characterized by muscle pain, tenderness, or weakness in conjunction with elevated levels of creatine kinase (CK). Myopathy often manifests as rhabdomyolysis with or without acute renal failure secondary to myoglobinuria. The risk of statin-induced myopathy is dose-related, and the symptoms of myopathy are typically resolved upon drug discontinuation. Results from observational studies suggest that 10-15% of people taking statins may experience muscle aches at some point during treatment. **Liver Dysfunction** Statins, like some other lipid-lowering therapies, have been associated with biochemical abnormalities of liver function. Persistent elevations (> 3 times the upper limit of normal [ULN] occurring on two or more occasions) in serum transaminases occurred in 0.7% of patients who received atorvastatin in clinical trials. This effect appears to be dose-related. **Endocrine Effects** Statins are associated with a risk of increased serum HbA1c and glucose levels. An _in vitro_ study demonstrated a dose-dependent cytotoxic effect on human pancreatic islet β cells following treatment with atorvastatin. Moreover, insulin secretion rates decreased relative to control. HMG-CoA reductase inhibitors interfere with cholesterol synthesis and may theoretically interfere with the production of adrenal and/or gonadal steroids. Clinical studies with atorvastatin and other HMG-CoA reductase inhibitors have suggested that these agents do not affect plasma cortisol concentrations, basal plasma testosterone concentration, or adrenal reserve. However, the effect of statins on male fertility has not been fully investigated. The effects of statins on the pituitary-gonadal axis in premenopausal women are unknown. **Cardiovascular** Significant decreases in circulating ubiquinone levels in patients treated with atorvastatin and other statins have been observed. The clinical significance of a potential long-term statin-induced deficiency of ubiquinone has not been established. It has been reported that a decrease in myocardial ubiquinone levels could lead to impaired cardiac function in patients with borderline congestive heart failure. **Lipoprotein A** In some patients, the beneficial effect of lowered total cholesterol and LDL-C levels may be partly blunted by the concomitant increase in Lp(a) lipoprotein concentrations. Present knowledge suggests the importance of high Lp(a) levels as an emerging risk factor for coronary heart disease. Further studies have demonstrated statins affect Lp(a) levels differently in patients with dyslipidemia depending on their apo(a) phenotype; statins increase Lp(a) levels exclusively in patients with the low molecular weight apo(a) phenotype.
+
+### MeSH Pharmacological Classification
+
+Substances used to lower plasma CHOLESTEROL levels.
+
+Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.
+
+### FDA Pharmacological Classification
+
+A0JWA85V8F
+
+ATORVASTATIN
+
+Established Pharmacologic Class [EPC] - HMG-CoA Reductase Inhibitor
+
+Mechanisms of Action [MoA] - Hydroxymethylglutaryl-CoA Reductase Inhibitors
+
+Atorvastatin is a HMG-CoA Reductase Inhibitor. The mechanism of action of atorvastatin is as a Hydroxymethylglutaryl-CoA Reductase Inhibitor.
+
+### ATC Code
+
+C10AA05
+
+C - Cardiovascular system
+
+C10 - Lipid modifying agents
+
+C10A - Lipid modifying agents, plain
+
+C10AA - Hmg coa reductase inhibitors
+
+C10AA05 - Atorvastatin
+
+QC - Cardiovascular system
+
+QC10 - Lipid modifying agents
+
+QC10A - Lipid modifying agents, plain
+
+QC10AA - Hmg coa reductase inhibitors
+
+QC10AA05 - Atorvastatin
+
+Atorvastatin presents a dose-dependent and non-linear pharmacokinetic profile. It is very rapidly absorbed after oral administration. After the administration of a dose of 40 mg, its peak plasma concentration of 28 ng/ml is reached 1-2 hours after initial administration with an AUC of about 200 ng∙h/ml. Atorvastatin undergoes extensive first-pass metabolism in the wall of the gut and the liver, resulting in an absolute oral bioavailability of 14%. Plasma atorvastatin concentrations are lower (approximately 30% for Cmax and AUC) following evening drug administration compared with morning. However, LDL-C reduction is the same regardless of the time of day of drug administration. Administration of atorvastatin with food results in prolonged Tmax and a reduction in Cmax and AUC. Breast Cancer Resistance Protein (BCRP) is a membrane-bound protein that plays an important role in the absorption of atorvastatin. Evidence from pharmacogenetic studies of c.421C>A single nucleotide polymorphisms (SNPs) in the gene for BCRP has demonstrated that individuals with the 421AA genotype have reduced functional activity and 1.72-fold higher AUC for atorvastatin compared to study individuals with the control 421CC genotype. This has important implications for the variation in response to the drug in terms of efficacy and toxicity, particularly as the BCRP c.421C>A polymorphism occurs more frequently in Asian populations than in Caucasians. Other statin drugs impacted by this polymorphism include [fluvastatin], [simvastatin], and [rosuvastatin]. Genetic differences in the OATP1B1 (organic-anion-transporting polypeptide 1B1) hepatic transporter encoded by the SCLCO1B1 gene (Solute Carrier Organic Anion Transporter family member 1B1) have been shown to impact atorvastatin pharmacokinetics. Evidence from pharmacogenetic studies of the c.521T>C single nucleotide polymorphism (SNP) in the gene encoding OATP1B1 (SLCO1B1) demonstrated that atorvastatin AUC was increased 2.45-fold for individuals homozygous for 521CC compared to homozygous 521TT individuals. Other statin drugs impacted by this polymorphism include [simvastatin], [pitavastatin], [rosuvastatin], and [pravastatin].
+
+Atorvastatin and its metabolites are mainly eliminated in the bile without enterohepatic recirculation. The renal elimination of atorvastatin is very minimal and represents less than 1% of the eliminated dose.
+
+The reported volume of distribution of atorvastatin is of 380 L.
+
+The registered total plasma clearance of atorvastatin is of 625 ml/min.
+
+/MILK/ In a separate experiment, a single dose of 10 mg/kg atorvastatin administered to female Wistar rats on gestation day 19 or lactation day 13 provided evidence of placental transfer and excretion into the milk.
+
+Lipitor and its metabolites are eliminated primarily in bile following hepatic and/or extra-hepatic metabolism; however, the drug does not appear to undergo enterohepatic recirculation. ... Less than 2% of a dose of Lipitor is recovered in urine following oral administration.
+
+/MILK/ It is not known whether atorvastatin is excreted in human milk, but a small amount of another drug in this class does pass into breast milk. Nursing rat pups had plasma and liver drug levels of 50% and 40%, respectively, of that in their mother's milk.
+
+Mean volume of distribution of Lipitor is approximately 381 liters. Lipitor is >/= 98% bound to plasma proteins. A blood/plasma ratio of approximately 0.25 indicates poor drug penetration into red blood cells.
+
+For more Absorption, Distribution and Excretion (Complete) data for ATORVASTATIN (8 total), please visit the HSDB record page.
+
+### Protein Binding
+
+Atorvastatin is highly bound to plasma proteins and over 98% of the administered dose is found in a bound form.
+
+### Metabolism/Metabolites
+
+Atorvastatin is highly metabolized to ortho- and parahydroxylated derivatives and various beta-oxidation products, primarily by Cytochrome P450 3A4 in the intestine and liver. Atorvastatin's metabolites undergo further lactonization via the formation of acyl glucuronide intermediates by the enzymes UGT1A1 and UGT1A3. These lactones can be hydrolyzed back to their corresponding acid forms and exist in equilibirum. _In vitro_ inhibition of HMG-CoA reductase by ortho- and parahydroxylated metabolites is equivalent to that of atorvastatin. Approximately 70% of circulating inhibitory activity for HMG-CoA reductase is attributed to active metabolites.
+
+Lipitor is extensively metabolized to ortho- and parahydroxylated derivatives and various beta-oxidation products. In vitro inhibition of 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase by ortho- and parahydroxylated metabolites is equivalent to that of Lipitor. Approximately 70% of circulating inhibitory activity for HMG-CoA reductase is attributed to active metabolites. In vitro studies suggest the importance of Lipitor metabolism by cytochrome P450 3A4, consistent with increased plasma concentrations of Lipitor in humans following co-administration with erythromycin, a known inhibitor of this isozyme. In animals, the ortho-hydroxy metabolite undergoes further glucuronidation.
+
+The active forms of all marketed hydroxymethylglutaryl (HMG)-CoA reductase inhibitors share a common dihydroxy heptanoic or heptenoic acid side chain. In this study, we present evidence for the formation of acyl glucuronide conjugates of the hydroxy acid forms of simvastatin (SVA), atorvastatin (AVA), and cerivastatin (CVA) in rat, dog, and human liver preparations in vitro and for the excretion of the acyl glucuronide of SVA in dog bile and urine. Upon incubation of each statin (SVA, CVA or AVA) with liver microsomal preparations supplemented with UDP-glucuronic acid, two major products were detected. Based on analysis by high-pressure liquid chromatography, UV spectroscopy, and/or liquid chromatography (LC)-mass spectrometry analysis, these metabolites were identified as a glucuronide conjugate of the hydroxy acid form of the statin and the corresponding delta-lactone. By means of an LC-NMR technique, the glucuronide structure was established to be a 1-O-acyl-beta-D-glucuronide conjugate of the statin acid. The formation of statin glucuronide and statin lactone in human liver microsomes exhibited modest intersubject variability (3- to 6-fold; n = 10). Studies with expressed UDP glucuronosyltransferases (UGTs) revealed that both UGT1A1 and UGT1A3 were capable of forming the glucuronide conjugates and the corresponding lactones for all three statins. Kinetic studies of statin glucuronidation and lactonization in liver microsomes revealed marked species differences in intrinsic clearance (CL(int)) values for SVA (but not for AVA or CVA), with the highest CL(int) observed in dogs, followed by rats and humans. Of the statins studied, SVA underwent glucuronidation and lactonization in human liver microsomes, with the lowest CL(int) (0.4 uL/min/mg of protein for SVA versus approximately 3 uL/min/mg of protein for AVA and CVA). Consistent with the present in vitro findings, substantial levels of the glucuronide conjugate (approximately 20% of dose) and the lactone form of SVA [simvastatin (SV); approximately 10% of dose] were detected in bile following i.v. administration of [(14)C]SVA to dogs. The acyl glucuronide conjugate of SVA, upon isolation from an in vitro incubation, underwent spontaneous cyclization to SV. Since the rate of this lactonization was high under conditions of physiological pH, the present results suggest that the statin lactones detected previously in bile and/or plasma following administration of SVA to animals or of AVA or CVA to animals and humans, might originate, at least in part, from the corresponding acyl glucuronide conjugates. Thus, acyl glucuronide formation, which seems to be a common metabolic pathway for the hydroxy acid forms of statins, may play an important, albeit previously unrecognized, role in the conversion of active HMG-CoA reductase inhibitors to their latent delta-lactone forms.
+
+The genetic variation underlying atorvastatin (ATV) pharmacokinetics was evaluated in a Mexican population. Aims of this study were: 1) to reveal the frequency of 87 polymorphisms in 36 genes related to drug metabolism in healthy Mexican volunteers, 2) to evaluate the impact of these polymorphisms on ATV pharmacokinetics, 3) to classify the ATV metabolic phenotypes of healthy volunteers, and 4) to investigate a possible association between genotypes and metabolizer phenotypes. A pharmacokinetic study of ATV (single 80-mg dose) was conducted in 60 healthy male volunteers. ATV plasma concentrations were measured by high-performance liquid chromatography mass spectrometry. Pharmacokinetic parameters were calculated by the non-compartmental method. The polymorphisms were determined with the PHARMAchip microarray and the TaqMan probes genotyping assay. Three metabolic phenotypes were found in our population: slow, normal, and rapid. Six gene polymorphisms were found to have a significant effect on ATV pharmacokinetics: MTHFR (rs1801133), DRD3 (rs6280), GSTM3 (rs1799735), TNFa (rs1800629), MDR1 (rs1045642), and SLCO1B1 (rs4149056). The combination of MTHFR, DRD3 and MDR1 polymorphisms associated with a slow ATV metabolizer phenotype.
+
+Atorvastatin has known human metabolites that include 7-[2-(4-Fluorophenyl)-4-[(4-hydroxyphenyl)carbamoyl]-3-phenyl-5-propan-2-ylpyrrol-1-yl]-3,5-dihydroxyheptanoic acid and 7-[2-(4-Fluorophenyl)-4-[(2-hydroxyphenyl)carbamoyl]-3-phenyl-5-propan-2-ylpyrrol-1-yl]-3,5-dihydroxyheptanoic acid.
+
+Atorvastatin is extensively metabolized to ortho- and parahydroxylated derivatives and various beta-oxidation products. In vitro inhibition of HMG-CoA reductase by ortho- and parahydroxylated metabolites is equivalent to that of atorvastatin. Approximately 70% of circulating inhibitory activity for HMG-CoA reductase is attributed to active metabolites. CYP3A4 is also involved in the metabolism of atorvastatin.
+
+### Biological Half-Life
+
+The half-life of atorvastatin is 14 hours while the half-life of its metabolites can reach up to 30 hours.
+
+/MILK/ ...After administration to lactating rats, radioactivity in milk reached the maximum of 17.1 ng eq./mL at 6.0 hr and thereafter declined with a half-life of 7.8 hr.
+
+Mean plasma elimination half-life of Lipitor in humans is approximately 14 hours, but the half-life of inhibitory activity for HMG-CoA reductase is 20 to 30 hours due to the contribution of active metabolites.
+
+### Mechanism of Action
+
+Atorvastatin is a statin medication and a competitive inhibitor of the enzyme HMG-CoA (3-hydroxy-3-methylglutaryl coenzyme A) reductase, which catalyzes the conversion of HMG-CoA to mevalonate, an early rate-limiting step in cholesterol biosynthesis. Atorvastatin acts primarily in the liver, where decreased hepatic cholesterol concentrations stimulate the upregulation of hepatic low-density lipoprotein (LDL) receptors, which increases hepatic uptake of LDL. Atorvastatin also reduces Very-Low-Density Lipoprotein-Cholesterol (VLDL-C), serum triglycerides (TG) and Intermediate Density Lipoproteins (IDL), as well as the number of apolipoprotein B (apo B) containing particles, but increases High-Density Lipoprotein Cholesterol (HDL-C). _In vitro_ and _in vivo_ animal studies also demonstrate that atorvastatin exerts vasculoprotective effects independent of its lipid-lowering properties, also known as the pleiotropic effects of statins. These effects include improvement in endothelial function, enhanced stability of atherosclerotic plaques, reduced oxidative stress and inflammation, and inhibition of the thrombogenic response. Statins were also found to bind allosterically to β2 integrin function-associated antigen-1 (LFA-1), which plays an essential role in leukocyte trafficking and T cell activation.
+
+In animal models, Lipitor lowers plasma cholesterol and lipoprotein levels by inhibiting 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase and cholesterol synthesis in the liver and by increasing the number of hepatic low-density lipoprotein (LDL) receptors on the cell surface to enhance uptake and catabolism of LDL; Lipitor also reduces LDL production and the number of LDL particles. Lipitor reduces LDL-cholesterol (LDL-C) in some patients with homozygous familial hypercholesterolemia (FH), a population that rarely responds to other lipid-lowering medication(s).
+
+Lipitor is a selective, competitive inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase, the rate-limiting enzyme that converts 3-hydroxy-3-methylglutaryl-coenzyme A to mevalonate, a precursor of sterols, including cholesterol. Cholesterol and triglycerides circulate in the bloodstream as part of lipoprotein complexes. With ultracentrifugation, these complexes separate into HDL (high-density lipoprotein), IDL (intermediate-density lipoprotein), LDL (low-density lipoprotein), and VLDL (very-low-density lipoprotein) fractions. Triglycerides (TG) and cholesterol in the liver are incorporated into VLDL and released into the plasma for delivery to peripheral tissues. LDL is formed from VLDL and is catabolized primarily through the high-affinity LDL receptor. Clinical and pathologic studies show that elevated plasma levels of total cholesterol (total-C), LDL-cholesterol (LDL-C), and apolipoprotein B (apo B) promote human atherosclerosis and are risk factors for developing cardiovascular disease, while increased levels of HDL-C are associated with a decreased cardiovascular risk.
+
+Statins are largely used in clinics in the treatment of patients with cardiovascular diseases for their effect on lowering circulating cholesterol. Lectin-like oxidized low-density lipoprotein (LOX-1), the primary receptor for ox-LDL, plays a central role in the pathogenesis of atherosclerosis and cardiovascular disorders. We have recently shown that chronic exposure of cells to lovastatin disrupts LOX-1 receptor cluster distribution in plasma membranes, leading to a marked loss of LOX-1 function. Here we investigated the molecular mechanism of statin-mediated LOX-1 inhibition and we demonstrate that all tested statins /including atorvastatin/ are able to displace the binding of fluorescent ox-LDL to LOX-1 by a direct interaction with LOX-1 receptors in a cell-based binding assay. Molecular docking simulations confirm the interaction and indicate that statins completely fill the hydrophobic tunnel that crosses the C-type lectin-like (CTLD) recognition domain of LOX-1. Classical molecular dynamics simulation technique applied to the LOX-1 CTLD, considered in the entire receptor structure with or without a statin ligand inside the tunnel, indicates that the presence of a ligand largely increases the dimer stability. Electrophoretic separation and western blot confirm that different statins binding stabilize the dimer assembly of LOX-1 receptors in vivo. The simulative and experimental results allow us to propose a CTLD clamp motion, which enables the receptor-substrate coupling. ...
+
+3-Hydroxy-3-methylglutaryl coenzyme A reductase inhibitors (statins) exert potent vasculoprotective effects. However, the potential contribution to angiogenesis is controversial. In the present study, we demonstrate that atorvastatin dose-dependently affects endothelial cell migration and angiogenesis. In vivo relevant concentrations of 0.01 to 0.1 umol/L atorvastatin or mevastatin promote the migration of mature endothelial cells and tube formation. Moreover, atorvastatin also increases migration and the potency to form vessel structures of circulating endothelial progenitor cells, which may contribute to vasculogenesis. In contrast, higher concentrations (>0.1 umol/L atorvastatin) block angiogenesis and migration by inducing endothelial cell apoptosis. The dose-dependent promigratory and proangiogenic effects of atorvastatin on mature endothelial cells are correlated with the activation of the phosphatidylinositol 3-kinase-Akt pathway, as determined by the phosphorylation of Akt and endothelial NO synthase (eNOS) at Ser1177. In addition, the stimulation of migration and tube formation was blocked by phosphatidylinositol 3-kinase inhibitors. In contrast, the well-established stabilization of eNOS mRNA was achieved only at higher concentrations, suggesting that posttranscriptional activation rather than an increase in eNOS expression mediates the proangiogenic effect of atorvastatin. Taken together, these data suggest that statins exert a double-edged role in angiogenesis signaling by promoting the migration of mature endothelial cells and endothelial progenitor cells at low concentrations, whereas the antiangiogenic effects were achieved only at high concentrations.
+
+Here, we found that atorvastatin promoted the expansion of myeloid-derived suppressor cells (MDSCs) both in vitro and in vivo. Atorvastatin-derived MDSCs suppressed T-cell responses by nitric oxide production. Addition of mevalonate, a downstream metabolite of 3-hydroxy-3-methylglutaryl coenzyme A reductase, almost completely abrogated the effect of atorvastatin on MDSCs, indicating that the mevalonate pathway was involved. Along with the amelioration of dextran sodium sulfate (DSS) -induced murine acute and chronic colitis, we observed a higher MDSC level both in spleen and intestine tissue compared with that from DSS control mice. More importantly, transfer of atorvastatin-derived MDSCs attenuated DSS acute colitis and T-cell transfer of chronic colitis. Hence, our data suggest that the expansion of MDSCs induced by statins may exert a beneficial effect on autoimmune diseases. In summary, our study provides a novel potential mechanism for statins-based treatment in inflammatory bowel disease and perhaps other autoimmune diseases.
+
+### Human Metabolite Information
+
+#### Tissue Locations
+
+Liver
+
+Platelet
+
+#### Cellular Locations
+
+Membrane
+
+#### Metabolite Pathways
+
+Atorvastatin Action Pathway
+
+### Biochemical Reactions
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION AND USE: Atorvastatin is anticholesteremic agent and hydroxymethylglutaryl-CoA reductase inhibitor. HUMAN EXPOSURE AND TOXICITY: Cases of fatal and nonfatal hepatic failure have been reported rarely in patients receiving statins, including atorvastatin. Rhabdomyolysis with acute renal failure secondary to myoglobinuria also has been reported rarely in patients receiving statins, including atorvastatin. Lipid lowering drugs offer no benefit during pregnancy because cholesterol and cholesterol derivatives are needed for normal fetal development. Atherosclerosis is a chronic process, and discontinuation of lipid-lowering drugs during pregnancy should have little impact on long-term outcomes of primary hypercholesterolemia therapy. The occurrence of neuropsychiatric reactions is associated with statin treatment. They include behavioral alterations; cognitive and memory impairments; sleep disturbance; and sexual dysfunction. ANIMAL STUDIES: In a 2-year carcinogenicity study in rats at dose levels of 10, 30, and 100 mg/kg/day, 2 rare tumors were found in muscle in high-dose females: in one, there was a rhabdomyosarcoma, and in another, there was a fibrosarcoma. Atorvastatin caused no adverse effects on semen parameters, or reproductive organ histopathology in dogs given doses of 10, 40, or 120 mg/kg for two years. Male rats given 100 mg/kg/day for 11 weeks prior to mating had decreased sperm motility, spermatid head concentration, and increased abnormal sperm. Studies in rats performed at doses up to 175 mg/kg produced no changes in fertility. There was aplasia and aspermia in the epididymis of 2 of 10 rats treated with 100 mg/kg/day of atorvastatin for 3 months; testis weights were significantly lower at 30 and 100 mg/kg and epididymal weight was lower at 100 mg/kg. In a study in rats given 20, 100, or 225 mg/kg/day, from gestation day 7 through to lactation day 21 (weaning), there was decreased pup survival at birth, neonate, weaning, and maturity in pups of mothers dosed with 225 mg/kg/day. Body weight was decreased on days 4 and 21 in pups of mothers dosed at 100 mg/kg/day; pup body weight was decreased at birth and at days 4, 21, and 91 at 225 mg/kg/day. Pup development was delayed. In vitro, atorvastatin was not mutagenic or clastogenic in the following tests with and without metabolic activation: the Ames test with Salmonella typhimurium and Escherichia coli, the HGPRT forward mutation assay in Chinese hamster lung cells, and the chromosomal aberration assay in Chinese hamster lung cells. Atorvastatin was negative in the in vivo mouse micronucleus test.
+
+Signs and Symptoms of Overdose
+
+A retrospective pharmacovigilance study analyzed 311 pediatric ICSRs related to statin use from the WHO VigiBase, identifying 712 adverse drug reactions (ADRs). Musculoskeletal and general disorders were the most common. About 43% of reports were classified as serious, including rhabdomyolysis and hepatocellular injury. Eleven fatalities occurred, primarily in adolescents, following intentional overdose, often with other drugs. Overdose, accidental exposure, and off-label use were also frequent. These findings suggest that while statins in the pediatric population, especially adolescents, require careful monitoring due to rare but serious risks, they emphasize the need for psychosocial evaluation and safe prescribing practices. Rhabdomyolysis is a rare but serious adverse effect of statins, especially when combined with drugs that increase statin exposure. Laboratory investigations include increased CPK and myoglobinuria. Rhabdomyolysis can lead to acute kidney injury; therefore, serum creatinine levels and electrolytes should be obtained.
+
+Management of Overdose
+
+There are no antidotes available for atorvastatin overdose. Patients should be monitored for adverse events and provided with supportive care. Management of statin-induced rhabdomyolysis involves prompt discontinuation of the statin and initiation of intravenous hydration to prevent acute kidney injury. Correct electrolyte disturbances, and if hyperkalemia is present (potassium >6 mmol/L), begin electrocardiogram monitoring and treat with insulin-dextrose therapy. Continue follow-up to assess for acute kidney injury and electrolyte balance. If statin-associated autoimmune myopathy develops, treat with corticosteroids, methotrexate, intravenous immunoglobulin, or rituximab. Correct electrolyte disturbances, and if hyperkalemia is present (potassium >6 mmol/L), begin electrocardiogram monitoring and treat with insulin-dextrose therapy. Continue follow-up to assess for acute kidney injury and electrolyte balance. Once stable, consider restarting a statin, such as pravastatin, at the lowest effective dose, only with clinical caution. Avoid the concomitant use of fibrates.
+
+If statin-associated immune-mediated necrotizing myopathy develops, treat with steroids, rituximab, methotrexate, and intravenous immunoglobulin. In severe cases, contact the Poison Control Center at 1-800-222-1222 for the latest information.
+
+Atorvastatin selectively and competitively inhibits the hepatic enzyme HMG-CoA reductase. As HMG-CoA reductase is responsible for converting HMG-CoA to mevalonate in the cholesterol biosynthesis pathway, this results in a subsequent decrease in hepatic cholesterol levels. Decreased hepatic cholesterol levels stimulates upregulation of hepatic LDL-C receptors which increases hepatic uptake of LDL-C and reduces serum LDL-C concentrations.
+
+#### Hepatotoxicity
+
+Atorvastatin therapy is associated with mild, asymptomatic and usually transient serum aminotransferase elevations in 1% to 3% of patients but levels above 3 times ULN in less than 1%. In summary analyses of large scale studies with prospective monitoring, ALT elevations above 3 times the upper limit of normal (ULN) occurred in 0.7% of atorvastatin treated versus 0.3% of placebo recipients. These elevations were more common with higher doses of atorvastatin, being 2.3% with 80 mg daily. Most elevations were self-limited and did not require dose modification.
+
+Atorvastatin is also associated with frank, clinically apparent hepatic injury but this is rare, occurring in approximately 1 in 10,000 treated patients. The clinical presentation of atorvastatin hepatotoxicity varies greatly from simple cholestatic hepatitis to mixed forms, to frankly hepatocellular injury. The latency to onset of injury is also highly variable ranging from 1 month to several years. However, most cases arise within 6 months of starting atorvastatin or several months after a dose escalation. The most common presentation is a cholestatic hepatitis that tends to be mild-to-moderate in severity and self-limiting in course (Cases 1 and 2). Atorvastatin hepatotoxicity can also present with a distinctly hepatocellular pattern of injury with marked elevations in serum aminotransferase levels and minimal or no increase in alkaline phosphatase. Rash, fever and eosinophilia are uncommon, but at least one-third of hepatocellular cases have features of autoimmunity, marked by high immunoglobulin levels, ANA or SMA positivity and liver biopsy findings that resemble autoimmune hepatitis (Cases 3 and 4). These autoimmune cases usually resolve once atorvastatin is stopped, although they may require corticosteroid therapy for resolution. Strikingly, however, some cases of apparent autoimmune hepatitis caused by atorvastatin do not resolve with stopping the medication but are self-sustained and require long term immunosuppressive therapy. It is unclear whether these cases of persistent autoimmune hepatitis are caused by the statin therapy or are triggered by statin in a susceptible host. Another possibility is that the association is coincidental and represents a de novo onset of autoimmune hepatitis in someone who happens to be taking a statin.
+
+Likelihood score: A (well known cause of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+atorvastatin
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+#### Carcinogen Classification
+
+◉ Summary of Use during Lactation
+
+The consensus opinion is that women taking a statin should not breastfeed because of a concern with disruption of infant lipid metabolism. However, others have argued that children homozygous for familial hypercholesterolemia are treated with statins beginning at 1 year of age, that statins have low oral bioavailability, and risks to the breastfed infant are low, especially with rosuvastatin and pravastatin. Some evidence indicates that amounts of atorvastatin and its metabolites are milk are very low and it can be taken by nursing mothers with no obvious developmental problems in their infants. Until more data become available, an alternate drug may be preferred, especially while nursing a newborn or preterm infant.
+
+◉ Effects in Breastfed Infants
+
+In a case series of patients with homozygous familial hypercholesterolemia, 6 patients breastfed 11 infants after restarting statin therapy postpartum. The specific statin used by these women was not reported, most of the women on statin therapy were using atorvastatin, either 40 or 80 mg, daily. Normal early child development was reported for all offspring. Children started school at the appropriate age and no learning difficulties were reported.
+
+Two women who were taking atorvastatin in doses of 20 and 40 mg daily partially breastfed their infants. Mothers reported no infant adverse effects and no concerns about their development.
+
+◉ Effects on Lactation and Breastmilk
+
+Gynecomastia has been reported in men taking atorvastatin. Serum prolactin was normal in one case where it was measured. In another case, possible rosuvastatin-induced gynecomastia resolved after the patient’s medication was changed to atorvastatin.
+
+Three women who were taking atorvastatin in doses of 20, 40 and 80 mg once daily donated milk samples at 0, 1, 2, 4, 6, 8, 10, 12, and 24 hours after their dose. Aliquots of complete milk collections were analyzed for cholesterol. Milk cholesterol levels were within previously established norms in the range of 10 mg/dL.
+
+#### Exposure Routes
+
+Atorvastatin is rapidly absorbed after oral administration with maximum plasma concentrations achieved in 1 to 2 hours. The absolute bioavailability of atorvastatin (parent drug) is approximately 14% and the systemic availability of HMG-CoA reductase inhibitory activity is approximately 30%. The low systemic bioavailability is due to presystemic clearance by gastrointestinal mucosa and first-pass metabolism in the liver.
+
+#### Adverse Effects
+
+Common adverse effects for patients taking atorvastatin include arthralgia, dyspepsia, diarrhea, nausea, nasopharyngitis, insomnia, urinary tract infection, and pain in the extremities.
+
+Myopathies have occurred in patients taking atorvastatin, including muscle aches, muscle tenderness, or muscle weakness, with elevated creatine phosphokinase greater than ten times the upper limit of normal. Rhabdomyolysis has been reported in patients using atorvastatin. Patients with impaired renal function may be at increased risk of developing rhabdomyolysis. Using atorvastatin in combination with other medications that increase atorvastatin plasma concentrations increases the risk for myopathies and rhabdomyolysis. Management of statin-induced myopathies includes temporarily holding therapy, switching to an alternative statin, or reducing the dose.
+
+Some data suggest that statins may increase the risk of developing diabetes mellitus. In 2012, the FDA added safety label changes to statin safety labeling, indicating that these medications have been shown to increase glycosylated hemoglobin and fasting serum glucose levels. The ACC/AHA guidelines group and other experts state that the risk-reducing benefits of statin therapy outweigh the generally mild rise in serum glucose levels or new-onset diabetes. Clinicians are encouraged to use this opportunity to discuss healthy lifestyle measures with their patients, including weight loss, engaging in regular exercise, and maintaining a balanced diet.
+
+Atorvastatin can cause abnormalities in liver function tests. If patients develop serum transaminases that are more than three times the upper limit of normal, plasma concentrations require more frequent monitoring until normalized, or atorvastatin therapy should undergo dose reduction or be discontinued.
+
+Drug-Drug Interactions
+
+* Using atorvastatin with potent CYP3A4 inhibitors can lead to increased plasma concentrations, which may enhance adverse events, including myopathy. OATP1B1 inhibitors can increase the bioavailability of atorvastatin.
+
+* CYP3A4 inducers may cause decreased plasma concentrations of atorvastatin.
+
+* Patients taking digoxin should undergo monitoring when starting atorvastatin, as plasma concentrations of digoxin may increase.
+
+* Atorvastatin may also increase drug concentrations of norethindrone and ethinyl estradiol.
+
+#### Toxicity Data and Values
+
+Atorvastatin
+
+0.2
+
+1.0
+
+The dosage range of atorvastatin calcium tablets is 10 to 80 mg once daily.
+
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 10 mg/day, Lowest Therapeutic Dose (LTD): 0.1 mg/kg-day, and Screening Dose: 0.00004 mg/kg-day.
+
+30-Nov-20
+
+##### Toxicity Data
+
+Generally well-tolerated. Side effects may include myalgia, constipation, asthenia, abdominal pain, and nausea. Other possible side effects include myotoxicity (myopathy, myositis, rhabdomyolysis) and hepatotoxicity. To avoid toxicity in Asian patients, lower doses should be considered.
+
+#### Interactions
+
+Concomitant use of atorvastatin with efavirenz may result in reductions in plasma concentrations of atorvastatin. Following concomitant use of atorvastatin (10 mg daily for 3 days) and efavirenz (600 mg once daily for 14 days), atorvastatin peak plasma concentration and AUC were decreased by 1 and 41%, respectively.
+
+Concomitant use of atorvastatin (80 mg once daily for 14 days) and digoxin (0.25 mg once daily for 20 days) resulted in 20 and 15% increases in digoxin peak plasma concentration and AUC, respectively. Therefore, patients receiving such concomitant therapy should be monitored appropriately.
+
+Concomitant use of atorvastatin and azole antifungals (e.g., itraconazole) increases the risk of myopathy or rhabdomyolysis. Following concomitant use of atorvastatin (40 mg as a single dose) and itraconazole (200 mg once daily for 4 days), atorvastatin peak plasma concentration and area under the plasma concentration-time curve (AUC) were increased by 20% and 3.3-fold, respectively. Clinicians considering concomitant use of atorvastatin and itraconazole or other azole antifungals should weigh the benefits and risks of such concomitant therapy. During concomitant therapy with itraconazole, the lowest necessary dosage of atorvastatin should be employed, and dosage of atorvastatin should not exceed 20 mg daily. Patients receiving concomitant therapy with atorvastatin and azole antifungals should be monitored for manifestations of muscle pain, tenderness, or weakness, particularly during the initial months of therapy and following an increase in dosage of either drug.
+
+Concomitant use of atorvastatin and cyclosporine increases the risk of myopathy or rhabdomyolysis. Following concomitant use of atorvastatin (10 mg daily for 28 days) and cyclosporine (5.2 mg/kg daily), atorvastatin peak plasma concentration and AUC were increased by 10.7- and 8.7-fold, respectively. Concomitant use of atorvastatin and cyclosporine should be avoided.
+
+For more Interactions (Complete) data for ATORVASTATIN (27 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+#### Medical Surveillance
+
+Primarily because of the safety data from the clinical trials, it is reasonable to measure alanine aminotransferase (ALT) at baseline at 3-6 months after therapy is initiated or after increasing the dose. If the ALT values are normal, it is not necessary to repeat the ALT test more than every 6-12 months. /Statins/
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Cases of fatal and nonfatal hepatic failure have been reported rarely in patients receiving statins, including atorvastatin, during postmarketing surveillance.
+
+/SIGNS AND SYMPTOMS/ Rhabdomyolysis with acute renal failure secondary to myoglobinuria has been reported rarely in patients receiving statins, including atorvastatin.
+
+/SIGNS AND SYMPTOMS/ Lipitor is contraindicated in women who are or may become pregnant. Serum cholesterol and triglycerides increase during normal pregnancy. Lipid lowering drugs offer no benefit during pregnancy because cholesterol and cholesterol derivatives are needed for normal fetal development. Atherosclerosis is a chronic process, and discontinuation of lipid-lowering drugs during pregnancy should have little impact on long-term outcomes of primary hypercholesterolemia therapy.
+
+/EPIDEMIOLOGY STUDIES/ ...In a prospective, observational cohort study with a comparison group to examine a fetal toxicity risk of statins, we followed 64 pregnant women taking statins, and 64 comparison group women without exposure to known teratogens. The statin group women were exposed to atorvastatin (n=46), simvastatin (n=9), pravastatin (n=6), or rosuvastatin (n=3) during the first trimester. There was no difference in the rate of major malformations between the statin group (1/46 live birth: 2.2%) and the comparison group (1/52 live birth: 1.9%, p=0.93). Similarly, there were no statistical differences between the statin and comparison groups in live births (71.9% vs 81.2%), spontaneous abortions (14: 21.9% vs 11: 17.2%), therapeutic abortions (3: 4.7% vs 0: 0%) and stillbirths (1: 1.5% vs 1: 1.6%). Gestational age at birth (38.4+/-2.8 weeks vs 39.3+/-1.3 weeks: M+/-S.D., p=0.04) and birth weight (3.14+/-0.68 kg vs 3.45+/-0.42 kg, p=0.01) were lower in the statin group. The absolute risk of teratogenicity of statins, if any, appears relatively small.
+
+For more Human Toxicity Excerpts (Complete) data for ATORVASTATIN (13 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ This study aimed to investigate atorvastatin-induced hepatotoxicity in diabetic rats induced by high-fat diet combined with streptozotocin. The results showed that 40 mg/kg atorvastatin was lethal to diabetic rats, whose mean survival time was 6.2 days. Severe liver injury also occurred in diabetic rats treated with 10 mg/kg and 20 mg/kg atorvastatin. The in vitro results indicated that atorvastatin cytotoxicity in hepatocytes of diabetic rats was more severe than normal and high-fat diet feeding rats. Expressions and activities of hepatic Cyp3a and SLCO1B1 were increased in diabetic rats, which were highly correlated with hepatotoxicity. Antioxidants (glutathione and N-Acetylcysteine), Cyp3a inhibitor ketoconazole and SLCO1B1 inhibitor gemfibrozil suppressed cytotoxicity and ROS formation in primary hepatocytes of diabetic rats. In HepG2 cells, up-regulations of CYP3A4 and SLCO1B1 potentiated hepatotoxicity and ROS generation, whereas knockdowns of CYP3A4 and SLCO1B1 as well as CYP3A4/SLCO1B1 inhibitions showed the opposite effects. Phenobarbital pretreatment was used to induce hepatic Cyp3a and SLCO1B1 in rats. Phenobarbital aggravated atorvastatin-induced hepatotoxicity, while decreased plasma exposure of atorvastatin. All these findings demonstrated that the upregulations of hepatic Cyp3a and SLCO1B1 in diabetic rats potentiated atorvastatin-induced hepatotoxicity via increasing ROS formation.
+
+/LABORATORY ANIMALS: Subchronic or Prechronic Exposure/ By using fura-2 cytofluorimetry on intact extensor digitorum longus muscle fibers, here we provided the first evidence that 2 months in vivo chronic treatment of rats with fluvastatin (5 and 20 mg/kg) and atorvastatin (5 and 10 mg/ kg) caused an alteration of calcium homeostasis. All treated animals showed a significant increase of resting cytosolic calcium [Ca2+]i, up to 60% with the higher fluvastatin dose and up to 20% with the other treatments. The [Ca2+]i rise induced by statin administration was not due to an increase of sarcolemmal permeability to calcium. Furthermore, the treatments reduced caffeine responsiveness. In vitro application of fluvastatin caused changes of [Ca2+]i, resembling the effect obtained after the in vivo administration. Indeed, fluvastatin produced a shift of mechanical threshold for contraction toward negative potentials and an increase of resting [Ca2+]i. By using ruthenium red and cyclosporine A, we determined the sequence of the statin-induced Ca2+ release mechanism. Mitochondria appeared as the cellular structure responsible for the earlier event leading to a subsequent large sarcoplasmic reticulum Ca2+ release. In conclusion, we suggest that calcium homeostasis alteration may be a crucial event for myotoxicity induced by this widely used class of hypolipidemic drugs.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ A 2-year carcinogenicity study in mice given 100, 200, or 400 mg/kg/day resulted in a significant increase in liver adenomas in high-dose males and liver carcinomas in high-dose females. These findings occurred at plasma AUC (0-24) values of approximately 6 times the mean human plasma drug exposure after an 80 mg oral dose.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ In a 2-year carcinogenicity study in rats at dose levels of 10, 30, and 100 mg/kg/day, 2 rare tumors were found in muscle in high-dose females: in one, there was a rhabdomyosarcoma and, in another, there was a fibrosarcoma. This dose represents a plasma AUC (0-24) value of approximately 16 times the mean human plasma drug exposure after an 80 mg oral dose.
+
+For more Non-Human Toxicity Excerpts (Complete) data for ATORVASTATIN (18 total), please visit the HSDB record page.
+
+#### Ongoing Test Status
+
+#### Populations at Special Risk
+
+Ethnicity plays a modulating role in atorvastatin pharmacokinetics (PK), with Asian patients reported to have higher exposure compared with Caucasians.
+
+Atorvastatin should be used with caution in patients who consume substantial amounts of alcohol and/or have a history of liver disease. The drug is contraindicated in patients with active liver disease or unexplained, persistent elevations in serum aminotransferase concentrations.
+
+In a post-hoc analysis of the Stroke Prevention by Aggressive Reduction in Cholesterol Levels (SPARCL) study in hypercholesterolemic patients without clinically evident coronary heart disease (CHD) who had a stroke or transient ischemic attack (TIA) within the past 1-6 months, therapy with high-dose atorvastatin (80 mg daily) for a median of 4.9 years was associated with a higher incidence of hemorrhagic stroke (2.3%) compared with placebo (1.4%). The incidence of fatal hemorrhagic stroke was similar between atorvastatin and placebo, while the incidence of nonfatal hemorrhagic stroke was substantially higher with atorvastatin (1.6%) compared with placebo (0.7%). Among patients receiving atorvastatin, those with a history of hemorrhagic or lacunar stroke at study entry were at increased risk of developing hemorrhagic stroke.
+
+The risk of myopathy or rhabdomyolysis is increased in geriatric patients (65 years of age or older) and in patients with uncontrolled hypothyroidism or renal impairment. Patients with renal impairment should be more closely monitored for adverse musculoskeletal effects. The risk of myopathy and/or rhabdomyolysis also is increased when atorvastatin is used concomitantly with cyclosporine, fibric acid derivatives, antilipemic dosages (1 g daily or higher) of niacin, or potent inhibitors of cytochrome P-450 (CYP) isoenzyme 3A4 (e.g., azole antifungals, certain macrolide antibiotics, certain HIV protease inhibitors or ritonavir-boosted protease inhibitor regimens, certain hepatitis C virus [HCV] protease inhibitors). Myopathy, including rhabdomyolysis, has been reported following concomitant use of atorvastatin and colchicine.
+
+### Ecological Information
+
+#### Ecotoxicity Values
+
+EC50; Species: Xenopus laevis (African Clawed Frog) blastula; Conditions: freshwater, renewal, 23 °C, pH 6.5-9, hardness 16-400 mg/L CaCO3; Concentration: 23100 ug/L for 96 hr; Effect: development, increased deformation /98.0% purity/
+
+EC50; Species: Hyalella azteca (Scud) age 7-14 days; Conditions: freshwater, renewal, 22.4 °C, pH 7.7, hardness 0.13 mmol, dissolved oxygen 6.5 mg/L; Concentration: 2400 ug/L for 10 days (95% confidence interval: 1300-3560 ug/L); Effect: growth, decreased weight /> or=99% purity/
+
+LC50; Species: Hyalella azteca (Scud) age 7-14 days; Conditions: freshwater, renewal, 22.4 °C, pH 7.7, hardness 0.13 mmol, dissolved oxygen 6.5 mg/L; Concentration: 1500 ug/L for 10 days (95% confidence interval: 1100-1970 ug/L) /> or=99% purity/
+
+EC50; Species: Lemna gibba (Inflated Duckweed); Conditions: freshwater, renewal, 25 °C; Concentration: 214 ug/L for 7 days (95% confidence interval: 157-272 ug/L); Effect: growth, decreased biomass /98% purity/
+
+For more Ecotoxicity Values (Complete) data for ATORVASTATIN (10 total), please visit the HSDB record page.
+
+#### Ecotoxicity Excerpts
+
+/AQUATIC SPECIES/ The presence of pharmaceutical substances in the municipal effluents is currently considered the principal source of bio-active molecule emissions into aquatic environments. This study analyzes the genotoxic damage caused by gemfibrozil and atorvastatin, two regulators of the hematic level of lipids, and sildenafil citrate, a vasodilator, on the teleost Danio rerio. The genotoxicity of these three compounds was evaluated using the comet assay, diffusion assay, and RAPD-PCR. The alkaline version (pH 12.1) of the comet assay was used for the erythrocytes of the zebrafish to evaluate the presence of single strand DNA breaks. Furthermore, the diffusion assay was used to estimate the number of apoptotic cells. The fish were treated with the three pharmacological agents at the average concentrations previously found at some Italian treatment plants and were then sacrificed from 5 to 35 days after exposure. The data of the comet assay showed a statistically significant loss of DNA integrity after 5 days of exposure to atorvastatin and after one week of exposure to gemfibrozil. This damage was, however, repaired after 14 days. Sildenafil citrate produced, instead, a statistically significant loss of DNA integrity at the concentrations found only after 35 days of exposure. The genotoxicity at the molecular level was tested by RAPD-PCR. The results from this investigation are in agreement with those from two other tests, confirming the efficacy of the use of the three experimental approaches for the complete evaluation of genotoxic damage.
+
+/AQUATIC SPECIES/ ...The toxicity of four /pharmaceuticals and personal care products/ (PPCPs)-the lipid regulator atorvastatin (ATO), the antiepileptic drug carbamazepine (CBZ), the synthetic hormone 17a-ethinylestradiol (EE2), and the antimicrobial triclosan (TCS)-to the midge Chironomus tentans and the freshwater amphipod Hyalella azteca /was examined/ in 10-day waterborne exposures. The toxicity of the four compounds varied between 0.20 and 47.3 mg/L (median lethal concentration), with a relative toxicity ranking of TCS > EE2 > ATO > CBZ. Hyalella azteca was more sensitive than C. tentans to these compounds. The toxicity data were used in a hazard quotient approach to evaluate the risk posed by the four PPCPs to benthic invertebrates and other aquatic organisms. For each compound, a hazard quotient was calculated by dividing the lowest toxicity value by the highest exposure value found in the literature, to which an uncertainty factor was applied. With hazard quotients of 3.55 to 11.5, we conclude that potential risks exist toward benthic invertebrates for the toxicity of TCS and CBZ and that further investigations of these compounds are required to characterize more completely the risks to benthic organisms. In contrast, our data also indicate that considering the low concentrations currently detected in the environment, ATO and EE2 pose negligible risks to benthic invertebrates.
+
+/AQUATIC SPECIES/ ...The aim of the present study was to quantify the cytotoxic effects of acid and lactone forms of two statins, atorvastatin and simvastatin, as well as selected metabolites (ortho- and para-hydroxy atorvastatin acid, ortho-hydroxy atorvastatin lactone, simvastatin hydroxyl carboxylic acid, and 3''hydroxy simvastatin lactone) to hepatocytes from rainbow trout (Oncorhynchus mykiss). Hepatocytes were exposed for 24, 48, and 72 hr to different concentrations of each test substance (0.4-400 uM). Cytotoxicity was measured as metabolic inhibition and loss of membrane integrity with the fluorescent probes alamar blue (AB) and 5-carboxyfluorescein diacetate, acetoxymethyl ester (CFDA-AM), respectively. Atorvastatin, simvastatin, and ortho-hydroxy atorvastatin lactone had dose-dependent cytotoxic effects on hepatocytes. Simvastatin was more toxic than atorvastatin and the lactone form more toxic than the acid form. Exposure time affected atorvastatin and ortho-hydroxy atorvastatin lactone but not simvastatin toxicity.
+
+Atorvastatin's production and administration as a medication may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 7.0X10-25 mm Hg at 25 °C indicates atorvastatin will exist solely in the particulate phase in the atmosphere. Particulate-phase atorvastatin will be removed from the atmosphere by wet and dry deposition. Atorvastatin contains chromophores that absorb at wavelengths >290 nm and, therefore, may be susceptible to direct photolysis by sunlight. If released to soil, atorvastatin is expected to have moderate mobility based upon an estimated Koc of 400. The estimated pKa1 of atorvastatin is 4.3, indicating that this compound will exist partially in the anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 2.4X10-23 atm-cu m/mole. Atorvastatin is not expected to volatilize from dry soil surfaces based upon its vapor pressure. 80-90% removal during aerobic wastewater treatment suggests that biodegradation may be an important environmental fate process in soil and water. If released into water, atorvastatin is expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 60 suggests the potential for bioconcentration in aquatic organisms is moderate. Hydrolysis is not expected to be an important environmental fate process since this compound lacks functional groups that hydrolyze under environmental conditions (pH 5 to 9). Occupational exposure to atorvastatin may occur through inhalation and dermal contact with this compound at workplaces where atorvastatin is produced or used. Monitoring data indicate that the general population may be exposed to atorvastatin via inhalation of dermal contact with ingestion of contaminated water, and medical administration of atorvastatin. (SRC)
+
+#### Artificial Pollution Sources
+
+Atorvastatin's production and administration as a medication(1) may result in its release to the environment through various waste streams(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 400(SRC), determined from an estimated log Kow of 6.36(2) and a regression-derived equation(2), indicates that atorvastatin is expected to have moderate mobility in soil(SRC). The estimated pKa1 of atorvastatin is 4.3(3), indicating that this compound will exist partially in the anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(4). Volatilization of atorvastatin from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 2.4X10-23 atm-cu m/mole(SRC), using a fragment constant estimation method(5). Atorvastatin is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 7.0X10-25 mm Hg at 25 °C(SRC), determined from a fragment constant method(2). 80-90% removal during aerobic wastewater treatment(6) suggests that biodegradation may be an important environmental fate process in soil(SRC).
+
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 400(SRC), determined from an estimated log Kow of 6.36(2) and a regression-derived equation(2), indicates that atorvastatin is expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(3) based upon an estimated Henry's Law constant of 2.4X10-23 atm-cu m/mole(SRC), developed using a fragment constant estimation method(4). According to a classification scheme(5), an estimated BCF of 60(SRC), from its estimated log Kow(2) and a regression-derived equation(2), suggests the potential for bioconcentration in aquatic organisms is moderate(SRC). 80-90% removal during aerobic wastewater treatment(6) suggests that biodegradation may be an important environmental fate process in water(SRC).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), atorvastatin, which has an estimated vapor pressure of 7.0X10-25 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), is expected to exist solely in the particulate phase in the ambient atmosphere. Particulate-phase atorvastatin may be removed from the air by wet and dry deposition(SRC). Atorvastatin contains chromophores that absorb at wavelengths >290 nm(3) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Biodegradation
+
+AEROBIC: Atorvastatin, present at 1 mg/L, was 80-90% removed using an activated sludge biomass from a wastewater treatment plant located in southeastern US. <10% sorption occurred(1).
+
+#### Environmental Abiotic Degradation
+
+Atorvastatin is not expected to undergo hydrolysis in the environment due to the lack of functional groups that hydrolyze under environmental conditions(1). Atorvastatin contains chromophores that absorb at wavelengths >290 nm(1) and, therefore, may be susceptible to direct photolysis by sunlight(SRC). Atorvastatin, present at 10 uM in solution, photodegraded rapidly when exposed to a Xe lamp at lamp intensity of 765 w/sq m suggesting photodegradation in sunlit water may be an important fate process(2).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 60 was calculated in fish for atorvastatin(SRC), using an estimated log Kow of 6.36(1) and a regression-derived equation(1). According to a classification scheme(2), this BCF suggests the potential for bioconcentration in aquatic organisms is moderate(SRC). No bioconcentration was observed in rainbow trout (Oncorhynchus mykiss) which were exposed over an 8-day period(3).
+
+#### Soil Adsorption/Mobility
+
+The Koc of atorvastatin is estimated as 400(SRC), using an estimated log Kow of 6.36(1) and a regression-derived equation(1). According to a classification scheme(2), this estimated Koc value suggests that atorvastatin is expected to have moderate mobility in soil. The estimated pKa1 of atorvastatin is 4.3(3), indicating that this compound will exist partially in the anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(4).
+
+#### Volatilization from Water/Soil
+
+The Henry's Law constant for atorvastatin is estimated as 2.4X10-23 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that atorvastatin is expected to be essentially nonvolatile from water and moist soil surfaces(2). Atorvastatin is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 6.9X10-25 mm Hg(SRC), determined from a fragment constant method(3).
+
+#### Environmental Water Concentrations
+
+DRINKING WATER: Atorvastatin was detected in 3 of 19 US drinking water treatment plants: 19 source water samples contained a median concentration of 0.80 ng/L. It was not detected in related 18 samples of finished waters or 15 distribution systems. Sampling was conducted from 2006-2007(1).
+
+SURFACE WATER: Atorvastatin was detected at <0.50-2.6 ng/L in 6 surface water samples from the Han River and at 0.9-14 ng/L in 4 samples from an effluent dominated creek water that flows into the Han River in Seoul, South Korea; samples were collected Sept 30, 2008(1). The compound was reported at a maximum concentration of 198 ng/L in surface water samples from northern and central Italy, reviewed from 1997-2013(2). A concentration range of not detected to 52.3 ng/L was reported for the Elbe River, northeast Spain, sampled in December 2009(3). Atorvastatin concentration range of 3.0-101.3 ng/L (median 6.8 ng/L) and a detection frequency of 4.7% was reported following sampling of the upper Tennessee River basin from December 2006 to October 2007(4). Atorvastatin exhibited a 50% frequency of detection in 7 surface water samples from the Great Lakes, with a concentration range of 0.0050-0.0150 ug/L, mean of 0.0088 ug/L(5).
+
+#### Effluent Concentrations
+
+Atorvastatin concentrations of 1.56 and 0.21 ug/L were reported in influent and effluent, respectively, at a wastewater treatment plant in southeastern US(1). Based on an annual consumption of 6496.94 kg/yr, the estimated atovastatin elimination from primary and secondary treatment processes was 56.25 and 58%, respectively, from wastewater facilities in Spain in 2009, giving a predicted environmental occurrence of 15.31 ng/L(2).
+
+#### Sediment/Soil Concentrations
+
+SEDIMENT: A concentration range of not detected to 2.99 ng/g was reported for sediments from the Elbe River, northeast Spain, sampled in December 2009(1).
+
+#### Probable Routes of Human Exposure
+
+Occupational exposure to atorvastatin may occur through inhalation and dermal contact with this compound at workplaces where atorvastatin is produced or used. Monitoring data indicate that the general population may be exposed to atorvastatin via inhalation of dermal contact with ingestion of contaminated water, and medical administration of atorvastatin. (SRC)
