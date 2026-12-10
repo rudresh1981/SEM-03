@@ -1,0 +1,238 @@
+# Salbutamol (PubChem CID 2083)
+## Drug and Medication Information
+### Drug Indication
+Salbutamol is indicated for (i) the symptomatic relief and prevention of bronchospasm due to bronchial asthma, chronic bronchitis, reversible obstructive airway disease, and other chronic bronchopulmonary disorders in which bronchospasm is a complicating factor, and/or (ii) the acute prophylaxis against exercise-induced bronchospasm and other stimuli known to induce bronchospasm.
+FDA Label
+FDA-Approved Indications
+### Drug Classes
+Breast Feeding; Lactation; Milk, Human; Anti-Asthmatic Agents; Bronchodilator Agents; Beta Adrenergic Agonists
+### WHO Essential Medicines
+Salbutamol
+Antiasthmatic and medicines for chronic obstructive pulmonary disease
+(1) Parenteral - General injections - IV: 500 Âµg per mL in 1 mL ampoule (as sulfate); 500 Âµg per mL in 5 mL ampoule (as sulfate); (2) Respiratory - Inhalation - solution: 100 Âµg per actuation in pressurized metered dose inhaler (as sulfate); 2.5 mg per 2.5 mL in 2.5 mL ampoule (as sulfate) for use in nebulizers; 5 mg per 2.5 mL in 2.5 mL ampoule (as sulfate) for use in nebulizers; 5 mg per mL in multi-dose bottle (as sulfate) for use in nebulizers
+(1) Chronic obstructive pulmonary disease; (2) Asthma
+### FDA Approved Drugs
+### FDA Orange Book
+### FDA National Drug Code Directory
+### Drug Labels
+### Clinical Trials
+#### ClinicalTrials.gov
+#### EU Clinical Trials Register
+### DEA Drug and Chemical Information
+Albuterol (Class: Other Substances, Added Date: 11-1999)
+### EMA Drug Information
+### Therapeutic Uses
+Bronchodilator; tocolytic
+Albuterol .... /is/ indicated for the symptomatic treatment of bronchial asthma and for treatment of reversible bronchospasm that may occur in association with bronchitis, pulmonary emphysema, and other obstructive airway diseases. /Included in US product labeling/
+Albuterol is indicated a a temporary treatment option for hyperkalemia in acute situations in pediatric patients. /NOT included in US product labeling/
+/ExpTher/ Orally inhaled albuterol has been used investigationally to prevent or alleviate episodes of muscle paralysis in the treatment of some patients with hyperkalemic familial periodic paralysis.
+### Drug Development Summary
+#### Max Phase
+Approved
+#### First Approval
+#### Black Box Warning
+Yes
+#### Availability Type
+Prescription Only
+#### Route of Administration
+Oral; Topical
+### Drug Warnings
+Tremor appears to be the most frequent reported adverse effect of albuterol, occurring in up to 20% of patients in clinical trials with various dosage forms of the drug. Other frequently reported adverse effects of albuterol include nervousness, nausea, tachycardia, palpitations, chest pain and dizziness. ...
+Albuterol also has been reported to cause maternal and fetal tachycardia and hyperglycemia (especially in patients with diabetes), as well as maternal hypotension, acute congestive heart failure, pulmonary edema, and death.
+Albuterol may delay preterm labor. Caution is recommended with use for bronchospasm in pregnant patients because of possible interference with uterine contractility.
+Pregnancy risk category: C /RISK CANNOT BE RULED OUT. Adequate, well controlled human studies are lacking, and animal studies have shown risk to the fetus or are lacking as well. There is a chance of fetal harm if the drug is given during pregnancy; but the potential benefits may outweigh the potential risk./
+For more Drug Warnings (Complete) data for ALBUTEROL (22 total), please visit the HSDB record page.
+### Drug Targets
+### Drug-Drug Interactions
+## Pharmacology and Biochemistry
+### Pharmacodynamics
+Salbutamol (INN) or albuterol (USAN), a moderately selective beta(2)-receptor agonist similar in structure to terbutaline, is widely used as a bronchodilator to manage asthma and other chronic obstructive airway diseases. The R-isomer, levalbuterol, is responsible for bronchodilation while the S-isomer increases bronchial reactivity. The R-enantiomer is available and sold in its pure form as levalbuterol and subsequently may produce fewer side-effects with only the R-enantiomer present - although this has not been formally demonstrated. After oral and parenteral administration, stimulation of the beta receptors in the body, both beta-1 and beta-2, occurs because (a) beta-2 selectivity is not absolute, and (b) higher concentrations of salbutamol occur in the regions of these receptors with these modes of administration. This results in the beta-1 effect of cardiac stimulation, though not so much as with isoprenaline, and beta-2 effects of peripheral vasodilatation and hypotension, skeletal muscle tremor, and uterine muscle relaxation. Metabolic effects such as hyperinsulinemia and hyperglycemia also may occur, although it is not known whether these effects are mediated by beta-1 or beta-2 receptors. The serum potassium levels have a tendency to fall.
+### MeSH Pharmacological Classification
+Agents that cause an increase in the expansion of a bronchus or bronchial tubes.
+Drugs that prevent preterm labor and immature birth by suppressing uterine contractions (TOCOLYSIS). Agents used to delay premature uterine activity include magnesium sulfate, beta-mimetics, oxytocin antagonists, calcium channel inhibitors, and adrenergic beta-receptor agonists. The use of intravenous alcohol as a tocolytic is now obsolete.
+Compounds bind to and activate ADRENERGIC BETA-2 RECEPTORS.
+### FDA Pharmacological Classification
+QF8SVZ843E
+ALBUTEROL
+Mechanisms of Action [MoA] - Adrenergic beta2-Agonists
+Established Pharmacologic Class [EPC] - beta2-Adrenergic Agonist
+Albuterol is a beta2-Adrenergic Agonist. The mechanism of action of albuterol is as an Adrenergic beta2-Agonist.
+ALBUTEROL
+beta2-Adrenergic Agonist [EPC]; Adrenergic beta2-Agonists [MoA]
+### ATC Code
+R03AC02
+R - Respiratory system
+R03 - Drugs for obstructive airway diseases
+R03C - Adrenergics for systemic use
+R03CC - Selective beta-2-adrenoreceptor agonists
+R03CC02 - Salbutamol
+R - Respiratory system
+R03 - Drugs for obstructive airway diseases
+R03A - Adrenergics, inhalants
+R03AC - Selective beta-2-adrenoreceptor agonists
+R03AC02 - Salbutamol
+QR - Respiratory system
+QR03 - Drugs for obstructive airway diseases
+QR03C - Adrenergics for systemic use
+QR03CC - Selective beta-2-adrenoreceptor agonists
+QR03CC02 - Salbutamol
+QR - Respiratory system
+QR03 - Drugs for obstructive airway diseases
+QR03A - Adrenergics, inhalants
+QR03AC - Selective beta-2-adrenoreceptor agonists
+QR03AC02 - Salbutamol
+R03AC02
+### Absorption, Distribution and Excretion
+Following inhalation, salbutamol acts topically on bronchial smooth muscle and the drug is initially undetectable in the blood. After 2 to 3 hours low concentrations are seen, due presumably to the portion of the dose which is swallowed and absorbed in the gut. In particular, the systemic levels of salbutamol are low after inhalation of recommended doses. A trial conducted in 12 healthy male and female subjects using a higher dose (1,080 mcg of albuterol base) showed that mean peak plasma concentrations of approximately 3 ng/mL occurred after dosing when salbutamol was delivered using propellant HFA-134a. The mean time to peak concentrations (Tmax) was delayed after administration of VENTOLIN (salbutamol) HFA (Tmax = 0.42 hours) as compared with CFC-propelled salbutamol inhaler (Tmax = 0.17 hours).
+After oral administration, 58-78% of the dose is excreted in the urine in 24 hours, approximately 60% as metabolites. A small fraction is excreted in the feces.
+The volume of distribution recorded for intravenously administered salbutamol has been recorded as 156 +/- 38 L.
+The renal clearance of salbutamol has been documented as 272 +/- 38 ml/min after oral administration and 291 +/- 70 ml/min after intravenous administration. Furthermore, the renal clearance of the predominant sulfate conjugate metabolite was recorded as 98.5 +/- 23.5 ml/min following oral administration.
+Elimination: Renal, 69 to 90% (60% as the metabolite). Fecal, 4%.
+Extended-release tablets: Availability is approximately 80% of that for tablets after a single dose, regardless of whether or not taken with food, but is 100% of that for immediate-release tablets at steady-state. Food decreases the rate of absorption without affecting bioavailability.
+Rapidly and well absorbed following oral administration.
+Time to peak concentration: Syrup: within 2 hours. Tablets: 2 to 3 hours.
+It is not known whether albuterol is distributed into human breast milk
+### Protein Binding
+Salbutamol is only weakly bound to plasma proteins.
+### Metabolism/Metabolites
+Salbutamol is not metabolized in the lung but is converted in the liver to the 4'-o-sulphate (salbutamol 4'-O-sulfate) ester, which has negligible pharmacologic activity. It may also be metabolized by oxidative deamination and/or conjugation with glucuronide. Salbutamol is ultimately excreted in the urine as free drug and as the metabolite.
+Metabolized through sulfate conjugation to its inactive 4'-O-sulfate ester by phenol sulphotransferase (PST). The (R)-enantiomer of albuterol is preferentially metabolized (ten fold) by PST compared to the (S)-enantiomer of albuterol.
+Hydrolyzed by esterases in tissue and blood to the active compound colterol. The drug is also conjugatively metabolized to salbutamol 4'-O-sulfate. Route of Elimination: Approximately 72% of the inhaled dose is excreted in the urine within 24 hours, 28% as unchanged drug and 44% as metabolite. Half Life: 1.6 hours
+### Biological Half-Life
+The elimination half-life of inhaled or oral salbutamol has been recorded as being between 2.7 and 5 hours while the apparent terminal plasma half-life of albuterol has been documented as being approximately 4.6 hours.
+Elimination: 3.8 to 6 hours.
+### Mechanism of Action
+In vitro studies and in vivo pharmacologic studies have shown that salbutamol has a preferential effect on beta2-adrenergic receptors compared with isoproterenol. Although beta2­ adrenoceptors are the predominant adrenergic receptors in bronchial smooth muscle and beta1 adrenoceptors are the predominant receptors in the heart, there are also beta2-adrenoceptors in the human heart comprising 10% to 50% of the total beta-adrenoceptors. The precise function of these receptors has not been established, but their presence raises the possibility that even selective beta2-agonists may have cardiac effects. Activation of beta2-adrenergic receptors on airway smooth muscle leads to the activation of adenyl cyclase and to an increase in the intracellular concentration of cyclic-3′,5′-adenosine monophosphate (cyclic AMP). This increase of cyclic AMP leads to the activation of protein kinase A, which inhibits the phosphorylation of myosin and lowers intracellular ionic calcium concentrations, resulting in relaxation. Salbutamol relaxes the smooth muscles of all airways, from the trachea to the terminal bronchioles. Salbutamol acts as a functional antagonist to relax the airway irrespective of the spasmogen involved, thus protecting against all bronchoconstrictor challenges. Increased cyclic AMP concentrations are also associated with the inhibition of release of mediators from mast cells in the airway. Salbutamol has been shown in most controlled clinical trials to have more effect on the respiratory tract, in the form of bronchial smooth muscle relaxation, than isoproterenol at comparable doses while producing fewer cardiovascular effects. Controlled clinical studies and other clinical experience have shown that inhaled albuterol, like other beta-adrenergic agonist drugs, can produce a significant cardiovascular effect in some patients, as measured by pulse rate, blood pressure, symptoms, and/or electrocardiographic changes. A measurable decrease in airway resistance is typically observed within 5 to 15 minutes after inhalation of salbutamol. The maximum improvement in pulmonary function usually occurs 60 to 90 minutes after salbutamol treatment, and significant bronchodilator activity has been observed to persist for 3 to 6 hours.
+Adrenergic bronchodilators act by stimulating beta2-adrenergic receptors in the lungs to relax bronchial smooth muscle, thereby relieving bronchospasm. /Adrenergic bronchodilators/
+Primarily stimulates beta2-adrenergic receptors, with some minor beta1-adrenergic activity.
+In vitro studies and in vivo pharmacologic studies have demonstrated that albuterol has a preferential effect on beta2-adrenergic receptors compared with isoproterenol. While it is recognized that beta2-adrenergic receptors are the predominant receptors in bronchial smooth muscle, date indicate that there is a population of beta2-receptors in the human heart existing in a concentration between 10% and 50% of cardiac beta-adrenergic receptors. The precise function of these receptors has not been established.
+Activation of beta2-adrenergic receptors on airway smooth muscle leads to the activation of adenylcyclase and to an increase in the intracellular concentration of cyclic-3',5'-adenosine monophosphate (cyclic AMP). This increase of cyclic AMP leads to the activation of protein kinase A, which inhibits the phosphorylation of myosin and lowers intracellular ionic calcium concentrations, resulting in relaxation. Albuterol relaxes the smooth muscles of all airways, from the trachea to the terminal bronchioles. Albuterol acts as a functional antagonist to relax the airway irrespective of the spasmogen involved, this protecting against all bronchoconstrictor challenges. Increased cyclic AMP concentrations are also associated with the inhibition of release of mediators from most cells in the airway.
+### Human Metabolite Information
+#### Tissue Locations
+Smooth Muscle
+## Toxicity
+### Toxicological Information
+#### Toxicity Summary
+Signs and Symptoms of Overdose
+An albuterol dose of 1 mg/kg is potentially toxic for children 6 or younger. Similar to other β2-adrenergic receptor agonists, albuterol has been shown to cause an increase in liver aminotransferase concentrations on rare occasions. This specific toxicity reaction is more common in other β2-adrenergic receptor agonists, such as terbutaline, which is administered in much greater quantities, such as in the context of abating uterine contractions. Although overdose from inhaled albuterol is rare, recognizing the signs of albuterol toxicity is clinically significant.
+Management of Overdose
+Diagnosis relies on a comprehensive evaluation, combining clinical assessments and laboratory findings. Essential indicators include tremors, hypokalemia, hyperglycemia, and cardiac arrhythmias. Acute albuterol toxicity can result in lactic acidosis. β2-adrenergic stimulation increases cAMP-mediated gluconeogenesis and lipolysis, leading to elevated plasma glucose levels. Consequently, there is an increased conversion to pyruvate and lactate. In instances of albuterol toxicity, hyperventilation typically stems from a compensatory response to metabolic acidosis rather than an indication of worsening respiratory distress requiring an increased albuterol requirement. The management of albuterol-induced hypokalemia should be approached cautiously, as the underlying mechanism involves a transcellular shift rather than a total body potassium deficit. Treatment primarily involves supportive measures, including discontinuing the offending agent and managing arrhythmias according to ACLS protocol.
+Salbutamol is a beta(2)-adrenergic agonist and thus it stimulates beta(2)-adrenergic receptors. Binding of albuterol to beta(2)-receptors in the lungs results in relaxation of bronchial smooth muscles. It is believed that salbutamol increases cAMP production by activating adenylate cyclase, and the actions of salbutamol are mediated by cAMP. Increased intracellular cyclic AMP increases the activity of cAMP-dependent protein kinase A, which inhibits the phosphorylation of myosin and lowers intracellular calcium concentrations. A lowered intracellular calcium concentration leads to a smooth muscle relaxation and bronchodilation. In addition to bronchodilation, salbutamol inhibits the release of bronchoconstricting agents from mast cells, inhibits microvascular leakage, and enhances mucociliary clearance.
+#### USGS Health-Based Screening Levels for Evaluating Water-Quality
+Albuterol
+Pharmaceutical
+Smith, C.D. and Nowell, L.H., 2024. Health-Based Screening Levels for evaluating water-quality data (3rd ed.). DOI:10.5066/F71C1TWP
+#### Drug Induced Liver Injury
+Drug Induced Liver Injury Rank (DILIrank 2.0)
+Albuterol
+vNo-DILI-concern
+0
+No match
+DOI:10.1016/j.drudis.2016.02.015
+Benchmark Dataset for the Liver Toxicity Knowledge Base (LTKB)
+albuterol
+AccuNeb®
+Adrenergics
+Not Applicable
+no-DILI-concern
+No Match
+DOI:10.1016/j.drudis.2011.05.007
+Drug-Induced Liver Injury Severity and Toxicity (DILIst)
+salbutamol
+DILI Negative
+Oral
+DOI:10.1016/j.drudis.2019.09.022
+#### Carcinogen Classification
+No indication of carcinogenicity to humans (not listed by IARC).
+#### Effects During Pregnancy and Lactation
+◉ Summary of Use during Lactation
+Although no published data exist on the use of albuterol by mouth or inhaler during lactation, data from the related drug, terbutaline, indicate that very little is expected to be excreted into breastmilk. The authors of several reviews and expert guidelines agree that use of inhaled bronchodilators is acceptable during breastfeeding because of the low bioavailability and maternal serum levels after use.
+◉ Effects in Breastfed Infants
+Relevant published information was not found as of the revision date.
+◉ Effects on Lactation and Breastmilk
+Relevant published information was not found as of the revision date.
+◈ What is albuterol?
+Albuterol (also called salbutamol) is a medication used for the treatment of asthma. It is in a class of medications called beta2-agonists. Beta2-agonists are called bronchodilators, meaning that they help to open the airways in the lungs. Albuterol is used in fast-acting inhalers for treatment of asthma. Some brand names are Asmavent®, Asmol® Proventil®, Respax®, Respolin®, Salamol®, Salbulin®, Salbuvent® and Ventolin®.Sometimes when people find out they are pregnant, they think about changing how they take their medication, or stopping their medication altogether. However, it is important to talk with your healthcare providers before making any changes to how you take this medication. Your healthcare providers can talk with you about the benefits of treating your condition and the risks of untreated illness during pregnancy. Untreated asthma increases the chance for complications for both the person who is pregnant and the baby. For more information, please see the MotherToBaby fact sheet on Asthma at https://mothertobaby.org/fact-sheets/asthma-and-pregnancy/.
+◈ I take albuterol. Can it make it harder for me to get pregnant?
+It is not known if albuterol can make it harder to get pregnant. Animal studies have shown no effect on fertility.
+◈ Does taking albuterol increase the chance for miscarriage?
+Miscarriage is common and can occur in any pregnancy for many different reasons. It is not known if albuterol increases the chance for miscarriage.
+◈ Does taking albuterol increase the chance of birth defects?
+Every pregnancy starts out with a 3-5% chance of having a birth defect. This is called the background risk. Although data is limited, studies do not suggest an increased chance for birth defects with the use of inhaled albuterol during pregnancy.One study looked at the use of five different inhaled beta2-agonist bronchodilators in the first trimester of pregnancy. This study did not find an increase in the number of birth defects with use of any of these medications. Of the 259 people who were pregnant in this study, 20 of them took albuterol. Another study found a link between albuterol use and several types of birth defects. However, this study could not rule out the influence of asthma. Other studies do not support the suggestion that albuterol causes an increased chance for a pattern of birth defects.Albuterol is considered a good medication to be used for asthma when a fast-acting inhaler is needed for immediate symptoms. It is important to treat asthma during pregnancy. Because albuterol is inhaled, it is absorbed into the body in lower amounts compared to pill / tablet forms of the medication. It is unknown how much, if any, of the medication reaches the developing baby. Research suggests that the amount is likely small. Use of a fast-acting albuterol inhaler more than two days per week can be a sign that asthma symptoms may not be well controlled. If so, talk with your healthcare provider about the best way to treat your asthma.
+◈ Does taking albuterol in pregnancy increase the chance of other pregnancy-related problems?
+Albuterol has been used in the second and third trimester of pregnancy to prevent preterm delivery (delivery before 37 weeks of pregnancy). For treatment of preterm delivery, albuterol was given in high oral doses (by mouth). Treatment with high oral doses has been associated with an increase in maternal and fetal heart rate and a drop in maternal blood pressure. These effects are temporary. Long term effects from increased fetal heart rate have not been reported. Treatment with inhaled albuterol at prescribed doses has not been shown to cause these effects.
+◈ Does taking albuterol in pregnancy affect future behavior or learning for the child?
+It is not known if albuterol can cause behavior or learning issues.
+◈ Breastfeeding while taking albuterol:
+There have not been any studies of people taking albuterol while breastfeeding. However, using an albuterol inhaler is not thought to cause high enough levels in the person’s bloodstream to pass into breast milk in large amounts. Inhaled bronchodilators are generally considered acceptable for use during breastfeeding. Be sure to talk to your healthcare provider about all your breastfeeding questions.
+◈ If a male takes albuterol, could it affect fertility (ability to get partner pregnant) or increase the chance of birth defects?
+There are no data to suggest that a father’s or sperm donor’s use of albuterol at the time of conception increases the chance for birth defects. In general, exposures that fathers or sperm donors have are unlikely to increase the risks to a pregnancy. For more information, please see the MotherToBaby fact sheet about Paternal Exposures at https://mothertobaby.org/fact-sheets/paternal-exposures-pregnancy/.
+#### Exposure Routes
+Systemic absorption is rapid following aerosol administration.
+#### Adverse Effects
+The primary adverse effects of albuterol therapy are tremors and nervousness, and although they can occur at any age, they are predominantly observed in children aged 2 to 6. Tremors result from the activation of β2-receptors found on motor nerve terminals, leading to an increase in intracellular cAMP. These adverse effects occur in approximately 1 in every 5 patients. Additional adverse effects include insomnia and nausea, which occur in approximately 1 in every 10 patients. Less common adverse effects may include fever, bronchospasm, vomiting, headache, dizziness, cough, allergic reactions, otitis media, epistaxis, increased appetite, urinary tract infections, dry mouth, gas, hyperhidrosis, pain, dyspepsia, hyperactivity, chills, lymphadenopathy, ocular pruritus, sweating, conjunctivitis, and dysphonia. Albuterol also has been shown to increase blood pressure levels and may cause hypokalemia. Although rare, occurrences of increased blood glucose concentrations, prolonged QTc interval, and ST-segment depression have been reported.
+Drug-Drug Interactions
+Tricyclic antidepressants (TCA) or monoamine oxidase inhibitors (MAOIs): Special attention is warranted when administering albuterol sulfate inhalation aerosol to individuals undergoing treatment with MAOIs or TCAs or within 2 weeks of discontinuing such agents. This is due to the potential for an amplified impact of albuterol on the cardiovascular system in these cases.
+Beta-blockers: Beta-blockers neutralize the pulmonary effects of beta-agonists, such as albuterol sulfate inhalation aerosol, and may also trigger severe bronchospasm in individuals with asthma. As a result, caution is recommended when contemplating nonselective beta-blocker therapy (eg, propranolol) for asthma patients. However, cardioselective beta-blockers may be considered in specific scenarios, such as post-myocardial infarction.
+Diuretics: Combining non-potassium–sparing diuretics, such as thiazide or loop diuretics, with beta-agonists, especially in doses higher than recommended, may worsen electrocardiographic (ECG) changes and hypokalemia. Although the clinical relevance of these effects remains uncertain, caution is advised when co-administering beta-agonists with non-potassium-sparing diuretics.
+Digoxin: Investigations following single-dose intravenous and oral administration of albuterol to normal volunteers receiving digoxin for 10 days have revealed average reductions of 16% and 22% in serum digoxin levels, respectively. Thus, it is advisable to carefully monitor serum digoxin levels for patients concurrently using digoxin and albuterol.
+#### Acute Effects
+#### Toxicity Data and Values
+##### EPA Human Health Benchmarks for Pharmaceuticals
+Albuterol
+0.1
+0.6
+The usual starting dosage for adults and children 12 years and older is 2 or 4 mg three or four times a day.
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 6 mg/day, Lowest Therapeutic Dose (LTD): 0.1 mg/kg-day, and Screening Dose: 0.00003 mg/kg-day.
+30-Jul-20
+##### Toxicity Data
+LD<sub>50</sub>=1100 mg/kg (orally in mice)
+##### Non-Human Toxicity Values
+LD50 Mouse oral > 2 g/kg
+##### Lethal Dose
+#### Interactions
+Following single-dose IV or oral administration of albuterol to healthy individuals who had received digoxin for 10 days, a 16-22% decrease in serum digoxin concentration was observed.
+Epinephrin, other orally inhaled sympathomimetic amines: May increase sympathomimetic effects and risk of toxicity. Avoid use together /with albuterol/.
+MAO inhibitors, tricyclic antidepressants: Serious cardiovascular effects and risk of toxicity. Avoid use together /with albuterol/.
+Propanolol, other beta blockers: May antagonize effects of albuterol. Use together cautiously.
+#### Antidote and Emergency Treatment
+Emergency and supportive measures; Maintain an open airway and assist ventilation if necessary. Treat coma, seizures, hypotension, hyperkalemia, and hypoglycemia if they occur. Treat bradycardia with atropine; isoproterenol; or cardiac pacing. Treat bronchospasm with nebulized bronchodilators. Continuously monitor the vital signs and ECG for at least 6 hours after ingestion /Beta-Adrenergic Blockers/.
+Specific drugs and antidotes; 1. Bradycardia and hypotension resistant to the above measures should be treated with glucagon, repeated as needed and followed by an infusion... . Epinephrine ... may also be used. Wide complex conduction defects caused by membrane-depressant poisoning may respond to sodium bicarbonate, as given for tricyclic antidepressant overdose. Torsade de pointes polymorphous ventricular tachycardia associated with QT prolongation resulting from sotalol poisoning can be treated with isoproterenol infusion, magnesium, or overdrive pacing. Correct of hypokalemia may also be useful /Beta-Adrenergic Blockers/.
+Decontamination; Prehospital. Administer activated charcoal if available. Hospital. Administer activated charcoal. Consider gastric lavage for large ingestions, especially involving propranolol. Gastric emptying is not necessary for small ingestions if activated charcoal can be given promptly /Beta-Adrenergic Blockers/.
+Enhanced elimination; Most beta blockers, especially the more toxic drugs such as propranolol, are highly lipophilic and have a large volume of distribution (Vd). For those with a relatively small volume of distribution coupled with a long half-life or low intrinsic clearance (eg, acebutolol, atenolol, nadolol, or sotalol), hemoperfusion, hemodialysis, or repeat-dose charcoal may be effective /Beta-Adrenergic Blockers/.
+Treatment of overdose: Withdrawal of albuterol. Symptomatic treatment. For tachyarrhythmias: Judicious use of a cardioselective beta-adrenergic blocking agent, if necessary; however, caution is necessary because of the possible induction of bronchospasm by the beta-blocker.
+#### Human Toxicity Excerpts
+/HUMAN EXPOSURE STUDIES/ During worldwide marketing experience, various congenital anomalies, including cleft palate and limb defects, have been reported in the offspring of patients being treated with albuterol. Some of the mothers were taking multiple medication during their pregnancies. No consistent pattern of defects can be discerned, and a relationship between albuterol use and congenital anomalies has not been established.
+/HUMAN EXPOSURE STUDIES/ This study was designed to determine the threshold dose for toxicity, the potential for serious medical complications, and the medical care required after unintentional albuterol ingestion in children. This study was prospective and descriptive. Data were obtained on pediatric albuterol ingestions evaluated emergently as reported to three regional poison control centers. Data elements included dose ingested, physical findings, medical treatment, and outcome. During 18 months, 78 patients who ingested albuterol and who received urgent medical evaluation were identified. Mean age was 2.8 years. The amount ingested ranged from 0.2 to 8.8 mg/kg. The most commonly reported signs of toxicity were tachycardia (57%, 44/78), widened pulse pressure (50%, 27/54), hyperglycemia (50%, 12/24), agitation (45%, 35/78), low serum carbon dioxide (42%, 10/24), vomiting (26%, 20/78), and hypokalemia (26%, 9/35). We found a threshold dose of 1 mg/kg for three or more signs of toxicity (P < 0.01). No patient required any specific treatment for toxicity. Seventy-two percent of patients were discharged from medical care within six hours of ingestion. Albuterol overdose in children causes a variety of cardiovascular, neuromuscular, and metabolic effects that are usually benign. The threshold dose for the development of three or more signs of toxicity is 1 mg/kg or three to 10 times the recommended daily dose. Toxicity is short-lived and does not require specific therapy or hospital admission in most cases.
+/SIGNS AND SYMPTOMS/ signs and symptoms of overdose including exaggeration of common adverse reactions, particularly angina, hypertension, hypokalemia, and seizures. Cardiac arrest may occur.
+/SIGNS AND SYMPTOMS/ Albuterol also has been reported to cause maternal and fetal tachycardia and hyperglycemia (especially in patients with diabetes), as well as maternal hypotension, acute congestive heart failure, pulmonary edema, and death.
+/CASE REPORTS/ Albuterol overdose can lead to tachycardia, hypotension, tremor, hypokalemia, and hyperglycemia in children. Hypoglycemia had been previously reported in only one child. A 3-year-old boy who ingested high-dose albuterol in this report /is described/. On arrival to the emergency department, the child was agitated and had noticeable restlessness, sinus tachycardia, mild hypokalemia (3.2 mEq/L), and hyperglycemia (187 mg/dL). Activated charcoal and intravenous hydration were given, and electrocardiogram monitoring was performed. Sinus tachycardia resolved within 4 to 6 hours. Hypoglycemia (45 mg/dL) was identified 4 hours after admission. The child recovered uneventfully within 24 hours with glucose replacement. This case suggests that hypoglycemia could be a late complication of acute albuterol overdose; thus, the period of observation should be extended in these cases.
+#### Non-Human Toxicity Excerpts
+/LABORATORY ANIMALS: Acute Exposure/ The oral median lethal dose of albuterol sulfate in mice is greater than 2000 mg/kg. In mature rats, the subcutaneous medial lethal dose of albuterol sulfate is 450 mg/kg. In young small rats the subcutaneous medial lethal dose is approximately 2000 mg/kg.
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ Studies in DC-1 mice for 18 months at dietary doses of up to 500 mg/kg (approximately 65 times the maximum recommended daily oral dose for adults on a mg/sq m basis or approximately 50 times the maximum recommended daily oral dose for children on a mg/sq m basis) and in Golden hamsters for 22 months at dietary doses of up to 50 mg/kg
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ Studies on Sprague-Dawley rats for 2 years at dietary doses of 2, 10, and 50 mg/kg of body weight (corresponding to 1/2, 3, and 15 times, respectively, the maximum recommended daily oral dose for adults on a mg/sq m of body surface area basis of 2/5, 2, and 10 times, respectively, the maximum recommended daily oral dose for children ona mg/sq m basis) found significant dose-related increases in the incidence of benign leiomyomas for the mesovarium.
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ A study in Stride Dutch rabbits at oral doses of 50 mg/kd (approximately 25 times the maximum recommended daily oral dose for adults on a mg/sq m basis) found cranioschisis in 7 of 19 (37%) fetuses.
+For more Non-Human Toxicity Excerpts (Complete) data for ALBUTEROL (6 total), please visit the HSDB record page.
+### Ecological Information
+#### Environmental Fate/Exposure Summary
+Albuterol's production and use as a bronchodilator may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 8.9X10-9 mm Hg at 25 °C indicates albuterol will exist solely in the particulate phase in the ambient atmosphere. Particulate-phase albuterol will be removed from the atmosphere by wet and dry deposition. If released to soil, albuterol is expected to have very high mobility based upon an estimated Koc of 23. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 6.4X10-16 atm-cu m/mole. The pKa1 and pKa2 of albuterol are 9.2 and 10.7, respectively, indicating that this compound will partially exist in the protonated form in the environment and cations generally adsorb more strongly to organic carbon and clay than their neutral counterparts. Biodegradation data were not available. If released into water, albuterol is not expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 3 suggests the potential for bioconcentration in aquatic organisms is low. Occupational exposure to albuterol may occur through dermal contact with this compound at workplaces where albuterol is produced or used. Monitoring data indicate that the general population may be exposed to albuterol via ingestion of drinking water and through the use of pharmaceutical products containing albuterol. (SRC)
+#### Artificial Pollution Sources
+Albuterol's production and use as a bronchodilator(1) may result in its release to the environment through various waste streams(SRC).
+#### Environmental Fate
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 23(SRC), determined from a water solubility of 1.41X10+4 mg/L(2) and a regression-derived equation(3), indicates that albuterol is expected to have very high mobility in soil(SRC). However, the estimated pKa of albuterol is 10(4), indicating that this compound may partially exist in the protonated form in the environment. Cations generally adsorb more strongly to organic carbon and clay than their neutral counterparts(5), suggesting that mobility may be much lower in some soils(SRC). Volatilization of albuterol from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 6.4X10-16 atm-cu m/mole(SRC), using a fragment constant estimation method(6). Albuterol is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 8.9X10-9 mm Hg(SRC), determined from a fragment constant method(7).
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 23(SRC), determined from a water solubility of 1.41X10+4 mg/L(2) and a regression-derived equation(3), indicates that albuterol is not expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(3) based upon an estimated Henry's Law constant of 6.4X10-16 atm-cu m/mole(SRC), developed using a fragment constant estimation method(4). The pKa1 and pKa2 of albuterol are 9.2 and 10.7(5), respectively, indicating that this compound will partially exist in the protonated in the environment and cations generally adsorb more strongly to suspended solids and sediment than their neutral counterparts(6). According to a classification scheme(7), an estimated BCF of 3(SRC), from its water solubility(2) and a regression-derived equation(3), suggests the potential for bioconcentration in aquatic organisms is low(SRC).
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), albuterol, which has an estimated vapor pressure of 8.9X10-9 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), is expected to exist solely in the particulate phase in the ambient atmosphere. Particulate-phase albuterol may be removed from the air by wet and dry deposition(SRC).
+#### Environmental Abiotic Degradation
+Albuterol exists as a particulate and therefore will be removed from the atmosphere by wet and dry deposition. (SRC)
+#### Environmental Bioconcentration
+An estimated BCF of 3 was calculated for albuterol(SRC), using a water solubility of 1.41X10+4 mg/L(1) and a regression-derived equation(2). According to a classification scheme(3), this BCF suggests the potential for bioconcentration in aquatic organisms is low(SRC).
+#### Soil Adsorption/Mobility
+The Koc of albuterol is estimated as 23(SRC), using a water solubility of 1.41X10+4 mg/L(1) and a regression-derived equation(2). According to a classification scheme(3), this estimated Koc value suggests that albuterol is expected to have very high mobility in soil. However, the estimated pKa1 and pKa2 values for albuterol are 9.2 and 10.7, respectively(4), indicating that this compound may partially exist in the protonated form in the environment. Cations generally adsorb more strongly to organic carbon and clay than their neutral counterparts(5), suggesting that mobility may be much lower in some soils(SRC).
+#### Volatilization from Water/Soil
+The Henry's Law constant for albuterol is estimated as 6.4X10-16 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that albuterol is expected to be essentially nonvolatile from water surfaces(2). Albuterol is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 8.9X10-9 mm Hg(SRC), determined from a fragment constant method(3).
+#### Environmental Water Concentrations
+SURFACE WATER: Albuterol was not detected in 84 samples from 139 streams sampled in the US as part of a U.S. Geological Survey pharmaceutical monitoring study conducted during 1999 through 2000(1). The compound has been reported in a separate survey at a maximum concentration of 0.035 ug/L in unspecified surface waters(2).
+#### Effluent Concentrations
+Albuterol has been reported in unspecified influent waters at a maximum concentration of 0.17 ug/L(1). Concentrations of <0.025 to 0.17 ug/L have been reported in unspecified sewage effluents(2).
+#### Probable Routes of Human Exposure
+NIOSH (NOES Survey 1981-1983) has statistically estimated that 744 workers (603 of these are female) are potentially exposed to albuterol in the US(1). Occupational exposure to albuterol may occur through dermal contact with this compound at workplaces where albuterol is produced or used(SRC). Monitoring data indicate that the general population may be exposed to albuterol via ingestion of drinking water and through the use of pharmaceutical products containing albuterol(SRC).

@@ -1,0 +1,51 @@
+"file","issuer","topic","url","bytes"
+"NICE_ng136_hypertension.pdf","NICE","hypertension","https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213","292557"
+"NICE_ng106_heart-failure.pdf","NICE","heart-failure","https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-management-pdf-66141541311685","209354"
+"NICE_ng115_copd.pdf","NICE","copd","https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245","408435"
+"NICE_ng185_acute-coronary-syndromes.pdf","NICE","acute-coronary-syndromes","https://www.nice.org.uk/guidance/ng185/resources/acute-coronary-syndromes-pdf-66142023361477","311785"
+"NICE_ng128_stroke.pdf","NICE","stroke","https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-and-initial-management-pdf-66141665603269","248189"
+"NICE_ng245_asthma.pdf","NICE","asthma","https://www.nice.org.uk/guidance/ng245/resources/asthma-diagnosis-monitoring-and-chronic-asthma-management-bts-nice-sign-pdf-66143958279109","410542"
+"NICE_ng33_tuberculosis.pdf","NICE","tuberculosis","https://www.nice.org.uk/guidance/ng33/resources/tuberculosis-pdf-1837390683589","536082"
+"NICE_ng238_cardiovascular-risk-lipids.pdf","NICE","cardiovascular-risk-lipids","https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781","269987"
+"NICE_ng196_atrial-fibrillation.pdf","NICE","atrial-fibrillation","https://www.nice.org.uk/guidance/ng196/resources/atrial-fibrillation-diagnosis-and-management-pdf-66142085507269","295615"
+"NICE_ng158_venous-thromboembolism.pdf","NICE","venous-thromboembolism","https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797","316664"
+"NICE_ng122_lung-cancer.pdf","NICE","lung-cancer","https://www.nice.org.uk/guidance/ng122/resources/lung-cancer-diagnosis-and-management-pdf-66141655525573","256549"
+"NICE_ng114_copd-exacerbation-antimicrobials.pdf","NICE","copd-exacerbation-antimicrobials","https://www.nice.org.uk/guidance/ng114/resources/chronic-obstructive-pulmonary-disease-acute-exacerbation-antimicrobial-prescribing-pdf-66141598418629","212638"
+"NICE_ng203_chronic-kidney-disease.pdf","NICE","chronic-kidney-disease","https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173","401277"
+"NICE_ng208_heart-valve-disease.pdf","NICE","heart-valve-disease","https://www.nice.org.uk/guidance/ng208/resources/heart-valve-disease-presenting-in-adults-investigation-and-management-pdf-66143721453253","320394"
+"NICE_ng209_tobacco-smoking-cessation.pdf","NICE","tobacco-smoking-cessation","https://www.nice.org.uk/guidance/ng209/resources/tobacco-preventing-uptake-promoting-quitting-and-treating-dependence-pdf-66143723132869","573935"
+"NICE_ng133_hypertension-in-pregnancy.pdf","NICE","hypertension-in-pregnancy","https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365","310217"
+"NICE_ng28_type2-diabetes.pdf","NICE","type2-diabetes","https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-in-adults-management-pdf-1837338615493","569374"
+"NICE_ng148_acute-kidney-injury.pdf","NICE","acute-kidney-injury","https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621","190200"
+"NICE_cg95_chest-pain.pdf","NICE","chest-pain","https://www.nice.org.uk/guidance/cg95/resources/recentonset-chest-pain-of-suspected-cardiac-origin-assessment-and-diagnosis-pdf-975751034821","216879"
+"WHO_9789240033986_hypertension-drug-treatment.pdf","WHO","hypertension-drug-treatment","https://iris.who.int/server/api/core/bitstreams/f062769d-f075-4a00-87af-0a2106e0bd04/content","843539"
+"WHO_9789240081062_global-hypertension-report-2023.pdf","WHO","global-hypertension-report-2023","https://iris.who.int/server/api/core/bitstreams/d7a81217-efd0-47ce-a78d-164f0f0f8dd2/content","8674572"
+"WHO_9789241511377_hearts-technical-package.pdf","WHO","hearts-technical-package","https://iris.who.int/server/api/core/bitstreams/f671ea3b-5558-45aa-a266-c555111f9e5e/content","2409007"
+"WHO_9789241548373_pocket-book-hospital-care-children-pneumonia.pdf","WHO","pocket-book-hospital-care-children-pneumonia","https://iris.who.int/server/api/core/bitstreams/8f110da0-22e6-4ef1-90e4-c9f1b7daa363/content","3103071"
+"WHO_9789240048126_tb-module4-treatment.pdf","WHO","tb-module4-treatment","https://iris.who.int/server/api/core/bitstreams/cf34aa08-c5d4-4b64-85cd-2ec1e6b14d91/content","1147906"
+"WHO_9789240062382_aware-antibiotic-book.pdf","WHO","aware-antibiotic-book","https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content","10323301"
+"WHO_9789240030589_tb-module3-diagnosis.pdf","WHO","tb-module3-diagnosis","https://iris.who.int/server/api/core/bitstreams/cf841b77-5279-4da0-9078-8de866c4dc22/content","4020318"
+"WHO_9789240096196_tb-module1-prevention.pdf","WHO","tb-module1-prevention","https://iris.who.int/server/api/core/bitstreams/314ddea2-6fc2-4ff0-9357-a038feca1d31/content","3734335"
+CDC_MMWR_PMC10495181_pneumococcal-vaccine-adults-2023.txt,CDC MMWR (via PMC),pneumococcal-vaccine-adults-2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC10495181/,131998
+CDC_MMWR_PMC7041302_latent-tb-treatment-2020.txt,CDC MMWR (via PMC),latent-tb-treatment-2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7041302/,30458
+CDC_MMWR_PMC7392523_tb-program-components-2020.txt,CDC MMWR (via PMC),tb-program-components-2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7392523/,116972
+CDC_MMWR_PMC11501009_seasonal-influenza-vaccines-2024.txt,CDC MMWR (via PMC),seasonal-influenza-vaccines-2024,https://pmc.ncbi.nlm.nih.gov/articles/PMC11501009/,93496
+CDC_MMWR_PMC5919600_pertussis-tetanus-diphtheria-vaccines-2018.txt,CDC MMWR (via PMC),pertussis-tetanus-diphtheria-vaccines-2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC5919600/,139569
+PubChem_CID14969_vancomycin.txt,PubChem,vancomycin,https://pubchem.ncbi.nlm.nih.gov/compound/14969,42627
+PubChem_CID2162_amlodipine.txt,PubChem,amlodipine,https://pubchem.ncbi.nlm.nih.gov/compound/2162,64140
+PubChem_CID5362119_lisinopril.txt,PubChem,lisinopril,https://pubchem.ncbi.nlm.nih.gov/compound/5362119,42867
+PubChem_CID60823_atorvastatin.txt,PubChem,atorvastatin,https://pubchem.ncbi.nlm.nih.gov/compound/60823,72282
+PubChem_CID4171_metoprolol.txt,PubChem,metoprolol,https://pubchem.ncbi.nlm.nih.gov/compound/4171,51990
+PubChem_CID54678486_warfarin.txt,PubChem,warfarin,https://pubchem.ncbi.nlm.nih.gov/compound/54678486,66749
+PubChem_CID3440_furosemide.txt,PubChem,furosemide,https://pubchem.ncbi.nlm.nih.gov/compound/3440,59661
+PubChem_CID2083_albuterol.txt,PubChem,albuterol,https://pubchem.ncbi.nlm.nih.gov/compound/2083,40275
+PubChem_CID33613_amoxicillin.txt,PubChem,amoxicillin,https://pubchem.ncbi.nlm.nih.gov/compound/33613,60550
+PubChem_CID447043_azithromycin.txt,PubChem,azithromycin,https://pubchem.ncbi.nlm.nih.gov/compound/447043,61109
+PubChem_CID10182969_apixaban.txt,PubChem,apixaban,https://pubchem.ncbi.nlm.nih.gov/compound/10182969,34555
+PubChem_CID2724385_digoxin.txt,PubChem,digoxin,https://pubchem.ncbi.nlm.nih.gov/compound/2724385,67837
+PubChem_CID3961_losartan.txt,PubChem,losartan,https://pubchem.ncbi.nlm.nih.gov/compound/3961,57513
+PubChem_CID5487427_tiotropium.txt,PubChem,tiotropium,https://pubchem.ncbi.nlm.nih.gov/compound/5487427,3205
+PubChem_CID5281004_budesonide.txt,PubChem,budesonide,https://pubchem.ncbi.nlm.nih.gov/compound/5281004,65807
+PubChem_CID60606_clopidogrel.txt,PubChem,clopidogrel,https://pubchem.ncbi.nlm.nih.gov/compound/60606,45696
+PubChem_CID3767_isoniazid.txt,PubChem,isoniazid,https://pubchem.ncbi.nlm.nih.gov/compound/3767,53768
+PubChem_CID135398735_rifampin.txt,PubChem,rifampin,https://pubchem.ncbi.nlm.nih.gov/compound/135398735,53265
