@@ -1,0 +1,6 @@
+step,docs,pages,chars,words
+1. Raw extraction,50,3280,8022841,1178747
+2. After boilerplate removal,50,3280,7408119,1087130
+3. After length filter,49,3280,7404914,1086657
+4. After language filter (langdetect),49,3280,7404914,1086657
+5. After deduplication (para+doc),49,3280,6462025,957113
