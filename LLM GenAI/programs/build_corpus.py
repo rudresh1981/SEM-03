@@ -6,8 +6,9 @@ import pymupdf
 from langdetect import DetectorFactory, detect
 
 DetectorFactory.seed = 42
-BASE = Path(__file__).parent / "domain_corpus"
-PDFS, OTHER, RAW = BASE / "pdfs", BASE / "other_sources", BASE / "raw_txt"
+BASE = Path(__file__).parent.parent / "Domain Corpus"
+PDFS, OTHER, RAW = BASE / "Documents", BASE / "Documents", BASE / "raw_txt"
+CLEAN = BASE / "Clean"
 RAW.mkdir(exist_ok=True)
 
 MIN_CHARS = 5000        # length threshold: under ~2 pages of text is not useful for CPT or QA generation
@@ -65,6 +66,8 @@ for pdf in sorted(PDFS.glob("*.pdf")):
     docs[pdf.stem] = {"paras": [p for pg in strip_boilerplate(pages) for p in pg], "pages": len(pages),
                       "raw_chars": len(raw), "raw_words": len(raw.split())}
 for txt in sorted(OTHER.glob("*.txt")):
+    if txt.name.lower() == "readme.txt":
+        continue
     t = txt.read_text(encoding="utf8")
     docs[txt.stem] = {"paras": [p for p in t.split("\n") if p.strip()], "pages": 0,
                       "raw_chars": len(t), "raw_words": len(t.split())}
@@ -135,10 +138,11 @@ for k in list(docs):
     d["paras"] = keep
 snap("5. After deduplication (para+doc)")
 
-for old in BASE.glob("*.txt"):
-    old.unlink()
+for old in CLEAN.glob("*.txt"):
+    if old.name.lower() != "readme.txt":
+        old.unlink()
 for k, d in docs.items():
-    (BASE / f"{k}.txt").write_text("\n\n".join(d["paras"]), encoding="utf8")
+    (CLEAN / f"{k}.txt").write_text("\n\n".join(d["paras"]), encoding="utf8")
 
 with open(BASE.parent / "corpus_stats.csv", "w", newline="", encoding="utf8") as f:
     w = csv.writer(f)

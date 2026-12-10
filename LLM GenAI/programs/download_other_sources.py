@@ -2,8 +2,8 @@ import csv, json, re, time, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-BASE = Path(__file__).parent / "domain_corpus"
-OUT = BASE / "other_sources"
+BASE = Path(__file__).parent.parent / "Domain Corpus"
+OUT = BASE / "Documents"
 OUT.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0"}
 

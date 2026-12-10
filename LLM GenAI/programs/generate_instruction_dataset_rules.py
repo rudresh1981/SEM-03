@@ -6,8 +6,9 @@ import json, random, re, sys
 from collections import Counter
 from pathlib import Path
 
-BASE = Path(__file__).parent
-CORPUS = BASE / "domain_corpus"
+BASE = Path(__file__).parent.parent
+CORPUS = BASE / "Domain Corpus" / "Clean"
+OUT = BASE / "instructionset"
 SEED = 42
 DISCLAIMER = ("This output is for educational/reference purposes only and must not replace "
               "professional clinical judgment.")
@@ -155,12 +156,12 @@ def main():
             rows.append({"instruction": q, "response": f"{a} {DISCLAIMER}", "source": f.stem})
     assert rows and all(r["response"].endswith(DISCLAIMER) for r in rows)
     rng.shuffle(rows)
-    with open(BASE / "instruction_dataset.jsonl", "w", encoding="utf8") as fh:
+    with open(OUT / "instruction_dataset.jsonl", "w", encoding="utf8") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     cut = int(0.8 * len(rows))
     for name, part in (("train", rows[:cut]), ("eval", rows[cut:])):
-        with open(BASE / f"instruction_{name}.jsonl", "w", encoding="utf8") as fh:
+        with open(OUT / f"instruction_{name}.jsonl", "w", encoding="utf8") as fh:
             for r in part:
                 fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     by_kind = Counter(r["source"].split("_")[0] for r in rows)

@@ -1,7 +1,7 @@
 import csv, re, sys, urllib.request, urllib.error
 from pathlib import Path
 
-OUT = Path(__file__).parent / "domain_corpus" / "pdfs"
+OUT = Path(__file__).parent.parent / "Domain Corpus" / "Documents"
 OUT.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0"}
 
