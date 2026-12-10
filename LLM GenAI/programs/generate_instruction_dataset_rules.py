@@ -21,7 +21,12 @@ REC = re.compile(r"^(\d+\.\d+\.\d+)\s+(.+)", re.S)
 
 def clean(t):
     t = " ".join(t.replace("\u2019", "'").split())
-    return re.sub(r"\s*\(\d+(?:[,\u2013\-]\s?\d+)*\)", "", t)
+    t = re.sub(r"\s*\(\d+(?:[,\u2013\-]\s?\d+)*\)", "", t)
+    t = t.replace("**", "")
+    t = re.sub(r"(?<!\w)_(.+?)_(?!\w)", r"\1", t)
+    t = re.sub(r"\s+([,.;:!?])", r"\1", t)
+    t = re.sub(r",\s*([.!?])", r"\1", t)
+    return t.strip(" ,;:")
 
 
 def is_heading(p):
@@ -52,9 +57,9 @@ def nice_pairs(path):
     gid, topic = parts[1].upper(), parts[2].replace("-", " ")
     paras, out, heading, i = paragraphs(path), [], None, 0
     q_forms = [
-        "What does NICE guideline {gid} on {topic} recommend regarding {h}?",
-        "According to NICE {gid} ({topic}), what is advised on {h}?",
-        "What is the NICE {gid} recommendation on {h} in the context of {topic}?",
+        "According to NICE guideline {gid} on {topic}, what does it say about {h}?",
+        "What does NICE guideline {gid} on {topic} say about {h}?",
+        "According to NICE {gid} ({topic}), what does the guideline say about {h}?",
     ]
     while i < len(paras):
         p = paras[i]
@@ -116,6 +121,10 @@ def pubchem_pairs(path):
 def recommend_pairs(path, org, topic_label):
     """WHO / CDC: pick paragraphs that state a recommendation and pair them with their section heading."""
     paras, out, heading = paragraphs(path), [], None
+    q_forms = [
+        "According to {org} guidance on {topic}, what does it say about {h}?",
+        "What does {org} guidance on {topic} say about {h}?",
+    ]
     for p in paras:
         if is_heading(p):
             heading = p
@@ -123,10 +132,7 @@ def recommend_pairs(path, org, topic_label):
         t = clean(p)
         if heading and 120 <= len(t) <= 650 and re.search(r"\b(recommend(s|ed)?|should be|is recommended)\b", t, re.I) \
                 and not re.search(r"\.{4,}|\d+\s+\d+\s+\d+", t) and t[0].isupper() and t.endswith(".") and good_answer(t):
-            q = rng.choice([
-                f"What does {org} recommend about {heading.lower()} ({topic_label})?",
-                f"According to {org} guidance on {topic_label}, what is stated about {heading.lower()}?",
-            ])
+            q = rng.choice(q_forms).format(org=org, topic=topic_label, h=heading.lower())
             out.append((q, f"{org} guidance on {topic_label} states: {t}"))
     return out
 
