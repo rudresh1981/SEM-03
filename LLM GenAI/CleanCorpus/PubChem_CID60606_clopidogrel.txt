@@ -1,0 +1,423 @@
+# Clopidogrel (PubChem CID 60606)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Clopidogrel is indicated to reduce the risk of myocardial infarction for patients with non-ST elevated acute coronary syndrome (ACS), patients with ST-elevated myocardial infarction, and in recent MI, stroke, or established peripheral arterial disease,
+
+FDA Label
+
+FDA-Approved Indications
+
+### LiverTox Summary
+
+Clopidogrel is an inhibitor of platelet aggregation that is used to decrease the risk of myocardial infarction and stroke in patients known to have atherosclerosis. Clopidogrel has been linked to rare instances of idiosyncratic, clinically apparent acute liver injury.
+
+### Drug Classes
+
+Lactation; Breast Feeding; Milk, Human; Platelet Aggregation Inhibitors; Purinergic P2Y Receptor Antagonists
+
+Antithrombotic Agents
+
+### WHO Essential Medicines
+
+Clopidogrel
+
+Anti-platelet medicines
+
+Oral - Solid: 75 mg; 300 mg
+
+(1) Acute ischaemic heart disease; (2) Presence of coronary angioplasty implant or graft
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Clopidogrel (Class: Other Substances, Added Date: 06-2004)
+
+Plavix (Class: Other Substances, Added Date: 10-2004)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Platelet Aggregation Inhibitors
+
+THERAPEUTIC CATEGORY: Antithrombotic
+
+Clopidogrel in combination with aspirin is used for the reduction of cardiovascular and cerebrovascular events in patients with non-ST-segment elevation acute coronary syndromes (NSTE ACS), including unstable angina and non-ST-segment-elevation MI (NSTEMI). /Included in US product labeling/
+
+Clopidogrel in combination with aspirin is used to reduce the rate of ischemic cardiovascular events (e.g., death, reinfarction, stroke) in patients with ST-segment-elevation MI (i.e., ST-segment-elevation acute coronary syndrome). /Included in US product labeling/
+
+For more Therapeutic Uses (Complete) data for CLOPIDOGREL (10 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral
+
+### Drug Warnings
+
+/BOXED WARNING/ WARNING: DIMINISHED EFFECTIVENESS IN POOR METABOLIZERS. The effectiveness of Plavix is dependent on its activation to an active metabolite by the cytochrome P450 (CYP) system, principally CYP2C19. Plavix at recommended doses forms less of that metabolite and has a smaller effect on platelet function in patients who are CYP2C19 poor metabolizers. Poor metabolizers with acute coronary syndrome or undergoing percutaneous coronary intervention treated with Plavix at recommended doses exhibit higher cardiovascular event rates than do patients with normal CYP2C19 function. Tests are available to identify a patient's CYP2C19 genotype; these tests can be used as an aid in determining therapeutic strategy. Consider alternative treatment or treatment strategies in patients identified as CYP2C19 poor metabolizers
+
+Increased risk of bleeding. Discontinue clopidogrel 5-10 days prior to surgery or coronary artery bypass grafting (CABG), if antiplatelet effect is undesirable.Hemostasis may be restored with exogenous administration of platelets; however, platelet transfusions within 4 hours of a loading dose of clopidogrel or within 2 hours of a maintenance dose may have reduced effectiveness.Withholding a dose is unlikely to resolve a bleeding episode or prevent bleeding associated with an invasive procedure because of clopidogrel's prolonged effects on platelet inhibition.
+
+Premature discontinuance of dual-drug antiplatelet therapy with a thienopyridine derivative (i.e., clopidogrel, ticlopidine) and aspirin in patients with coronary artery stents, particularly discontinuance of clopidogrel therapy in patients with drug-eluting stents, has been associated with stent thrombosis, often leading to myocardial infarction (MI) and/or death. Before implantation of a drug-eluting stent, patients should be carefully assessed regarding the likelihood of compliance with prolonged (e.g., at least 12 months) dual-drug antiplatelet therapy (i.e., aspirin and a thienopyridine derivative); strong consideration should be given to avoiding use of a drug-eluting stent in patients who are not expected to comply. In addition, patients should be educated before discharge about the reasons they have been prescribed the drugs and the substantial risks associated with premature discontinuance of dual-drug antiplatelet therapy. Superficial or "nuisance" bleeding is common in patients receiving dual-drug antiplatelet therapy after drug-eluting stent implantation and may be a reason for premature discontinuation of clopidogrel.
+
+Adverse effects occurring in at least 2% of patients receiving clopidogrel and aspirin in the CURE /Clopidogrel in Unstable Angina to Prevent Recurrent Ischemic Events/ study included chest pain, headache, dizziness, abdominal pain, dyspepsia, or diarrhea. In this study, the incidence of major bleeding (principally GI hemorrhage and bleeding at puncture sites), including life-threatening bleeding, was substantially greater in patients receiving clopidogrel and aspirin than in those receiving placebo and aspirin (3.7 and 2.7%, respectively); the incidence of life-threatening bleeding (2.2 and 1.8%, respectively) was similar.
+
+For more Drug Warnings (Complete) data for CLOPIDOGREL (18 total), please visit the HSDB record page.
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Take with or without food.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Clopidogrel is a prodrug of a platelet inhibitor used to reduce the risk of myocardial infarction and stroke. It has a long duration of action as it is taken once daily and a large therapeutic window as it is given in doses of 75-300mg daily.
+
+### MeSH Pharmacological Classification
+
+Drugs or agents which antagonize or impair any mechanism leading to blood platelet aggregation, whether during the phases of activation and shape change or following the dense-granule release reaction and stimulation of the prostaglandin-thromboxane system.
+
+Compounds that bind to and block the stimulation of PURINERGIC P2Y RECEPTORS. Included under this heading are antagonists for specific P2Y receptor subtypes.
+
+### FDA Pharmacological Classification
+
+A74586SNO7
+
+CLOPIDOGREL
+
+Physiologic Effects [PE] - Decreased Platelet Aggregation
+
+Established Pharmacologic Class [EPC] - P2Y12 Platelet Inhibitor
+
+Mechanisms of Action [MoA] - P2Y12 Receptor Antagonists
+
+Mechanisms of Action [MoA] - Cytochrome P450 2C8 Inhibitors
+
+Clopidogrel is a P2Y12 Platelet Inhibitor. The mechanism of action of clopidogrel is as a P2Y12 Receptor Antagonist and Cytochrome P450 2C8 Inhibitor. The physiologic effect of clopidogrel is by means of Decreased Platelet Aggregation.
+
+CLOPIDOGREL
+
+Cytochrome P450 2C8 Inhibitors [MoA]; Decreased Platelet Aggregation [PE]; P2Y12 Platelet Inhibitor [EPC]; P2Y12 Receptor Antagonists [MoA]
+
+### ATC Code
+
+B01AC04
+
+B - Blood and blood forming organs
+
+B01 - Antithrombotic agents
+
+B01A - Antithrombotic agents
+
+B01AC - Platelet aggregation inhibitors excl. heparin
+
+B01AC04 - Clopidogrel
+
+QB - Blood and blood forming organs
+
+QB01 - Antithrombotic agents
+
+QB01A - Antithrombotic agents
+
+QB01AC - Platelet aggregation inhibitors, excl. heparin
+
+QB01AC04 - Clopidogrel
+
+B01AC04
+
+A 75mg oral dose of clopidogrel is 50% absorbed from the intestine. Clopidogrel can be taken with or without food. A meal decreases the AUC of the active metabolite by 57%. The active metabolite of clopidogrel reaches a maximum concentration after 30-60 minutes. Clopidogrel reached a Cmax of 2.04±2.0ng/mL in 1.40±1.07h. The AUC for a 300mg oral dose of clopidogrel was 45.1±16.2ng\*h/mL for poor metabolizers, 65.6±19.1ng\*h/mL for intermediate metabolizers, and 104.3±57.3ng\*h/mL for extensive metabolizers. The Cmax was 31.3±13ng/mL for poor metabolizers, 43.9±14ng/mL for intermediate metabolizers, and 60.8±34.3ng/mL for extensive metabolizers.
+
+An oral dose of radiolabelled clopidogrel is excreted 50% in the urine and 46% in the feces over 5 days. The remainder of clopidogrel is irreversibly bound to platelets for their lifetime, or approximately 8-11 days.
+
+The apparent volume of distribution of clopidogrel is 39,240±33,520L.
+
+The clearance of a 75mg oral dose was 18,960±15,890L/h and for a 300mg oral dose was 16,980±10,410L/h.
+
+Protein binding: Very high, for clopidogrel and its main circulating metabolite (98% and 94%, respectively). Binding is nonsaturable in vitro up to a concentration of 100 ug/mL.
+
+After single and repeated oral doses of 75 mg per day, clopidogrel is rapidly absorbed. Absorption is at least 50%, based on urinary excretion of clopidogrel metabolites.
+
+Time to peak effect: Steady state inhibition of platelet aggregation with repeated doses of 75 mg/day usually occurs between day 3 and day 7.
+
+Peak plasma concentration: Approximately 3 mg/L (carboxylic acid derivative) after repeated doses of 75 mg. Pharmacokinetics of the main circulating metabolite are linear (increased in proportion to dose) in a dose range of 50 to 150 mg.
+
+For more Absorption, Distribution and Excretion (Complete) data for CLOPIDOGREL (6 total), please visit the HSDB record page.
+
+### Protein Binding
+
+Both the active and inactive metabolites of clopidogrel are 98% protein bound in plasma. Studies in cows show clopidogrel 71-85.5% bound to serum albumin.
+
+### Metabolism/Metabolites
+
+85-90% of an oral dose undergoes first pass metabolism by carboxylesterase 1 in the liver to an inactive carboxylic acid metabolite. about 2% of clopidogrel is oxidized to 2-oxoclopidogrel. This conversion is 35.8% by CYP1A2, 19.4% by CYP2B6, and 44.9% by CYP2C19 though other studies suggest CYP3A4, CYP3A5, and CYP2C9 also contribute. 2-oxoclopidogrel is further metabolized to the active metabolite. This conversion is 32.9% by CYP2B6, 6.79% by CYP2C9, 20.6% by CYP2C19, and 39.8% by CYP3A4.
+
+CYP2C19 is involved in the formation of both the active metabolite and the 2-oxo-clopidogrel intermediate metabolite. Clopidogrel active metabolite pharmacokinetics and antiplatelet effects, as measured by ex vivo platelet aggregation assays, differ according to CYP2C19 genotype. Genetic variants of other CYP450 enzymes may also affect the formation of clopidogrel's active metabolite.
+
+Clopidogrel is extensively metabolized by two main metabolic pathways: one mediated by esterases and leading to hydrolysis into an inactive carboxylic acid derivative (85% of circulating metabolites) and one mediated by multiple cytochrome P450 enzymes. Cytochromes first oxidize clopidogrel to a 2-oxo-clopidogrel intermediate metabolite. Subsequent metabolism of the 2-oxo-clopidogrel intermediate metabolite results in formation of the active metabolite, a thiol derivative of clopidogrel. This metabolic pathway is mediated by CYP2C19, CYP3A, CYP2B6 and CYP1A2. The active thiol metabolite binds rapidly and irreversibly to platelet receptors, thus inhibiting platelet aggregation for the lifespan of the platelet.
+
+### Biological Half-Life
+
+That half life of clopidogrel is approximately 6 hours following a 75mg oral dose while the half life of the active metabolite is approximately 30 minutes.
+
+After a single, oral dose of 75 mg, clopidogrel has a half-life of approximately 6 hours. The half-life of the active metabolite is about 30 minutes.
+
+### Mechanism of Action
+
+Clopidogrel is activated via a 2 steps reaction to an active thiol-containing metabolite. This active form is a platelet inhibitor that irreversibly binds to P2Y<sub>12</sub> ADP receptors on platelets. This binding prevents ADP binding to P2Y<sub>12</sub> receptors, activation of the glycoprotein GPIIb/IIIa complex, and platelet aggregation.
+
+Clopidogrel must be metabolized by CYP450 enzymes to produce the active metabolite that inhibits platelet aggregation. The active metabolite of clopidogrel selectively inhibits the binding of adenosine diphosphate (ADP) to its platelet P2Y12 receptor and the subsequent ADP-mediated activation of the glycoprotein GPIIb/IIIa complex, thereby inhibiting platelet aggregation. This action is irreversible. Consequently, platelets exposed to clopidogrel's active metabolite are affected for the remainder of their lifespan (about 7 to 10 days). Platelet aggregation induced by agonists other than ADP is also inhibited by blocking the amplification of platelet activation by released ADP.
+
+The P2Y12 receptor plays a crucial role in the regulation of platelet activation by several agonists, which is irreversibly antagonized by the active metabolite of clopidogrel, a widely used anti-thrombotic drug. In this study, we investigated whether reduction of platelet reactivity leads to reduced inflammatory responses using a rat model of erosive arthritis. We evaluated the effect of clopidogrel on inflammation in Lewis rats in a peptidoglycan polysaccharide (PG-PS)-induced arthritis model with four groups of rats: 1) untreated, 2) clopidogrel-treated, 3) PG-PS-induced, and 4) PG-PS-induced and clopidogrel-treated. There were significant differences between the PG-PS+clopidogrel group when compared to the PG-PS group including: increased joint diameter and clinical manifestations of inflammation, elevated plasma levels of pro-inflammatory cytokines (IL-1 beta, interferon (IFN) gamma, and IL-6), an elevated neutrophil blood count and an increased circulating platelet count. Plasma levels of IL-10 were significantly lower in the PG-PS+clopidogrel group compared to the PG-PS group. Plasma levels of platelet factor 4 (PF4) were elevated in both the PG-PS and the PG-PS+clopidogrel groups, however PF4 levels showed no difference upon clopidogrel treatment, suggesting that the pro- inflammatory effect of clopidogrel may be due to its action on cells other than platelets. Histology indicated an increase in leukocyte infiltration at the inflammatory area of the joint, increased pannus formation, blood vessel proliferation, subsynovial fibrosis and cartilage erosion upon treatment with clopidogrel in PG-PS-induced arthritis animals. In summary, animals treated with clopidogrel showed a pro-inflammatory effect in the PG-PS-induced arthritis animal model, which might not be mediated by platelets.
+
+### Human Metabolite Information
+
+#### Tissue Locations
+
+Liver
+
+Platelet
+
+#### Cellular Locations
+
+Membrane
+
+#### Metabolite Pathways
+
+Clopidogrel Action Pathway
+
+Clopidogrel Metabolism Pathway
+
+### Biochemical Reactions
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+Overdose following clopidogrel administration may result in bleeding complications. Based on animal studies, a single dose of 1500 to 2000 mg/kg was lethal to mice and rats, and 3000 mg/kg was lethal to baboons. A case report describes the overdose of clopidogrel.
+
+Signs and Symptoms of Overdose
+
+One case report details the course of a 55-year-old male who ingested 4200 mg of clopidogrel (56 tablets of 75 mg) in a suicide attempt. Upon presentation, the patient was asymptomatic, with no signs of major or life-threatening bleeding. He reported pinkish-red urine but no rectal, nasal, or gingival bleeding or hemoptysis. Physical examination revealed normal vitals and no neurological deficits. Laboratory results were unremarkable, with stable hemoglobin levels, normal renal function, and normal coagulation parameters. Hematuria was the only clinical manifestation that resolved spontaneously.
+
+Management of Overdose
+
+In the above scenario, given the patient’s stable condition and lack of significant symptoms, the treatment focused on supportive care. A Foley catheter was inserted, and the urinary bladder was irrigated with isotonic saline, which lightened the pinkish-red urine. No active charcoal was administered due to the delayed presentation (5 hours after ingestion) and unavailability. The patient was monitored in the emergency department for 48 hours. Hemoglobin levels remained stable, and no complications developed. He was discharged after an uneventful observation period. According to the product labeling, platelet transfusion could help restore the clotting function in an emergency. According to the literature review, platelet transfusion in patients on clopidogrel can partially restore platelet function. Still, its effectiveness is limited, especially in overcoming the irreversible inhibition of the ADP P2Y12 receptor. Clinically, the benefits must be weighed against the potential risks. However, The French Working Group on Perioperative Hemostasis recommends platelet transfusion as a therapeutic measure for reversing clopidogrel’s platelet inhibition in clinical situations necessitating hemostasis. A higher platelet transfusion dose is indicated compared to that used for aspirin reversal. Additionally, the efficacy of platelet transfusion may be diminished if the last dose of clopidogrel is administered within the preceding 6 hours.
+
+#### Hepatotoxicity
+
+Clopidogrel is associated with serum enzyme elevations in 1% to 3% of patients during therapy. In several large clinical trials, elevations of serum ALT were no more frequent with clopidogrel as with placebo (or in comparator arms) and no instances of clinically apparent liver injury were reported. Since marketing and release, however, there have been more than a dozen published case reports of clinically apparent liver injury attributed to clopidogrel. The onset of symptoms was within 2 to 24 weeks (averaging 6 weeks) of starting, with fatigue and jaundice. Several patients had an accompanying fever but rash and eosinophilia were not common. The usual pattern of liver enzyme elevations was hepatocellular, but cases with mixed or cholestatic enzyme elevations have also been described (Case 1). Autoantibodies were rarely present. Most cases were self-limited with recovery within 1 to 2 months, but rare cases of acute liver failure or hepatic decompensation with death or need for liver transplantation have been described.
+
+#### Drug Induced Liver Injury
+
+clopidogrel
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+◉ Summary of Use during Lactation
+
+Information from two mothers indicates that minute quantities of clopidogrel and its metabolites are excreted into milk and one breastfed infant had trivial serum levels. Two mothers and the manufacturer reported that no adverse effects have been observed in breastfed infants with maternal clopidogrel use during lactation in two cases. If a mother requires clopidogrel, it is not a reason to discontinue breastfeeding, but monitor the infant for bruising or bleeding.
+
+◉ Effects in Breastfed Infants
+
+Two infants aged 7 to 14 months were partially breastfed by mothers taking clopidogrel 75 mg daily. No adverse health issues were reported for either infant by their mothers.
+
+◉ Effects on Lactation and Breastmilk
+
+◈ What is clopidogrel?
+
+Clopidogrel is an antiplatelet medication that helps prevent blood clots. It has been used to help prevent heart attacks and strokes. A brand name for clopidogrel is Plavix®.Sometimes when people find out they are pregnant, they think about changing how they take their medication, or stopping their medication altogether. However, it is important to talk with your healthcare providers before making any changes to how you take your medication. Your healthcare providers can talk with you about the benefits of treating your condition and the risks of untreated illness during pregnancy.
+
+◈ I take clopidogrel. Can it make it harder for me to get pregnant?
+
+Studies have not been done in humans to see if clopidogrel can make it harder to get pregnant. In animal studies, clopidogrel did not affect fertility (ability to get pregnant).
+
+◈ Does taking clopidogrel increase the chance of miscarriage?
+
+Miscarriage is common and can occur in any pregnancy for many different reasons. Studies have not been done in humans to see if clopidogrel increases the chance of miscarriage. In animal studies, there was no reported increase in miscarriages.
+
+◈ Does taking clopidogrel increase the chance of birth defects?
+
+Every pregnancy starts out with a 3-5% chance of having a birth defect. This is called the background risk. Information on the use of clopidogrel in pregnancy is limited. In animal studies, clopidogrel did not increase the chance of birth defects. In 17 case reports of people taking clopidogrel during pregnancy, no birth defects were reported in 16 of the babies. A heart defect was reported in 1 baby. A single case report is not enough information to link an exposure to a birth defect. Also, in all of these reports, other medications were also taken during pregnancy. This makes it hard to know if clopidogrel, the combination of medications, or other factors are related to the reported heart defect.
+
+◈ Does taking clopidogrel in pregnancy increase the chance of other pregnancy-related problems?
+
+Studies have not been done to see if clopidogrel increases the chance for pregnancy-related problems such as preterm delivery (birth before week 37) or low birth weight (weighing less than 5 pounds, 8 ounces [2500 grams] at birth).Taking clopidogrel during labor or delivery may increase the chance of bleeding and hemorrhaging (too much blood loss) in the person giving birth. There is also an increased chance of spinal hematoma (when blood collects in the spine) when people who take clopidogrel get an epidural (injection of medication into the space around your spinal nerves to provide pain relief (analgesia) or numbness in one area of the body). The product label and professional medical societies, including the American Society of Regional Anesthesia and Pain Medicine and the American Academy of Pain Medicine, have recommended that anyone taking clopidogrel stop taking it 5-7 days before labor, delivery, or getting an epidural.
+
+◈ Does taking clopidogrel in pregnancy affect future behavior or learning for the child?
+
+Studies have not been done to see if clopidogrel can cause behavior or learning issues for the child.
+
+◈ Breastfeeding while taking clopidogrel:
+
+There are no published studies on the use of clopidogrel during breastfeeding. No side effects have been reported in a small number of infants exposed to clopidogrel through breast milk. If you suspect the baby has any symptoms (such as bruising or bleeding), contact the child’s healthcare provider.There is a theoretical concern (not proven) that if a baby is exposed to clopidogrel through breast milk, the baby’s platelets may not work correctly. This has not been reported in the reports on infants exposed to clopidogrel through breastmilk.
+
+◈ If a male takes clopidogrel, could it affect fertility or increase the chance of birth defects?
+
+Studies have not been done in humans to see if clopidogrel could affect male fertility (ability to get partner pregnant) or increase the chance of birth defects above the background risk. In animal studies, there were no reported effects on fertility. In general, exposures that fathers or sperm donors have are unlikely to increase risks to a pregnancy. For more information, please see the MotherToBaby fact sheet Paternal Exposures at https://mothertobaby.org/fact-sheets/paternal-exposures-pregnancy/.
+
+#### Adverse Effects
+
+Bleeding is the most common adverse effect reported and can occur at varying degrees of severity at any site. Risk factors for bleeding include age older than 75, a recent bleeding event, low body weight, or use of medications (eg, non-steroid anti-inflammatory agents or warfarin) that can increase the risk of bleeding. If bleeding should occur, the risk-benefit ratio of continuing therapy should be determined with the primary prescriber of the clopidogrel. There is currently no reversal agent for clopidogrel therapy. Theoretically, exogenous platelet administration could restore hemostasis; however, data exploring this strategy are mixed. The use of platelets should be reserved for severe, life-threatening bleeding.
+
+The other most common adverse effect is rash/pruritus. In mild to moderate hypersensitivity (eg, rash), the patient can undergo a steroid burst while maintaining their therapy. Other options to manage these patients or scenarios include desensitization and switching to an alternative agent with a different structure (eg, ticagrelor). One study suggests analysis highlights unexpected adverse events associated with clopidogrel, including interstitial lung disease and liver dysfunction. Further research is needed to understand these adverse events better and improve patient safety. The study suggests bleeding risk in patients undergoing elective inguinal hernia repair. Adverse drug reactions associated with clopidogrel may include bleeding risks, hematologic issues (such as thrombocytopenia), and gastrointestinal disturbances. Further clinical trials with larger sample sizes are needed to definitively assess the safety of continuing antiplatelet therapy, including clopidogrel, before elective inguinal hernia repair.
+
+Drug-Drug Interactions
+
+* CYP2C19 inhibitors: Clopidogrel is a thienopyridine prodrug that requires the CYP2C19 enzyme to convert it to its active metabolite to inhibit platelet aggregation. Genetic polymorphisms in CYP2C19 can impair this conversion, reducing efficacy. Because CYP2C19 depends on activating metabolism, administering proton pump inhibitors that inhibit CYP2C19 metabolism, like omeprazole or lansoprazole, should be avoided. Rabeprazole is considered probably safe as it is minimally affected by CYP2C19.
+
+* Opioids: In the acute setting, agents that slow down gastrointestinal motility and can delay absorption (eg, opioids) should be avoided.
+
+* NSAIDs: Concurrent use of clopidogrel and NSAIDs increases the potential risk of gastrointestinal bleeding.
+
+* Warfarin: Clopidogrel may increase the bleeding risk when coadministered with warfarin, requiring careful monitoring.
+
+* Antidepressants: Serotonin-norepinephrine reuptake inhibitors (SNRIs) and selective serotonin reuptake inhibitors (SSRIs) can impact platelet function, and their concomitant use with clopidogrel may increase the bleeding risk.
+
+* Other Antiplatelet Agents: Using multiple antiplatelet agents simultaneously increases the risk of bleeding through an additive effect on platelet inhibition. This underscores the need for close and continuous monitoring for signs of hemorrhage in these cases.
+
+* Repaglinide: Clopidogrel's acyl-β-glucuronide metabolite inhibits CYP2C8, potentially increasing systemic exposure to drugs metabolized by this enzyme, such as repaglinide. Glucose monitoring and dose adjustments are required.
+
+#### Toxicity Data and Values
+
+Clopidogrel
+
+1.7
+
+7.4
+
+In patients who need an antiplatelet effect within hours, initiate clopidogrel tablets with a single 300-mg oral loading dose and then continue at 75 mg once daily. Otherwise, the dose is 75 mg once daily orally without a loading dose.
+
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 75 mg/day, Lowest Therapeutic Dose (LTD): 0.9 mg/kg-day, and Screening Dose: 0.0003 mg/kg-day.
+
+28-Apr-21
+
+##### Effect Level
+
+#### Interactions
+
+Aspirin has not been found to modify the clopidogrel mediated inhibition of ADP-induced platelet aggregation, nor has it been found to increase the prolongation of bleeding time induced by clopidogrel; however, clopidogrel potentiated the effect of aspirin on collagen-induced platelet aggregation.
+
+Coadministration of Plavix and nonsteroidal anti-inflammatory drugs (NSAIDs) increases the risk of gastrointestinal bleeding.
+
+Potential pharmacokinetic interaction (decreased plasma concentrations of active metabolite of clopidogrel) and pharmacodynamic interaction (reduced antiplatelet effects) with certain proton-pump inhibitors. Because clopidogrel is a prodrug that is dependent on its activation to an active metabolite principally by CYP2C19, concurrent use of drugs such as omeprazole that inhibit CYP2C19 reduces plasma concentrations of the active metabolite and potentially could reduce clinical efficacy.
+
+Although the administration of clopidogrel 75 mg per day did not modify the pharmacokinetics of S-warfarin (a CYP2C9 substrate) or INR in patients receiving long-term warfarin therapy, coadministration of Plavix with warfarin increases the risk of bleeding because of independent effects on hemostasis. However, at high concentrations in vitro, clopidogrel inhibits CYP2C9.
+
+Concurrent use of clopidogrel and omeprazole, a potent inhibitor of CYP2C19, also has been shown to reduce the antiplatelet effects of clopidogrel. Although the clinical importance of this interaction has not been fully elucidated, some evidence suggests that concurrent use of clopidogrel and omeprazole may result in reduced efficacy of clopidogrel in preventing cardiovascular events. Concomitant use of other drugs that inhibit CYP2C19 also may decrease the response to clopidogrel.
+
+#### Antidote and Emergency Treatment
+
+Based on biological plausibility, platelet transfusion may restore clotting ability.
+
+/SRP:/ Advanced treatment: Consider orotracheal or nasotracheal intubation for airway control in the patient who is unconscious, has severe pulmonary edema, or is in severe respiratory distress. Positive-pressure ventilation techniques with a bag valve mask device may be beneficial. Consider drug therapy for pulmonary edema ... . Consider administering a beta agonist such as albuterol for severe bronchospasm ... . Monitor cardiac rhythm and treat arrhythmias as necessary ... . Start IV administration of D5W /SRP: "To keep open", minimal flow rate/. Use 0.9% saline (NS) or lactated Ringer's if signs of hypovolemia are present. For hypotension with signs of hypovolemia, administer fluid cautiously. Watch for signs of fluid overload ... . Treat seizures with diazepam or lorazepam ... . Use proparacaine hydrochloride to assist eye irrigation ... . /Poisons A and B/
+
+Thienopyridines inhibit platelet aggregation for the lifetime of the platelet (7-10 days), so withholding a dose will not be useful in managing a bleeding event or the risk of bleeding associated with an invasive procedure. Because the half-life of clopidogrel's active metabolite is short, it may be possible to restore hemostasis by administering exogenous platelets; however, platelet transfusions within 4 hours of the loading dose or 2 hours of the maintenance dose may be less effective.
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Overdose following clopidogrel administration may result in bleeding complications.
+
+/SIGNS AND SYMPTOMS/ Thrombotic thrombocytopenic purpura (TTP), sometimes fatal, has been reported following use of Plavix, sometimes after a short exposure (<2 weeks). TTP is a serious condition that requires urgent treatment including plasmapheresis (plasma exchange). It is characterized by thrombocytopenia, microangiopathic hemolytic anemia (schistocytes (fragmented red blood cells)) seen on peripheral smear), neurological findings, renal dysfunction, and fever.
+
+/SIGNS AND SYMPTOMS/ In patients with transient ischemic attacks (TIAs) or stroke who are at high risk for recurrent ischemic events, the combination of clopidogrel and aspirin has not been shown to be more effective than clopidogrel alone but has been associated with an increase in major bleeding.
+
+/CASE REPORTS/ The cases of 2 patients who lost their sense of taste during clopidogrel treatment are reported. A 76-yr-old woman was taking clopidogrel 75 mg daily for 6 wk when she observed a loss of taste. Three wk after the loss of taste was observed, clopidogrel treatment was discontinued. About 3 wk later, there was full recovery of taste. A 64-yr-old man was given clopidogrel 75 mg daily for 2 months when loss of taste was observed. The clopidogrel treatment was stopped. Full recovery of the loss of taste was observed within 6 wk. Clopidogrel treatment was then resumed but with a different preparation. About 2 wk later, the patient again reported a loss of taste. Therefore, the treatment was discontinued again. Six wk later the loss of taste persisted.
+
+For more Human Toxicity Excerpts (Complete) data for CLOPIDOGREL (8 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ A single oral dose of clopidogrel at 1500 or 2000 mg/kg was lethal to mice and to rats and at 3000 mg/kg to baboons. Symptoms of acute toxicity were vomiting, prostration, difficult breathing, and gastrointestinal hemorrhage in animals.
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ There was no evidence of tumorigenicity when clopidogrel was administered for 78 weeks to mice and 104 weeks to rats at dosages up to 77 mg/kg per day, which afforded plasma exposures >25 times that in humans at the recommended daily dose of 75 mg.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Reproduction studies performed in rats and rabbits at doses up to 500 and 300 mg/kg/day, respectively (65 and 78 times the recommended daily human dose, respectively, on a mg/sq m basis), revealed no evidence of impaired fertility or fetotoxicity due to clopidogrel.
+
+/GENOTOXICITY/ Clopidogrel was not genotoxic in four in vitro tests (Ames test, DNA-repair test in rat hepatocytes, gene mutation assay in Chinese hamster fibroblasts, and metaphase chromosome analysis of human lymphocytes) and in one in vivo test (micronucleus test by oral route in mice).
+
+#### Populations at Special Risk
+
+Patients with chronic kidney disease are at higher risk for major events after percutaneous coronary intervention compared with subjects with normal renal function. The aims of this study were to evaluate responsiveness to clopidogrel in patients with chronic kidney disease and to examine the effect of antiplatelet drug response on post-percutaneous coronary intervention outcome. /The investigators/ retrospectively evaluated a consecutive cohort of 1567 patients with symptomatic coronary artery disease undergoing percutaneous coronary intervention, 648 (41%) of whom had stage 3 to 5 chronic kidney disease. We assessed responsiveness to clopidogrel by ADP-induced platelet aggregation after oral administration of a 600-mg clopidogrel loading dose and 100 mg of aspirin. In a multivariate survival analysis that included 1335 (85%) of the cohort, stage 3 to 5 chronic kidney disease and low response to clopidogrel were independent predictors of the primary end point (composite of myocardial infarction, ischemic stroke, and death within 1 year). In summary, a low response to clopidogrel might be an additional risk factor for the poorer outcomes in patients with stage 3 to 5 chronic kidney disease compared with patients with better renal function.
+
+The effectiveness of Plavix is dependent on its activation to an active metabolite by the cytochrome P450 (CYP) system, principally CYP2C19. Plavix at recommended doses forms less of that metabolite and has a smaller effect on platelet function in patients who are CYP2C19 poor metabolizers. Poor metabolizers with acute coronary syndrome or undergoing percutaneous coronary intervention treated with Plavix at recommended doses exhibit higher cardiovascular event rates than do patients with normal CYP2C19 function. Tests are available to identify a patient's CYP2C19 genotype; these tests can be used as an aid in determining therapeutic strategy. Consider alternative treatment or treatment strategies in patients identified as CYP2C19 poor metabolizers
+
+### Ecological Information
+
+Clopidogrel's production and use as an antithrombotic may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 2.9X10-7 mm Hg at 25 °C indicates clopidogrel will exist in both the vapor and particulate phases in the atmosphere. Vapor-phase clopidogrel will be degraded in the atmosphere by reaction with photochemically-produced hydroxyl radicals; the half-life for this reaction in air is estimated to be one hour. Particulate-phase clopidogrel will be removed from the atmosphere by wet or dry deposition. Clopidogrel does not contain chromophores that absorb at wavelengths >290 nm, and therefore is not expected to be susceptible to direct photolysis by sunlight. If released to soil, clopidogrel is expected to have no mobility based upon an estimated Koc of 9600. However, the estimated pKa of clopidogrel is 5.3, indicating that this compound will exist partially in the cation form in the environment under acidic conditions and cations generally adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 2.2X10-9 atm-cu m/mole. Biodegradation data in soil or water were not available. If released into water, clopidogrel is expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 150 suggests the potential for bioconcentration in aquatic organisms is high, provided the compound is not metabolized by the organism. An estimated base-catalyzed second-order hydrolysis rate constant of 9.5X10-3 L/mole-sec corresponds to half-lives of 23 and 2 years at pH values of 7 and 8, respectively. Occupational exposure to clopidogrel may occur through inhalation and dermal contact with this compound at workplaces where clopidogrel is produced or used. Exposure among the general population may be limited to those being adminstered pharmaceutical products containing clopidogrel. (SRC)
+
+#### Artificial Pollution Sources
+
+Clopidogrel's production and use as an antithrombotic(1) may result in its release to the environment through various waste streams(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 9600(SRC), determined from a structure estimation method(2), indicates that clopidogrel is expected to be immobile in soil(SRC). The estimated pKa of clopidogrel is 5.3(3), indicating that this compound will exist partially in the cation form in the environment under acidic conditions and cations generally adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(4). Volatilization of clopidogrel from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 2.2X10-9 atm-cu m/mole(SRC), using a fragment constant estimation method(5). Clopidogrel is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 2.9X10-7 mm Hg at 25 °C(SRC), determined from a fragment constant method(6). Biodegradadtion data in soil were not available(SRC, 2011).
+
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 9600(SRC), determined from a structure estimation method(2), indicates that clopidogrel is expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(3) based upon an estimated Henry's Law constant of 2.2X10-9 atm-cu m/mole(SRC), developed using a fragment constant estimation method(4). According to a classification scheme(5), an estimated BCF of 150(SRC), from an estimated log Kow of 3.82(6) and a regression-derived equation(7), suggests the potential for bioconcentration in aquatic organisms is high, provided the compound is not mqetabolized by the organism(SRC). Biodegradation data in water were not available(SRC, 2011).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), clopidogrel, which has an estimated vapor pressure of 2.9X10-7 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), will exist in both the vapor and particulate phases in the ambient atmosphere. Vapor-phase clopidogrel is degraded in the atmosphere by reaction with photochemically-produced hydroxyl radicals(SRC); the half-life for this reaction in air is estimated to be 1 hour(SRC), calculated from its rate constant of 1.2X10-10 cu cm/molecule-sec at 25 °C(SRC) that was derived using a structure estimation method(3). Particulate-phase clopidogrel may be removed from the air by wet or dry deposition(SRC). Clopidogrel does not contain chromophores that absorb at wavelengths >290 nm(4), and therefore is not expected to be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Abiotic Degradation
+
+The rate constant for the vapor-phase reaction of clopidogrel with photochemically-produced hydroxyl radicals has been estimated as 1.2X10-10 cu cm/molecule-sec at 25 °C(SRC) using a structure estimation method(1). This corresponds to an atmospheric half-life of about one hour at an atmospheric concentration of 5X10+5 hydroxyl radicals per cu cm(1). A base-catalyzed second-order hydrolysis rate constant of 9.5X10-3 L/mole-sec(SRC) was estimated using a structure estimation method(2); this corresponds to half-lives of 23 and 2 years at pH values of 7 and 8, respectively(2). Clopidogrel does not contain chromophores that absorb at wavelengths >290 nm(3), and therefore is not expected to be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 150 was calculated in fish for clopidogrel(SRC), using an estimated log Kow of 3.82(1) and a regression-derived equation(2). According to a classification scheme(3), this BCF suggests the potential for bioconcentration in aquatic organisms is high(SRC), provided the compound is not metabolized by the organism(SRC).
+
+#### Soil Adsorption/Mobility
+
+Using a structure estimation method based on molecular connectivity indices(1), the Koc of clopidogrel can be estimated to be 9600(SRC). According to a classification scheme(2), this estimated Koc value suggests that clopidogrel is expected to be immobile in soil. The estimated pKa of clopidogrel is 5.3 (tertiary amine)(3), indicating that this compound will exist partially as a cation in the environment under acidic conditions and cations generally adsorb to soil more strongly than their neutral counterparts(4).
+
+#### Volatilization from Water/Soil
+
+The Henry's Law constant for clopidogrel is estimated as 2.2X10-9 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that clopidogrel is expected to be essentially nonvolatile from water and moist soil surfaces(2). Clopidogrel is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 2.9X10-7 mm Hg(SRC), determined from a fragment constant method(3).
+
+#### Environmental Water Concentrations
+
+While data specific to clopidogrel were not located(SRC, 2011), the literature suggests that some pharmaceutically active compounds originating from human and veterinary therapy are not eliminated completely in municipal sewage treatment plants and are therefore discharged into receiving waters(1). Wastewater treatment processes often were not designed to remove them from the effluent(2). Selected organic waste compounds may be degrading to new and more persistent compounds that may be released instead of or in addition to the parent compound(2). Studies have indicated that several polar pharmaceutically active compounds can leach through soils(1).
+
+#### Probable Routes of Human Exposure
+
+Occupational exposure to clopidogrel may occur through inhalation and dermal contact with this compound at workplaces where clopidogrel is produced or used. Exposure among the general population may be limited to those being adminstered pharmaceutical products containing clopidogrel. (SRC)

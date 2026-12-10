@@ -1,0 +1,425 @@
+# Losartan (PubChem CID 3961)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Losartan is indicated to treat hypertension in patients older than 6 years, reduce the risk of stroke in patients with hypertension and left ventricular hypertrophy (though this benefit may not extend to patients with African heritage), and to treat diabetic nephropathy with elevated serum creatinine and proteinuria in patients with type 2 diabetes and hypertension. Losartan with hydrochlorothiazide is indicated to treat hypertension and to reduce the risk of stroke in patients with hypertension and left ventricular hypertrophy (though this benefit may not extend to patients with African heritage).
+
+FDA Label
+
+FDA-Approved Indications
+
+### LiverTox Summary
+
+Losartan is an angiotensin II receptor blocker used in the therapy of hypertension and diabetic nephropathy. Losartan is associated with a low rate of transient serum aminotransferase elevations and has been linked to rare instances of acute liver injury.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Antihypertensive Agents; Angiotensin II Type 1 Receptor Blockers
+
+Angiotensin II Receptor Antagonists
+
+### Drug Transformations
+
+Losartan has known transformation products that include Valsartan acid.
+
+### WHO Essential Medicines
+
+Losartan
+
+Losartan
+
+Antihypertensive medicines
+
+Medicines used in heart failure
+
+Oral - Solid: 25 mg tablet; 50 mg tablet; 100 mg tablet
+
+Essential hypertension
+
+Heart failure
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Losartan (Class: Other Substances, Added Date: 06-2002)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Angiotensin II Type 1 Receptor Blockers; Anti-Arrhythmia Agents; Antihypertensive Agents
+
+Cozarr is indicated for the treatment of hypertension. It may be used alone or in combination with other antihypertensive agents, including diuretics. /Included in US product label/
+
+Cozarr is indicated to reduce the risk of stroke in patients with hypertension and left ventricular hypertrophy, but there is evidence that this benefit does not apply to Black patients. /Included in US product label/
+
+Cozaar is indicated for the treatment of diabetic nephropathy with an elevated serum creatinine and proteinuria (urinary albumin to creatinine ratio =300 mg/g) in patients with type 2 diabetes and a history of hypertension. In this population, Cozaar reduces the rate of progression of nephropathy as measured by the occurrence of doubling of serum creatinine or end stage renal disease (need for dialysis or renal transplantation). /Included in US product label/
+
+For more Therapeutic Uses (Complete) data for Losartan (6 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral
+
+### Drug Warnings
+
+/BOXED WARNING/ WARNING: FETAL TOXICITY. When pregnancy is detected, discontinue Cozaar as soon as possible. Drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus.
+
+Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces renal function and increases fetal and neonatal morbidity and death. Resulting oligohydramnios can be associated with fetal lung hypoplasia and skeletal deformations. Potential neonatal adverse effects include skull hypoplasia, anuria, hypotension, renal failure, and death. When pregnancy is detected, discontinue Cozaar as soon as possible. These adverse outcomes are usually associated with the use of these drugs in the second and third trimester of pregnancy. Most epidemiologic studies examining fetal abnormalities after exposure to antihypertensive use in the first trimester have not distinguished drugs affecting the renin-angiotensin system from other antihypertensive agents. Appropriate management of maternal hypertension during pregnancy is important to optimize outcomes for both mother and fetus. In the unusual case that there is no appropriate alternative to therapy with drugs affecting the renin-angiotensin system for a particular patient, apprise the mother of the potential risk to the fetus. Perform serial ultrasound examinations to assess the intra-amniotic environment. If oligohydramnios is observed, discontinue Cozaar, unless it is considered life-saving for the mother. Fetal testing may be appropriate, based on the week of pregnancy. Patients and physicians should be aware, however, that oligohydramnios may not appear until after the fetus has sustained irreversible injury.
+
+Neonates with a history of in utero exposure to Cozaar If oliguria or hypotension occurs, direct attention toward support of blood pressure and renal perfusion. Exchange transfusions or dialysis may be required as a means of reversing hypotension and/or substituting for disordered renal function.
+
+FDA Pregnancy Risk Category: D /POSITIVE EVIDENCE OF RISK. Studies in humans, or investigational or post-marketing data, have demonstrated fetal risk. Nevertheless, potential benefits from the use of the drug may outweigh the potential risk. For example, the drug may be acceptable if needed in a life-threatening situation or serious disease for which safer drugs cannot be used or are ineffective./
+
+For more Drug Warnings (Complete) data for Losartan (21 total), please visit the HSDB record page.
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Take at the same time every day.
+
+Take with or without food. Food delays absorption, but does not affect the extent of absorption.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Losartan is an angiotensin II receptor blocker used to treat hypertension, diabetic nephropathy, and to reduce the risk of stroke. Losartan has a long duration of action as it is given once daily. Patients taking losartan should be regularly monitored for hypotension, renal function, and potassium levels.
+
+### MeSH Pharmacological Classification
+
+Agents that antagonize ANGIOTENSIN II TYPE 1 RECEPTOR. Included are ANGIOTENSIN II analogs such as SARALASIN and biphenylimidazoles such as LOSARTAN. Some are used as ANTIHYPERTENSIVE AGENTS.
+
+### FDA Pharmacological Classification
+
+JMS50MPO89
+
+LOSARTAN
+
+Mechanisms of Action [MoA] - Angiotensin 2 Receptor Antagonists
+
+Established Pharmacologic Class [EPC] - Angiotensin 2 Receptor Blocker
+
+Losartan is an Angiotensin 2 Receptor Blocker. The mechanism of action of losartan is as an Angiotensin 2 Receptor Antagonist.
+
+LOSARTAN
+
+Angiotensin 2 Receptor Antagonists [MoA]; Angiotensin 2 Receptor Blocker [EPC]
+
+### ATC Code
+
+C09CA01
+
+C - Cardiovascular system
+
+C09 - Agents acting on the renin-angiotensin system
+
+C09C - Angiotensin ii receptor blockers (arbs), plain
+
+C09CA - Angiotensin ii receptor blockers (arbs), plain
+
+C09CA01 - Losartan
+
+QC - Cardiovascular system
+
+QC09 - Agents acting on the renin-angiotensin system
+
+QC09C - Angiotensin ii receptor blockers (arbs), plain
+
+QC09CA - Angiotensin ii receptor blockers (arbs), plain
+
+QC09CA01 - Losartan
+
+C09CA01
+
+Losartan is approximately 33% orally bioavailable. Losartan has a Tmax of 1 hour and the active metabolite has a Tmax of 3-4 hours. Taking losartan with food decreases the Cmax but does only results in a 10% decrease in the AUC of losartan and its active metabolite. A 50-80mg oral dose of losartan leads to a Cmax of 200-250ng/mL.
+
+A single oral dose of losartan leads to 4% recovery in the urine as unchanged losartan, 6% in the urine as the active metabolite. Oral radiolabelled losartan is 35% recovered in urine and 60% in feces. Intravenous radiolabelled losartan is 45% recovered in urine and 50% in feces.
+
+The volume of distribution of losartan is 34.4±17.9L and 10.3±1.1L for the active metabolite (E-3174).
+
+Losartan has a total plasma clearance of 600mL/min and a renal clearance of 75mL/min. E-3174, the active metabolite, has a total plasma clearance of 50mL/min and a renal clearance of 25mL/min.
+
+It is not known whether losartan is excreted in human milk, but significant levels of losartan and its active metabolite were shown to be present in rat milk.
+
+Following oral administration, losartan is well absorbed (based on absorption of radiolabeled losartan) and undergoes substantial first-pass metabolism; the systemic bioavailability of losartan is approximately 33%. About 14% of an orally-administered dose of losartan is converted to the active metabolite. Mean peak concentrations of losartan and its active metabolite are reached in 1 hour and in 3-4 hours, respectively. While maximum plasma concentrations of losartan and its active metabolite are approximately equal, the AUC of the metabolite is about 4 times as great as that of losartan. A meal slows absorption of losartan and decreases its Cmax but has only minor effects on losartan AUC or on the AUC of the metabolite (about 10% decreased).
+
+Studies in rats indicate that losartan crosses the blood-brain barrier poorly, if at all.
+
+Both losartan and its active metabolite are highly bound to plasma proteins, primarily albumin, with plasma free fractions of 1.3% and 0.2%, respectively. Plasma protein binding is constant over the concentration range achieved with recommended doses.
+
+For more Absorption, Distribution and Excretion (Complete) data for Losartan (8 total), please visit the HSDB record page.
+
+### Protein Binding
+
+Losartan is 98.6-98.8% protein bound and the active metabolite (E-3174) is 99.7% protein bound in serum.
+
+### Metabolism/Metabolites
+
+Losartan is metabolized to an aldehyde intermediate, E-3179, which is further metabolized to a carboxylic acid, E-3174, by cytochrome P450s like CYP2C9. Losartan can also be hydroxylated to an inactive metabolite, P1. Approximately 14% of losartan is metabolized to E-3174. Losartan can be metabolized by CYP3A4, CYP2C9, and CYP2C10. Losartan can also be glucuronidated by UGT1A1, UGT1A3, UGT1A10, UGT2B7, and UGT 2B17.
+
+Losartan is an orally active agent that undergoes substantial first-pass metabolism by cytochrome P450 enzymes. It is converted, in part, to an active carboxylic acid metabolite that is responsible for most of the angiotensin II receptor antagonism that follows losartan treatment. Losartan metabolites have been identified in human plasma and urine. In addition to the active carboxylic acid metabolite, several inactive metabolites are formed. Following oral and intravenous administration of (14)C-labeled losartan potassium, circulating plasma radioactivity is primarily attributed to losartan and its active metabolite. In vitro studies indicate that cytochrome P450 2C9 and 3A4 are involved in the biotransformation of losartan to its metabolites. Minimal conversion of losartan to the active metabolite (less than 1% of the dose compared to 14% of the dose in normal subjects) was seen in about one percent of individuals studied.
+
+Losartan has known human metabolites that include Losartan carboxylic acid and 2-[5-[2-[4-[[2-butyl-5-chloro-4-(hydroxymethyl)-1H-imidazol-3-ium-3-yl]methyl]phenyl]phenyl]-1,5-dihydrotetrazol-2-yl]-6-(dihydroxymethyl)oxane-3,4,5-triol.
+
+### Biological Half-Life
+
+The terminal elimination half life of losartan is 1.5-2.5 hours while the active metabolite has a half life of 6-9 hours.
+
+The terminal half-life of losartan is about 2 hours and of the metabolite is about 6-9 hours.
+
+### Mechanism of Action
+
+Losartan reversibly and competitively prevents angiotensin II binding to the AT<sub>1</sub> receptor in tissues like vascular smooth muscle and the adrenal gland. Losartan and its active metabolite bind the AT<sub>1</sub> receptor with 1000 times more affinity than they bind to the AT<sub>2</sub> receptor. The active metabolite of losartan is 10-40 times more potent by weight than unmetabolized losartan as an inhibitor of AT<sub>1</sub> and is a non-competitive inhibitor. Losartan's prevention of angiotensin II binding causes vascular smooth muscle relaxation, lowering blood pressure. Angiotensin II would otherwise bind to the AT<sub>1</sub> receptor and induce vasoconstriction, raising blood pressure.
+
+Angiotensin II (formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II)), is a potent vasoconstrictor, the primary vasoactive hormone of the renin-angiotensin system and an important component in the pathophysiology of hypertension. It also stimulates aldosterone secretion by the adrenal cortex. Losartan and its principal active metabolite block the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT1 receptor found in many tissues, (e.g., vascular smooth muscle, adrenal gland). There is also an AT2 receptor found in many tissues but it is not known to be associated with cardiovascular homeostasis. Both losartan and its principal active metabolite do not exhibit any partial agonist activity at the AT1 receptor and have much greater affinity (about 1000-fold) for the AT1 receptor than for the AT2 receptor. In vitro binding studies indicate that losartan is a reversible, competitive inhibitor of the AT1 receptor. The active metabolite is 10 to 40 times more potent by weight than losartan and appears to be a reversible, non-competitive inhibitor of the AT1 receptor. Neither losartan nor its active metabolite inhibits ACE (kininase II, the enzyme that converts angiotensin I to angiotensin II and degrades bradykinin); nor do they bind to or block other hormone receptors or ion channels known to be important in cardiovascular regulation.
+
+We investigated the effects of angiotensin II (Ang II) type 1 receptor blockade with losartan on the renin-angiotensin-aldosterone system in hypertensive patients (supine diastolic blood pressure, 95 to 110 mm Hg). Qualifying patients (n = 51) were allocated to placebo, 25 or 100 mg losartan, or 20 mg enalapril. Blood pressure, plasma drug concentrations, and renin-angiotensin-aldosterone system mediators were measured on 4 inpatient days: end of placebo run-in, after first dose, and 2 and 6 weeks of treatment. Plasma drug concentrations were similar after the first and last doses of losartan. At 6 weeks, 100 mg losartan and 20 mg enalapril showed comparable antihypertensive activity. Four hours after dosing, compared with the run-in day, 100 mg losartan increased plasma renin activity 1.7-fold and Ang II 2.5-fold, whereas enalapril increased plasma renin activity 2.8-fold and decreased Ang II 77%. Both drugs decreased plasma aldosterone concentration. For losartan, plasma renin activity and Ang II increases were greater at 2 than at 6 weeks. Effects of losartan were dose related. After the last dose of losartan, plasma renin activity and Ang II changes were similar to placebo changes by 36 hours. These results indicate that long-term blockade of the feedback Ang II receptor in hypertensive patients produces modest increases of plasma renin activity and Ang II that do not appear to affect the antihypertensive response to the antagonist. /Salt not specified/
+
+IL-1beta is a potent proinflammatory, pro-fibrogenetic and pro-athrosclerosis cytokine which has been shown to play an important role in an expanding number of noninfectious, chronic inflammatory conditions including cardiovascular disease, renal fibrosis, rheumatoid arthritis and even type 2 diabetes. Losartan is an angiotensin II receptor antagonist widely used for the treatment of hypertension, diabetic nephropathy and congestive heart failure. In this study, we attempted to clarify whether losartan has an inhibitory effect on IL-1beta. To further elucidate the molecular mechanism underlying the anti-IL-1beta property of losartan, we studied the LPS+ATP-induced activation of NALP3 inflammasome which controls the muturation and secretion of IL-1beta. LPS and ATP were used to stimulate the release of IL-1beta from thioglycollate-elicited macrophages from BALB/c mice. The production of IL-1beta was evaluated by ELISA assay and NALP3, caspase-1, IL-beta mRNA levels were determined by reverse transcription-polymerase chain reaction. In cultured thioglycollate-elicited macrophages, we observed that LPS + ATP greatly enhanced IL-1 beta secretion (6938.00 +/- 83.45; P < 0.05) and the mRNA levels of NALP3, caspase-1 which are two main components of NALP3 inflammasome (60.88 +/- 8.28; 1.31 +/- 0.04, P < 0.05 for both). The macrophages co-cultured with losartan showed low production of IL-1beta (3907.50 +/- 143.61; P < 0.05) and low production of NALP3, caspase-1mRNA (29.82 +/- 6.92; 1.12 +/- 0.05, P < 0.05 for both). Losartan did not reduce IL-1beta mRNA(P > 0.05). Our results show that the NALP3 inflammasome is up-regulated and activated in the mouse macrophage in response to LPS + ATP stimulation. Losartan is able to suppress the LPS + ATP-induced production of IL-1beta protein. In addition, this effectmay be partially mediated by suppressing NALP3 inflammasome activation.
+
+The present study aimed to investigate the molecular pharmacodynamic mechanisms of losartan used in the treatment of hypertension. A total of 12 spontaneously hypertensive rats (SHR) were divided randomly into an SHR group treated with saline and LOS group treated with losartan. Six Wistar-kyoto rats (WKY) were enrolled as the WKY group with saline in the study. The LOS group received 30 mg/kg/day losartan by intragastric injection, while the SHR and WKY were fed the same volume of saline. The dosage was modulated according to the weekly weight. Changes in blood pressure were measured by the indirect tail cuff method. Angiotensin (Ang) II production in the plasma and renal tissue was measured by an immunoradiometric method. Na+/H+ exchanger (NHE)3 and serum and glucocorticoid-inducible kinase (SGK)1 were assessed by quantitative polymerase chain reaction (qPCR) and western blot analysis. When compared with the WKY group, the blood pressure of the SHR and LOS groups were higher prior to treatment with losartan. Following two weeks, blood pressure was reduced and the trend continued to decrease over the following six weeks. The plasma and renal tissue levels of Ang II in the SHR and LOS groups were significantly higher than those in the WKY group. NHE3 and SGK1 were increased at the mRNA and protein level in the SHR group, and losartan reduced the expression of both of them. The results suggested that in hypertensive rats, the circular and tissue renin angiotensin systems were activated, and the increased Ang II stimulated the expression of NHE3 and SGK1, which was reduced by losartan. Therefore, the effects of losartan in hypertension may be associated with the Ang II-SGK1-NHE3 of intra-renal tissue.
+
+For more Mechanism of Action (Complete) data for Losartan (7 total), please visit the HSDB record page.
+
+### Human Metabolite Information
+
+#### Cellular Locations
+
+Membrane
+
+#### Metabolite Pathways
+
+Losartan Action Pathway
+
+### Biochemical Reactions
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION AND USE: Losartan is a light yellow solid that is formulated into oral tablets. Losartan is an angiotensin II type 1 (AT1) receptor antagonist. It is used alone or in combination with other classes of antihypertensive agents in the management of hypertension. It is also used to reduce the risk of stroke in patients with hypertension and left ventricular hypertrophy and for the treatment of diabetic nephropathy in patients with type 2 diabetes and a history of hypertension. HUMAN EXPOSURE AND TOXICITY: The most likely manifestations of losartan overdose include hypotension and tachycardia; bradycardia could be encountered if parasympathetic (vagal) stimulation occurs. The use of lorsartan during pregnancy is contraindicated. While use during the first trimester does not suggest a risk of major anomalies, use during the second and third trimester may cause teratogenicity and severe fetal and neonatal toxicity. Fetal toxic effects may include anuria, oligohydramnios, fetal hypocalvaria, intrauterine growth restriction, premature birth, and patent ductus arteriosus. Anuria-associated oligohydramnios may produce fetal limb contractures, craniofacial deformation, and pulmonary hypoplasia. Severe anuria and hypotension that is resistant to both pressor agents and volume expansion may occur in the newborn following in utero exposure to losartan. ANIMAL STUDIES: Losartan potassium was not carcinogenic when administered at maximally tolerated dosages to rats and mice. Female rats given losartan had a slightly higher incidence of pancreatic acinar adenoma. Also, fertility and reproductive performance were not affected in studies with male rats given oral doses of losartan. The administration of toxic dosage levels in females was associated with a significant decrease in the number of corpora lutea/female, implants/female, and live fetuses/female at C-section. The relationship of these findings to drug-treatment is uncertain since there was no effect at these dosage levels on implants/pregnant female, percent post-implantation loss, or live animals/litter at parturition. Losartan has been shown to produce adverse effects in rat fetuses and neonates, including decreased body weight, delayed physical and behavioral development, mortality and renal toxicity. With the exception of neonatal weight gain doses associated with these effects exceeded 25 mg/kg. These findings are attributed to drug exposure in late gestation and during lactation. Losartan was negative in the microbial mutagenesis and V-79 mammalian cell mutagenesis assays and in the in vitro alkaline elution assay and in vitro and in vivo chromosomal aberration assays. In addition, the active metabolite showed no evidence of genotoxicity in the microbial mutagenesis, in vitro alkaline elution assay, and in vitro chromosomal aberration assays.
+
+In a recent case report, a female patient aged 34 with a medical history of asthma, hypertension, and chronic respiratory failure had an overdose of losartan. She intentionally ingested 30 tablets of 25 mg of losartan in a suicide attempt. Illicit substance use was ruled out through a negative urine drug screen. During her hospitalization, the patient developed acute kidney injury and hyperkalemia. Based on the patient's complaint of diffuse abdominal pain, elevated lipase levels (161 U/L), and computed tomography (CT) imaging findings, acute pancreatitis was diagnosed. Supportive care, including fluid resuscitation, pain management, and continuous monitoring of laboratory parameters, was provided, gradually improving her condition. The healthcare team should be mindful of the possibility of drug-induced acute pancreatitis following an overdose of losartan from acute kidney injury and hyperkalemia.
+
+No consensus recommendation for overdosing on ARBs exists. The chronic use of ARBs at standard doses can block the renin-angiotensin and sympathetic nervous systems, leading to shock that may not respond to catecholamines. In cases of refractory shock, vasopressin can be considered. No antidote for losartan is available, and hemodialysis is ineffective in removing losartan from circulation due to the high PPB, as mentioned in pharmacokinetics. Supportive care should be instituted for overdose cases.
+
+#### Hepatotoxicity
+
+Losartan has been associated with a low rate of serum aminotransferase elevations (
+
+Likelihood score: C (Probable cause of rare instances of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+losartan
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+◉ Summary of Use during Lactation
+
+Because no information is available on the use of losartan during breastfeeding, an alternate drug may be preferred, especially while nursing a newborn or preterm infant.
+
+◉ Effects in Breastfed Infants
+
+◉ Effects on Lactation and Breastmilk
+
+◈ What is losartan?
+
+Losartan is part of a group of medications called angiotensin II receptor antagonists (also known as angiotensin receptor blockers (ARBs)). Losartan has been used to treat high blood pressure, protect the kidneys in people with diabetes, and lower the chance of cerebrovascular accident (when the supply of blood to the brain is reduced or blocked). A brand name for losartan is Cozaar®. Losartan is also available in combination with a diuretic called hydrochlorothiazide under the brand name Hyzaar®.It is usually recommended that women who are pregnant stop taking losartan under their healthcare provider’s guidance. However, it is important to talk with your healthcare providers before making any changes to how you take this medication. Your healthcare providers can talk with you about the benefits of treating your condition and the risks of untreated illness during pregnancy.
+
+◈ I am taking Losartan, but I would like to stop taking it before getting pregnant. How long does the drug stay in my body?
+
+The time it takes the body to metabolize (to process) medication is not the same for everyone. In healthy non-pregnant adults, it takes up to 2 days, on average, for most of the Losartan to be gone from the body.
+
+◈ I take losartan. Can it make it harder for me to get pregnant?
+
+It is not known if losartan can make it harder to get pregnant. One animal study did not find effects on fertility (ability to get pregnant).
+
+◈ Does taking losartan increase the chance for miscarriage?
+
+Miscarriage is common and can occur in any pregnancy for many different reasons. It is not known if losartan increases the chance for miscarriage.
+
+◈ Does taking losartan increase the chance of birth defects?
+
+Birth defects can happen in any pregnancy for different reasons. Out of all babies born each year, about 3 out of 100 (3%) will have a birth defect. We look at research studies to try to understand if an exposure, like Losartanm might increase the chance of birth defects in a pregnancy.Losartan has not been well studied for use during pregnancy. It is not known if losartan can increase the chance of birth defects when used in the first trimester of pregnancy. There are case reports with typical outcomes after first trimester exposure to losartan when the medication was not used throughout pregnancy. One small study looked at 20 pregnancies exposed to the class of ARB medications. The study reported that 1 infant had craniosynostosis (when the bones in the skull join together too early) and another had inguinal hernia (when soft tissue bulges through a weak place in the belly muscles). Some of the women in this study had diabetes, which has also been linked to an increased chance of birth defects. It is not known if the medication taken, or other factors caused the reported birth defects.Using losartan in the 2nd and 3rd trimesters can increase the chance of other pregnancy complications, such as low amniotic fluid (the fluid that surrounds the baby). Low amniotic fluid levels can cause birth defects. This is discussed in more detail below.
+
+◈ Does taking losartan in pregnancy increase the chance of other pregnancy-related problems?
+
+Losartan use in the 2nd and/or 3rd trimester of pregnancy can cause other pregnancy-related problems, such as low levels of amniotic fluid (called oligohydramnios). Low levels of amniotic fluid can lead to poor lung and skull development, joint contractures (joints become stiff and unable to move), and growth restriction in the fetus. Oligohydramnios can also increase the need for an early delivery through induction of labor or C-section. In some cases, oligohydramnios could cause fetal demise.Low blood pressure, kidney disease, and kidney failure have also been reported in babies exposed to losartan during pregnancy. In some cases, the affected infant died from these complications.Because of these possible complications, it is usually recommended that women who are pregnant stop taking losartan under their healthcare provider’s guidance. It is important to talk with your healthcare provider before you stop taking losartan. They can talk with you about the best way to treat your condition during pregnancy. Some untreated conditions can also increase risks to a pregnancy.
+
+◈ Does taking losartan in pregnancy affect future behavior or learning for the child?
+
+Studies have not been done to see if losartan can cause behavior or learning issues for the child.
+
+◈ What screenings or tests are available to see if my pregnancy has birth defects or other issues?
+
+Prenatal ultrasounds can be used to screen for some birth defects. Ultrasound can also be used to track the growth of the pregnancy. Talk with your healthcare provider about any prenatal screenings or testing that are available to you. There are no tests available during pregnancy that can tell how much effect here could be on future behavior or learning.
+
+◈ Breastfeeding while taking losartan:
+
+Losartan has not been studied in humans for use during breastfeeding. Information from animal studies suggest that losartan passes into milk and could affect the kidneys of the nursing baby. The product label for losartan recommends women who are breastfeeding not use this medication. But the benefit of using losartan may outweigh possible risks. Your healthcare providers can talk with you about using losartan and what treatment is best for you. Be sure to talk to your healthcare provider about all your breastfeeding questions.
+
+◈ If a man takes losartan, could it affect fertility or increase the chance of birth defects?
+
+Studies have not been done to see if losartan could affect a man’s fertility (ability to get a woman pregnant) or increase the chance of birth defects. In general, exposures that men have are unlikely to increase the risks to a pregnancy. For more information, please see the MotherToBaby fact sheet Paternal Exposures at .
+
+#### Adverse Effects
+
+The primary adverse effects of losartan, including hyperkalemia, renal insufficiency, and angioedema, are reported.
+
+Greater than 10%: Adverse effects greater than 10% include fatigue, hypoglycemia, anemia, urinary tract infection, chest pain, weakness, diarrhea, and cough (although the incidence of a cough is lower compared to ACEi therapy).
+
+Between 1% and 10%: Adverse effects occurring between 1% and 10% include upper respiratory tract infection, hypotension, dizziness, cellulitis, gastritis, and nausea.
+
+Frequently not defined/post-marketing surveillance: The potential adverse effects frequently not defined during post-marketing surveillance include angioedema, edema/swelling, hypotension in hypovolemic patients, asthenia, headache, malaise, nausea, abdominal pain, hyperkalemia, back pain, worsening renal failure, tremors, and dysarthria.
+
+#### Acute Effects
+
+#### Toxicity Data and Values
+
+Losartan
+
+1.2
+
+4.9
+
+The usual starting dose of losartan potassium tablets is 50 mg once daily. The dosage can be increased to a maximum dose of 100 mg once daily as needed to control blood pressure.
+
+Data used to generate the benchmarks include the following: Lowest Daily Dose (LDD): 50 mg/day, Lowest Therapeutic Dose (LTD): 0.6 mg/kg-day, and Screening Dose: 0.0002 mg/kg-day.
+
+15-Sep-21
+
+##### Lethal Dose
+
+##### Reference and Risk Values
+
+#### Interactions
+
+... This study was undertaken to evaluate how the chronic administration of deoxycortisone acetate (DOCA) modifies the effects of losartan on BP, renal injury, and other variables in /N(G)-nitro-L-arginine methyl ester (L-NAME)/ hypertensive rats. The following groups were used: Control, DOCA, L-NAME, L-NAME + losartan, L-NAME + DOCA, and L-NAME + DOCA + losartan. Tail systolic BP was measured twice a week. After 4-wk evolution, mean arterial pressure and metabolic, morphologic, and renal variables were measured. The final mean arterial pressure values were 116 +/- 6 mm Hg for control, 107 +/- 2 mmHg for DOCA, 151 +/- 5 mmHg for L-NAME, 123 +/- 2 mmHg for L-NAME + losartan, 170 +/- 3 mm Hg for L-NAME + DOCA, and 171 +/- 5.5 mmHg for L-NAME + DOCA + losartan. Losartan prevented microalbuminuria, hyaline arteriopathy, and glomerulosclerosis of L-NAME hypertension but was ineffective in L-NAME + DOCA-treated rats. ... Plasma renin activity was suppressed in the DOCA (0.55 +/- 0.2) and L-NAME + DOCA (0.60 +/- 10.2) groups but unsuppressed in the L-NAME + DOCA + losartan group (5.8 +/- 1). The conclusion is that DOCA blocks the preventive effect of losartan on the increased BP and renal injury of L-NAME hypertension ... These data also suggest that losartan prevents L-NAME hypertension by blocking the activity of systemic Ang II. /Salt not specified/
+
+NSAIDs are known to attenuate the effects of some antihypertensive medications ... A multicenter study assessing the effect of indomethacin on the antihypertensive effects of losartan and captopril /was conducted/. After 4 weeks of placebo washout, hypertensive patients received 6 weeks of active antihypertensive therapy with ... 50 mg losartan once daily (n=111) ... This was followed by 1 week of concomitant therapy with indomethacin (75 mg daily). The primary outcome measure was the change in mean 24-hour ambulatory diastolic blood pressure after the addition of indomethacin. ... Losartan significantly lowered ambulatory diastolic blood pressure (losartan -5.3 mm Hg, P:<0.001 ...) after 6 weeks of therapy. Indomethacin significantly attenuated the 24-hour ambulatory diastolic blood pressure for ... losartan (2.2 mm Hg, P:<0.05) ... Changes in daytime diastolic blood pressure (7:00 AM to 11:00 PM) were similar to the 24-hour response in both groups. Nighttime diastolic blood pressure (11:01 PM to 6:59 AM) ... with losartan was unaffected (0.4 mm Hg). Thus, concurrent treatment with indomethacin similarly attenuates the 24-hour antihypertensive response to losartan ... /Salt not specified/
+
+Potential pharmacologic interaction (attenuated hypotensive effects) when angiotensin II receptor antagonists are used concomitantly with nonsteroidal anti-inflammatory agents (NSAIAs), including selective cyclooxygenase-2 (COX-2) inhibitors. Possible deterioration of renal function in geriatric, volume-depleted (including those receiving concomitant diuretic therapy), or renally impaired patients; renal function should be monitored periodically in patients receiving concomitant therapy with losartan and an NSAIA, including selective COX-2 inhibitors.
+
+Decreased plasma concentrations of losartan and its active metabolite observed when losartan potassium is used concomitantly with rifampin.
+
+For more Interactions (Complete) data for Losartan (20 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+Treatment and supportive measures. Monitor blood pressure and heart rate for 6 hours after ingestion. If symptomatic or significant hypotension develops, observe for at least 24 hours. 1. If hypotension occurs, treat it with supine positioning and IV fluids. Vasopressors are rarely necessary. 2. Treat angioedema with usual measures (eg, diphenhydramine, corticosteroids) and discontinue the ACE inhibitors. Switching to an AR blocker may not be appropriate as angioedema has also been reported with these agents. 3. Treat hyperkalemia if it occurs. /Angiotensin blockers and ACE inhibitors/
+
+For more Antidote and Emergency Treatment (Complete) data for Losartan (6 total), please visit the HSDB record page.
+
+#### Human Toxicity Excerpts
+
+/HUMAN EXPOSURE STUDIES/ In this preliminary, single-dose, open-label, cross-over study conducted in 12 healthy volunteers, psychomotor assessment was carried out by four tests: Simple reaction time (SRT), multiple choice reaction time test (MCRT), critical flicker fusion frequency threshold test (CFFT), and tracking performance test (TPT). Each volunteer received a single dose of each of the three test drugs with a washout period of 10 days between different test sessions and then evaluated for post-drug scores at 2-hr intervals up to 12 hr and then at 24 hr. The changes from the baseline scores by the test drug were statistically analyzed. All the three antihypertensive drugs caused significant improvement in a similar fashion on SRT, MCRT calculated as error index, CFFT, and TPT. Aliskiren caused numerically more improvement than the other two test drugs, suggesting better cognitive profile. However, inter-drug comparisons were nonsignificant. The results of the study highlight improvement of the cognitive functions equally by ramipril, losartan, and aliskiren. The results of the study could be of immense clinical utility in ambulatory hypertensive patients especially engaged in sensory-motor coordination tasks like driving and operating on mechanical tools.
+
+/SIGNS AND SYMPTOMS/ Limited data are available in regard to overdosage in humans. The most likely manifestation of overdosage would be hypotension and tachycardia; bradycardia could occur from parasympathetic (vagal) stimulation.
+
+/CASE REPORTS/ The fetotoxic effects of angiotensin converting enzyme inhibitors when used during the second half of pregnancy are well known. The more recently developed angiotensin II receptor antagonists appear to yield similar fetal abnormalities. We report a premature infant born to a 41-year-old mother with a long history of infertility who had received losartan therapy for hypertension throughout an undetected pregnancy. Ultrasound examination 2 days prior to delivery identified a single fetus at 29 weeks gestation, anhydramnios, and an empty fetal bladder. The neonatal course was complicated by oliguria, hyperkalemia, marked renal dysfunction, respiratory failure, joint contractures, and a large anterior fontanelle with widely separated sutures. Hypotension (mean arterial pressure <25 torr) on day 1 responded to volume expansion, dopamine, and hydrocortisone. Serum creatinine reached a maximum of 2.7 mg/dL on day 6 and decreased to 0.4 by day 56. No formal urinalysis was performed, but the urine was reported to be visually clear throughout the course. Although a renal ultrasound on day 2 was normal, a follow-up study at 7 months revealed bilateral generalized parenchymal echogenicity, consistent with medical renal disease. Since then, weight and length have been at the 5th percentile or less, with apparent renal tubular acidosis necessitating the addition of sodium citrate supplements. ...
+
+/CASE REPORTS/ A case of losartan-induced azotemia in a 46-yr-old male diabetic recipient of a kidney transplant who received treatment with 50-100 mg/day of losartan for unsatisfactory blood pressure control is reported. The patient was first on enalapril, but was changed to losartan when renal function deteriorated. On losartan, the patient also had increased serum creatinine concentration and renal insufficiency.
+
+For more Human Toxicity Excerpts (Complete) data for Losartan (12 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ Losartan potassium was not carcinogenic when administered at maximally tolerated dosages to rats and mice for 105 and 92 weeks, respectively. Female rats given the highest dose (270 mg/kg/day) had a slightly higher incidence of pancreatic acinar adenoma. The maximally tolerated dosages (270 mg/kg/day in rats, 200 mg/kg/day in mice) provided systemic exposures for losartan and its pharmacologically active metabolite that were approximately 160- and 90-times (rats) and 30- and 15-times (mice) the exposure of a 50 kg human given 100 mg per day.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Previous developmental and reproductive toxicity studies in rats with losartan, a potent AT1-selective angiotensin II (AII) receptor antagonist, correlated maternal treatment during gestation day (GD) 15-20 with irreversible renal abnormalities in the F1 generation. Continued treatment through lactation was also associated with increases in pup mortality and decreases in pup body weights that persisted through weaning. The studies presented here were undertaken to quantify fetal and neonatal exposure to losartan when administered to the dam by oral gavage during early gestation, late gestation, and lactation. Following daily oral dosing of 135 mg/kg/day on GD6-15, fetal drug levels were negligible. However, losartan and its active metabolite, EXP3174 (L-158,641) were readily detectable in fetal plasma on GD 20 (estimated AUC values, 50.70 and 167.70 ug/hr/mL, respectively) and maternal milk during lactation (1.61 and 1.67 ug/mL, respectively). These studies suggest that the relative increased sensitivity of the fetus as compared to the neonate for losartan-induced renal lesions is related to the degree of exposure which is dependent on the time of administration (early gestation vs. late gestation/lactation) and the route of exposure (transplacental or through the milk). Furthermore, the maximum exposure to losartan and EXP3174 correlates with the ontogeny of the renin angiotensin system on approximately GD 17 and the critical period for losartan-induced renal lesions (GD15-20). The data support the hypothesis that the observed adverse fetal and neonatal effects are pharmacologically mediated, presumably through the lack of AT1 receptor stimulation.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ Fetal cardiac development includes rapid formation of a three-dimensional collagen network, composed mainly of type I and III fibrillar collagens. Collagen fibrils have been found in cardiac jelly at very early stages of cardiac development and are thought to have structural and functional properties. In adult rat cardiac tissue, angiotensin II (AngII) via AT1 receptor binding and AngII-regulated expression of transforming growth factor beta-1 (TGF-beta 1) each upregulate collagen transcription. AT1 and AT2 receptor subtypes are developmentally regulated; both have been localized in fetal tissue where the AT2 receptor is considered a determinant of morphogenesis. We sought to determine whether blockade of either receptor would result in attenuation of collagen mRNA expression and fibrillar collagen accumulation and alter TGF-beta 1 mRNA expression in the developing fetal heart examined at birth. Pregnant rats were treated either with an AT1 receptor antagonist losartan or an AT2 receptor antagonist PD123319 and compared with untreated age-matched controls. Offspring were studied within 24 h of birth. Type I and type III collagen mRNA expression, as well as TGF-beta 1 mRNA expression, were examined by in situ hybridization. Collagen concentration was determined spectrophotometrically by picrosirius red staining and type I and III collagens were detected by immunoblotting. We found: (1) comparable birth weights in control and PD123319-treated animals, but reduced body weight in newborn losartan-treated animals; (2) compared to untreated animals, type I collagen and TGF-beta 1 mRNA expression in cardiac tissue were each equally reduced in both losartan and PD123319-treated animals; (3) increased type III collagen mRNA expression in both PD123319- and losartan-treated groups; and (4) a significant decrease in total soluble cardiac collagen concentration in both losartan and PD123319-treated groups, confirmed by attenuated immunoreactivity of type I and III collagens in whole heart extracts by Western blotting. The results of these pharmacologic interventions suggest AngII receptors are expressed in cardiac tissue during gestation, where both AT1 and AT2 receptors are involved in the regulation of type I and III collagen expression and structural protein accumulation. These effects appear to be mediated, in part, by attenuated cardiac TGF-beta 1 levels. The marked decrease in newborn cardiac collagen content has yet undefined functional consequences.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ The angiotensin type 1 (AT1) receptor antagonist, losartan (10 mg/kg) was infused intravenously into nine chronically catheterized fetal sheep (125-132 days gestation). Losartan reduced the fetal systolic (P <0.01) and diastolic (P <0.01) pressor response to 5 microg angiotensin II (AngII) i.v. from 27.4 +/- 1.5 to 7.4+/-0.9 and from 17.5 +/- 1.3 to 5.4 +/- 0.6 mm Hg, respectively, after 1 hr and to 6.1 +/- 0.5 and 4.4 +/- 0.5 mm Hg, respectively, after 2 hr. Maternal pressor responses to 5 microg AngII i.v. were unchanged. Fetal mean arterial pressure decreased (P <0.05) after losartan administration, but fetal heart rate did not change. 2. Fetal haematocrit increased (P <0.05), fetal PO2 decreased (P <0.01), PCO2 did not change and pH decreased (P <0.01), as did plasma bicarbonate levels (P <0.01) following administration of losartan. Thus, losartan induced a fetal metabolic acidosis. 3. Fetal placental blood flow did not change following administration of losartan. In the fetal kidney, losartan caused a decrease in vascular resistance (P <0.01) and an increase in blood flow (P <0.05). Glomerular filtration rate decreased (P <0.05); thus, filtration fraction decreased (P <0.01). There was no change in the fractional reabsorption of sodium and glomerulotubular balance was maintained. Free water clearance decreased (P <0.01) and became negative. Urine flow decreased (P <0.01), the excretion rates of sodium, potassium and chloride did not change, but the urinary sodium: potassium ratio decreased (P <0.05). There was a decrease in lung liquid flow (P <0.05) following losartan. 4. It is concluded that the fetal renin-angiotensin system (RAS) is important in the maintenance of fetal arterial pressure, the regulation of fetal renal blood flow and is essential in the maintenance of fetal glomerular function. Further, these actions of AngII are mediated via functional AT1 receptors. These effects of losartan on the fetal cardiovascular system, renal blood flow and function are similar to those observed following captopril administration. Thus, the effects of angiotensin converting enzyme (ACE) inhibition in the foetus are due to the blockade of the fetal RAS and are independent of any direct effects on bradykinin or prostaglandin levels.
+
+For more Non-Human Toxicity Excerpts (Complete) data for Losartan (11 total), please visit the HSDB record page.
+
+#### Populations at Special Risk
+
+Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces renal function and increases fetal and neonatal morbidity and death.
+
+### Ecological Information
+
+Losartan's production and administration as an antihypertensive may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 5.4X10-18 mm Hg at 25 °C indicates losartan will exist solely in the particulate phase in the atmosphere. Particulate-phase losartan will be removed from the atmosphere by wet and dry deposition. Losartan contains chromophores that absorb at wavelengths >290 nm and, therefore, may be susceptible to direct photolysis by sunlight. If released to soil, losartan is expected to have no mobility based upon an estimated Koc of 1.4X10+5. The pKa of losartan is 5.50, indicating that this compound will exist partially in the cation form in the environment and cations generally adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 3.3X10-16 atm-cu m/mole. Losartan is not expected to volatilize from dry soil surfaces based upon its vapor pressure. Biodegradation data were not available. If released into water, losartan is expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 110 suggests the potential for bioconcentration in aquatic organisms is high. Hydrolysis is not expected to be an important environmental fate process since this compound lacks functional groups that hydrolyze under environmental conditions (pH 5 to 9). Occupational exposure to losartan may occur through inhalation and dermal contact with this compound at workplaces where losartan is produced or used. Exposure to losartan among the general population may be limited to those administered the drug. (SRC)
+
+#### Artificial Pollution Sources
+
+Losartan's production and use as an antihypertensive(1) may result in its release to the environment through various waste streams(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 1.4X10+5(SRC), determined from a structure estimation method(2), indicates that losartan is expected to be immobile in soil(SRC). The pKa of losartan is 5.05(3), indicating that this compound will exist partially in the cation form in the environment and cations generally adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(4). Volatilization of losartan from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 3.3X10-16 atm-cu m/mole(SRC), using a fragment constant estimation method(5). Losartan is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 5.4X10-18 mm Hg at 25 °C(SRC), determined from a fragment constant method(2). Biodegradation data in soil were not available(SRC, 2014).
+
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 1.4X10+5(SRC), determined from a structure estimation method(2), indicates that losartan is expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(3) based upon an estimated Henry's Law constant of 3.3X10-16 atm-cu m/mole(SRC), developed using a fragment constant estimation method(4). According to a classification scheme(5), an estimated BCF of 110(SRC), from an estimated log Kow of 4.01(2) and a regression-derived equation(2), suggests the potential for bioconcentration in aquatic organisms is high(SRC). Biodegradation data in water were not available(SRC, 2014).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), losartan, which has an estimated vapor pressure of 5.4X10-18 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), is expected to exist solely in the particulate phase in the ambient atmosphere. Particulate-phase losartan may be removed from the air by wet and dry deposition(SRC). Losartan contains chromophores that absorb at wavelengths >290 nm(3) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Abiotic Degradation
+
+Losartan is not expected to undergo hydrolysis in the environment due to the lack of functional groups that hydrolyze under environmental conditions(1). Losartan contains chromophores that absorb at wavelengths >290 nm(1) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 110 was calculated in fish for losartan(SRC), using an estimated log Kow of 4.01(1) and a regression-derived equation(1). According to a classification scheme(2), this BCF suggests the potential for bioconcentration in aquatic organisms is high(SRC).
+
+#### Soil Adsorption/Mobility
+
+Using a structure estimation method based on molecular connectivity indices(1), the Koc of losartan can be estimated to be 1.4X10+6(SRC). According to a classification scheme(2), this estimated Koc value suggests that losartan is expected to be immobile in soil. The pKa of losartan is 5.50(3), indicating that this compound will exist partially in the cation form in the environment and cations generally adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(4).
+
+#### Volatilization from Water/Soil
+
+The Henry's Law constant for losartan is estimated as 3.3X10-16 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that losartan is expected to be essentially nonvolatile from water and moist soil surfaces(2). Losartan is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 5.4X10-18 mm Hg(SRC), determined from a fragment constant method(3).
+
+#### Environmental Water Concentrations
+
+DRINKING WATER: Losartan was detected at a mean concentrations of 97 ng/L in water samples collected during the clarification and sand infiltration water treatment process. Drinking water tested was produced in Spain from October 2008 to January 2009. The compound was not present in samples taken during groundwater filtration, ozonation, GAC filtration processes or the finished product (limit of quantication = 14 ng/L). The treatment plant processes about 400 million liters per day, serving a population of over one million people(1).
+
+SURFACE WATER: Losartan was detected at a mean concentration of 260 ng/L (max of 620 ng/L) in raw water from the Llobregat River, north-east Spain used for drinking water production(1).
+
+#### Milk Concentrations
+
+EXPERIMENTAL: It is not known whether losartan is excreted in human milk, but significant levels of losartan and its active metabolite were shown to be present in rat milk.
+
+#### Probable Routes of Human Exposure
+
+Occupational exposure to losartan may occur through inhalation and dermal contact with this compound at workplaces where losartan is produced or used. Exposure to losartan among the general population may be limited to those administered the drug. (SRC)

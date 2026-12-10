@@ -1,0 +1,481 @@
+# Budesonide (PubChem CID 5281004)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+Budesonide extended-release capsules are indicated for the treatment and maintenance of mild to moderate Crohn’s disease. Various inhaled budesonide products are indicated for prophylactic therapy in asthma and to reduce exacerbations of COPD. A budesonide nasal spray is available over the counter for symptoms of hay fever and upper respiratory allergies. Extended-release capsules are indicated to induce remission of mild to moderate ulcerative colitis and a rectal foam is used for mild to moderate distal ulcerative colitis. In addition, a delayed-release capsule formulation of budesonide is indicated to reduce proteinuria in adults with IgA nephropathy at risk of rapid disease progression. Budesonide is indicated to treat eosinophilic esophagitis (EoE): For this indication, it is only approved for use in adults in Europe while it is approved for short-term use (12 weeks) in patients 11 years of age and older in the US.
+
+FDA Label
+
+Budesonide is a potent anti-inflammatory agent with a broad spectrum of clinically significant activity, and its FDA-approved indications are as below.
+
+### LiverTox Summary
+
+Budesonide is a corticosteroid that undergoes high first pass elimination by the liver so that systemic levels after oral administration are minimal. Budesonide has been used orally for several immune mediated gastrointestinal and liver diseases and as nasal spray or by inhalation for allergic rhinitis, asthma and chronic obstructive lung disease. Neither inhalant nor oral budesonide has been linked to serum enzyme elevations during therapy or to convincing instances of clinically apparent acute liver injury.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anti-Asthmatic Agents; Corticosteroids, Inhaled; Anti-allergic Agents; Corticosteroids, Systemic; Glucocorticoids; Anti-Inflammatory Agents
+
+Corticosteroids
+
+### WHO Essential Medicines
+
+Budesonide
+
+Budesonide
+
+Ear, nose and throat medicines [c]
+
+(1) Respiratory - Inhalation - powder: 100 Âµg per actuation in dry powder inhaler; 200 Âµg per actuation in dry powder inhaler; (2) Respiratory - Inhalation - suspension: 100 Âµg per actuation in pressurized metered dose inhaler; 200 Âµg per actuation in pressurized metered dose inhaler
+
+Local - Nasal - Spray: 32 Âµg per actuation; 64 Âµg per actuation
+
+Asthma
+
+Allergic rhinitis
+
+### FDA Approved Drugs
+
+### FDA Orange Book
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Budesonide (Class: Other Substances, Added Date: 06-2004)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Anti-Inflammatory Agents; Bronchodilator Agents; Glucocorticoids
+
+/CLINICAL TRIALS/ ClinicalTrials.gov is a registry and results database of publicly and privately supported clinical studies of human participants conducted around the world. The Web site is maintained by the National Library of Medicine (NLM) and the National Institutes of Health (NIH). Each ClinicalTrials.gov record presents summary information about a study protocol and includes the following: Disease or condition; Intervention (for example, the medical product, behavior, or procedure being studied); Title, description, and design of the study; Requirements for participation (eligibility criteria); Locations where the study is being conducted; Contact information for the study locations; and Links to relevant information on other health Web sites, such as NLM's MedlinePlus for patient health information and PubMed for citations and abstracts for scholarly articles in the field of medicine. Budesonide is included in the database.
+
+Budesonide capsules (enteric coated) are indicated for the treatment of mild to moderate active Crohn's disease involving the ileum and/or the ascending colon. /Included in US product label/
+
+Budesonide capsules (enteric coated) are indicated for the maintenance of clinical remission of mild to moderate Crohn's disease involving the ileum and/or the ascending colon for up to 3 months. /Included in US product label/
+
+For more Therapeutic Uses (Complete) data for Budesonide (13 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Over the Counter
+
+#### Route of Administration
+
+Oral; Topical
+
+### Drug Warnings
+
+Intranasal budesonide therapy should be used with caution, if at all, in patients with clinical or asymptomatic Mycobacterium tuberculosis infections of the respiratory tract, untreated fungal or bacterial infections, or ocular herpes simplex or untreated, systemic viral infections.
+
+Localized candidal infections of the nose and/or pharynx have occurred rarely during intranasal budesonide therapy. When infection occurs, appropriate local or systemic treatment of the infection may be necessary, and/or discontinuance of intranasal budesonide therapy may be required. Patients receiving the drug for several months or longer should be examined periodically for candidal infections or changes in the nasal mucosa. Nasal septum perforation and increased intraocular pressure (IOP) have been reported rarely in patients receiving budesonide nasal spray. Because corticosteroid therapy may inhibit wound healing, patients with recent nasal septum ulcers, nasal surgery, or nasal trauma should not use nasal corticosteroids until healing has occurred.
+
+Patients who are taking immunosuppressant drugs have increased susceptibility to infections compared with healthy individuals, and certain infections (e.g., varicella [chickenpox], measles) can have a more serious or even fatal outcome in such patients, particularly in children. In patients who have not had these diseases, particular care should be taken to avoid exposure. It is not known how the dosage, route, and duration of administration of a corticosteroid or the contribution of the underlying disease and/or prior corticosteroid therapy affect the risk of developing a disseminated infection. If exposure to varicella (chickenpox) or measles occurs in such individuals, administration of varicella zoster immune globulin (VZIG) or pooled IM immune globulin (IG) respectively, may be initiated. If varicella (chickenpox) develops, treatment with an antiviral agent may be considered.
+
+Adverse effects of budesonide occurring in 2% or more of patients receiving budesonide nasal spray and with an incidence more frequent than that of placebo include epistaxis, pharyngitis, bronchospasm, cough, and nasal irritation.
+
+For more Drug Warnings (Complete) data for Budesonide (17 total), please visit the HSDB record page.
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Take with or without food. Food delays drug absorption, but not to a clinically significant extent.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Budesonide is a glucocorticoid used to treat respiratory and digestive conditions by reducing inflammation. It has a wide therapeutic index, as dosing varies highly from patient to patient. Patients should be counselled regarding the risk of hypercorticism and adrenal axis suppression.
+
+### MeSH Pharmacological Classification
+
+Substances that reduce or suppress INFLAMMATION.
+
+A group of CORTICOSTEROIDS that affect carbohydrate metabolism (GLUCONEOGENESIS, liver glycogen deposition, elevation of BLOOD SUGAR), inhibit ADRENOCORTICOTROPIC HORMONE secretion, and possess pronounced anti-inflammatory activity. They also play a role in fat and protein metabolism, maintenance of arterial blood pressure, alteration of the connective tissue response to injury, reduction in the number of circulating lymphocytes, and functioning of the central nervous system.
+
+### FDA Pharmacological Classification
+
+Q3OKS62Q6X
+
+BUDESONIDE
+
+Established Pharmacologic Class [EPC] - Corticosteroid
+
+Mechanisms of Action [MoA] - Corticosteroid Hormone Receptor Agonists
+
+Budesonide is a Corticosteroid. The mechanism of action of budesonide is as a Corticosteroid Hormone Receptor Agonist.
+
+BUDESONIDE
+
+Corticosteroid Hormone Receptor Agonists [MoA]; Corticosteroid [EPC]
+
+BUDESONIDE INHALATION
+
+Corticosteroid [EPC]; Corticosteroid Hormone Receptor Agonists [MoA]
+
+### ATC Code
+
+A07EA06
+
+D - Dermatologicals
+
+D07 - Corticosteroids, dermatological preparations
+
+D07A - Corticosteroids, plain
+
+D07AC - Corticosteroids, potent (group iii)
+
+D07AC09 - Budesonide
+
+R - Respiratory system
+
+R03B - Other drugs for obstructive airway diseases, inhalants
+
+R03BA - Glucocorticoids
+
+R03BA02 - Budesonide
+
+A - Alimentary tract and metabolism
+
+A07E - Intestinal antiinflammatory agents
+
+A07EA - Corticosteroids acting locally
+
+A07EA06 - Budesonide
+
+R - Respiratory system
+
+R01 - Nasal preparations
+
+R01A - Decongestants and other nasal preparations for topical use
+
+R01AD - Corticosteroids
+
+R01AD05 - Budesonide
+
+QR - Respiratory system
+
+QR03B - Other drugs for obstructive airway diseases, inhalants
+
+QR03BA - Glucocorticoids
+
+QR03BA02 - Budesonide
+
+QD - Dermatologicals
+
+QD07 - Corticosteroids, dermatological preparations
+
+QD07A - Corticosteroids, plain
+
+QD07AC - Corticosteroids, potent (group iii)
+
+QD07AC09 - Budesonide
+
+QA - Alimentary tract and metabolism
+
+QA07E - Intestinal antiinflammatory agents
+
+QA07EA - Corticosteroids acting locally
+
+QA07EA06 - Budesonide
+
+QR - Respiratory system
+
+QR01 - Nasal preparations
+
+QR01A - Decongestants and other nasal preparations for topical use
+
+QR01AD - Corticosteroids
+
+QR01AD05 - Budesonide
+
+R01AD05; R03BA02
+
+Extended release oral capsules are 9-21% bioavailable. A 9mg dose reaches a Cmax of 1.50±0.79ng/mL with a Tmax of 2-8h and an AUC of 7.33ng\*hr/mL. A high fat meal increases the Tmax by 2.3h but otherwise does not affect the pharmacokinetics of budesonide. 180-360µg metered inhaled doses of budesonide are 34% deposited in the lungs, 39% bioavailable, and reach a Cmax of 0.6-1.6nmol/L with a Tmax of 10 minutes. A 1mg nebulized dose is 6% bioavailable, reaching a Cmax of 2.6nmol/L with a Tmax of 20 minutes. A 9mg oral extended release tablet reaches a Cmax of 1.35±0.96ng/mL with a Tmax of 13.3±5.9h and an AUC of 16.43±10.52ng\*hr/mL. Budesonide rectal foam 2mg twice daily has an AUC of 4.31ng\*hr/mL.
+
+Approximately 60% of a budesonide dose is recovered in the urine as the major metabolites 6beta-hydroxybudesonide, 16alpha-hydroxyprednisolone, and their conjugates. No unchanged budesonide is recovered in urine.
+
+The volume of distribution of budesonide is 2.2-3.9L/kg.
+
+Budesonide has a plasma clearance of 0.9-1.8L/min. The 22R form has a clearance of 1.4L/min while the 22S form has a clearance of 1.0L/min. The clearance in asthmatic children 4-6 years old is 0.5L/min.
+
+/MILK/ Not known whether budesonide is distributed in milk.
+
+When budesonide is administered intranasally, approximately 34% of a dose reaches systemic circulation. Mean peak plasma budesonide concentrations are achieved in about 0.7 hours.
+
+Inhaled corticosteroids (ICS) are mainstay treatment of asthma and chronic obstructive pulmonary disease. However, highly lipophilic ICS accumulate in systemic tissues, which may lead to adverse systemic effects. The accumulation of a new, highly lipophilic ICS, ciclesonide and its active metabolite (des-CIC) has not yet been reported. Here, we have compared tissue accumulation of des-CIC and an ICS of a moderate lipophilicity, budesonide (BUD), after 14 days of once-daily treatment in mice. Single, three or 14 daily doses of [(3) H]-des-CIC or [(3) H]-BUD were administered subcutaneously to male CD1 albino mice, which were killed at 4 hrs, 24 hrs or 5 days after the last dose. Distribution of tissue concentration of radioactivity was studied by quantitative whole-body autoradiography. Pattern of radioactivity distribution across most tissues was similar for both corticosteroids after a single as well as after repeated dosing. However, tissue concentration of radioactivity differed between des-CIC and BUD. After a single dose, concentrations of radioactivity for both corticosteroids were low for most tissues but increased over 14 days of daily dosing. The tissue radioactivity of des-CIC at 24 hrs and 5 days after the 14th dose was 2-3 times higher than that of BUD in majority of tissues. Tissue accumulation, assessed as concentration of tissue radioactivity 5 days after the 14th versus 3rd dose, showed an average ratio of 5.2 for des-CIC and 2.7 for BUD (p < 0.0001). In conclusion, des-CIC accumulated significantly more than BUD. Systemic accumulation may lead to increased risk of adverse systemic side effects during long-term therapy.
+
+### Protein Binding
+
+Corticosteroids are generally bound to corticosteroid binding globulin and serum albumin in plasma. Budesonide is 85-90% protein bound in plasma.
+
+### Metabolism/Metabolites
+
+Budesonide is 80-90% metabolized at first pass. Budesonide is metabolized by CYP3A to its 2 major metabolites, 6beta-hydroxybudesonide and 16alpha-hydroxyprednisolone. The glucocorticoid activity of these metabolites is negligible (<1/100) in relation to that of the parent compound. CYP3A4 is the strongest metabolizer of budesonide, followed by CYP3A5, and CYP3A7.
+
+Budesonide is metabolized in the liver by the cytochrome P-450 (CYP) isoenzyme 3A4; the 2 main metabolites have less than 1% of affinity for glucocorticoid receptors than the parent compound. Budesonide is excreted in urine and feces as metabolites.
+
+Asthma is one of the most prevalent diseases in the world, for which the mainstay treatment has been inhaled glucocorticoids (GCs). Despite the widespread use of these drugs, approximately 30% of asthma sufferers exhibit some degree of steroid insensitivity or are refractory to inhaled GCs. One hypothesis to explain this phenomenon is interpatient variability in the clearance of these compounds. The objective of this research is to determine how metabolism of GCs by the CYP3A family of enzymes could affect their effectiveness in asthmatic patients. In this work, the metabolism of four frequently prescribed inhaled GCs, triamcinolone acetonide, flunisolide, budesonide, and fluticasone propionate, by the CYP3A family of enzymes was studied to identify differences in their rates of clearance and to identify their metabolites. Both interenzyme and interdrug variability in rates of metabolism and metabolic fate were observed. CYP3A4 was the most efficient metabolic catalyst for all the compounds, and CYP3A7 had the slowest rates. CYP3A5, which is particularly relevant to GC metabolism in the lungs, was also shown to efficiently metabolize triamcinolone acetonide, budesonide, and fluticasone propionate. In contrast, flunisolide was only metabolized via CYP3A4, with no significant turnover by CYP3A5 or CYP3A7. Common metabolites included 6 Beta-hydroxylation and Delta (6)-dehydrogenation for triamcinolone acetonide, budesonide, and flunisolide. The structure of Delta (6)-flunisolide was unambiguously established by NMR analysis. Metabolism also occurred on the D-ring substituents, including the 21-carboxy metabolites for triamcinolone acetonide and flunisolide. The novel metabolite 21-nortriamcinolone acetonide was also identified by liquid chromatography-mass spectrometry and NMR analysis.
+
+### Biological Half-Life
+
+Budesonide has a plasma elimination half life of 2-3.6h. The terminal elimination half life in asthmatic children 4-6 years old is 2.3h.
+
+### Mechanism of Action
+
+The short term effects of corticosteroids are decreased vasodilation and permeability of capillaries, as well as decreased leukocyte migration to sites of inflammation. Corticosteroids binding to the glucocorticoid receptor mediates changes in gene expression that lead to multiple downstream effects over hours to days. Glucocorticoids inhibit neutrophil apoptosis and demargination; they inhibit phospholipase A2, which decreases the formation of arachidonic acid derivatives; they inhibit NF-Kappa B and other inflammatory transcription factors; they promote anti-inflammatory genes like interleukin-10. Lower doses of corticosteroids provide an anti-inflammatory effect, while higher doses are immunosuppressive. High doses of glucocorticoids for an extended period bind to the mineralocorticoid receptor, raising sodium levels and decreasing potassium levels.
+
+To investigate the roles of signal transduction and activator of transcription 6 (STAT6) and orosomucoid 1-like 3 (ORMDL3) in airway remodeling among asthmatic mice and to observe the effects of budesonide (BUD) on their expression, thirty mice were randomly divided into control, asthma, and BUD intervention group. The mice were sensitized and challenged with ovalbumin (OVA) to establish a mouse model of asthma. The BUD intervention group received aerosol inhalation of BUD dissolved in normal saline 30 minutes before each OVA challenge, while normal saline was used instead of OVA solution in the control group. The pathological changes in the airway were observed by hematoxylin-eosin staining and Masson staining. The interleukin-13 (IL-13) level in lung homogenate was measured by enzyme-linked immunosorbent assay. The mRNA expression of STAT6 and ORMDL3 was measured by RT-PCR. The asthma group showed more pathological changes in the airway than the control and BUD intervention groups, and the BUD intervention group had reduced pathological changes in the airway compared with the asthma group. The asthma and BUD intervention groups had significantly higher IL-13 levels and mRNA expression of STAT6 and ORMDL3 than the control group (P<0.05), and these indices were significantly higher in the asthma group than in the BUD intervention group (P<0.05). The Pearson correlation analysis showed that STAT6 mRNA expression was positively correlated with ORMDL3 mRNA expression (r=0.676, P=0.032). STAT6 and ORMDL3 may be involved in the airway remodeling of mice, and BUD can reduce airway remodeling in asthmatic mice, possibly by down-regulating mRNA expression of STAT6 and ORMDL3.
+
+Mucus hypersecretion from airway epithelium is a characteristic feature of severe asthma. Glucocorticoids (GCs) may suppress mucus production and diminish the harmful airway obstruction. We investigated the ability of GCs to suppress mRNA expression and protein synthesis of a gene encoding mucin, MUC5AC, induced by transforming growth factor (TGF)-alpha in human mucoepidermoid carcinoma (NCI-H292) cells and the molecular mechanisms underlying the suppression. We determined if GCs such as dexamethasone (DEX), budesonide (BUD), and fluticasone (FP) could suppress MUC5AC production induced by a combination of TGF-alpha and double-strand RNA, polyinosinic-polycytidylic acid (polyI:C). MUC5AC mRNA expression and MUC5AC protein production were evaluated. The signaling pathways activated by TGF-alpha and their inhibition by GCs were tested using a phosphoprotein assay and MUC5AC promoter assay. DEX significantly suppressed the expression of MUC5AC mRNA and MUC5AC protein induced by TGF-alpha. The activation of the MUC5AC promoter by TGF-alpha was significantly inhibited by DEX. DEX did not affect activation of downstream pathways of the EGF receptor or mRNA stability of MUC5AC transcripts. DEX, BUD, and FP suppressed MUC5AC protein expression induced by a combination of TGF-alpha and polyI:C in a dose-dependent manner. GCs inhibited MUC5AC production induced by TGF-alpha alone or a combination of TGF-alpha and polyI:C; the repression may be mediated at the transcriptional but not post-transcriptional level.
+
+### Human Metabolite Information
+
+#### Cellular Locations
+
+Cytoplasm
+
+Extracellular
+
+Membrane
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+IDENTIFICATION AND USE: Budesonide (trade names: Rhinocort, MMX) is a prescription medication approved for the treatment of allergic rhinitis (Rhinocort nasal spray) and mild to moderate Crohn's disease (MMX, enteric coated capsules). HUMAN EXPOSURE AND TOXICITY: Patch tests have indicated that budesonide can produce delayed allergic reactions, and atopic dermatitis. In cases of inhalational exposure, periorificial dermatitis has been reported. In cases of oral administration, Candida albicans esophagitis, dysphagia, elevated blood pressure, lower extremity edema, and weight gain have been reported, although some of these adverse events may have been the result of a drug interaction with voriconazole. Epidemiological studies have found an increased risk of pneumonia, cardiac dysrhythmias, cataracts, and fractures associated with inhaled budesonide use. Additional epidemiological studies have found that budesonide inhalation during pregnancy may be a risk factor for offspring endocrine and metabolic disturbances. Low birth weight has also been reported. In children taking budesonide for persistent asthma, slower linear growth, slow weight gain, and slow skeletal maturation have also been observed. Localized Candidal infections of the nose and pharynx has been reported during intranasal budesonide therapy. Patients may be at an increased risk for certain infections, such as Varicella (chickenpox). In children and adolescents, administration of budesonide may cause growth suppression. It may also cause acute or delayed hypersensitivity reactions. Hypoadrenalism may occur in infants of mothers receiving corticosteroid therapy during pregnancy. ANIMAL STUDIES: In carcinogenicity studies, hepatocellular tumors and gliomas have been observed in rats that received oral budesonide. In female rats that received budesonide subcutaneously, a decrease in prenatal viability and viability of pups during pregnancy and lactation was observed. Pyloric hyalinization was detected in mice that received budesonide orally.
+
+The potential for acute toxicity is rare, but overdosing of budesonide for a prolonged period may result in systemic toxicity such as hypercortisolism.
+
+There are not well controlled and adequate clinical trials in pregnant females on budesonide to determine the teratogenic effects on the fetuses. It falls in Pregnancy Category C, and extended-release budesonide should only be used if potential benefits outweigh the harmful effects to the fetus. Both inhaled and intranasal budesonide formulations are rated Pregnancy Category B, which means the drug is safe for use in pregnancy.
+
+No data from controlled clinical studies on the use of extended-release budesonide by lactating mothers or their infants at this point, but the potential for serious adverse events in breastfeeding infants is still a consideration. Licensed practitioners and mothers should make a wise decision on whether to discontinue breastfeeding or budesonide ER.
+
+The selection of extended-release budesonide treatment requires extreme caution in the geriatric patient population due to reduced hepatic, kidney, or cardiac function, comorbidities, or other concomitant drug therapy.
+
+Patients with moderate to severe hepatic disorders require monitoring for manifestations of hypercorticism. Clinical research trials revealed that systemic availability increased 2.5 folds among subjects with cirrhosis compared with healthy subjects, whereas researchers noted no difference in absorption or clearance in either group.
+
+#### Hepatotoxicity
+
+Long term therapy with budesonide has not been linked to elevations in serum enzyme levels, and in clinical trials rates of ALT elevations were similar with budesonide as with placebo treatment. In controlled trials, there were no reported cases of clinically apparent liver injury associated with its use. Unlike conventional systemically administered corticosteroids, budesonide has not been linked to episodes of reactivation of hepatitis B. Budesonide has been used in severe autoimmune liver diseases without evidence that it causes worsening of liver injury. Because it can improve serum aminotransferase elevations in patients with autoimmune hepatitis, its withdrawal may be followed by rebound elevations as also occurs with conventional corticosteroid therapy. In addition, there has been a single case report of acute serum aminotransferase elevations during budesonide therapy that resolved when the drug was stopped, but documentation was limited and the patient was on multiple other potentially hepatotoxic drugs.
+
+Likelihood score: E (unlikely cause of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+Budesonide
+
+vNo-DILI-concern
+
+0
+
+No match
+
+DOI:10.1016/j.drudis.2016.02.015
+
+budesonide
+
+DILI Negative
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+◉ Summary of Use during Lactation
+
+The amounts of inhaled budesonide excreted into breastmilk are minute and infant exposure is negligible. When taken by mouth, budesonide is only about 9% bioavailable; bioavailability in the infant is likely to be similarly low for any budesonide that enters the breastmilk. Expert opinion considers inhaled, nasal, oral and rectal corticosteroids acceptable to use during breastfeeding.
+
+◉ Effects in Breastfed Infants
+
+None reported with any corticosteroid.
+
+◉ Effects on Lactation and Breastmilk
+
+#### Adverse Effects
+
+Budesonide can cause the following adverse reactions.
+
+Paradoxical bronchospasm. If asthma symptoms worsen immediately after using the inhalation formulation of budesonide, discontinuation of budesonide is indicated. When paradoxical bronchospasm occurs, acute symptoms should receive treatment with a rescue short-acting beta-2 agonist inhaler.
+
+Localized infections of the oral cavity and pharynx: Patients on inhalation formula are prone to develop a localized infection of the oral cavity and pharynx with candida (fungus). Patients are counseled to rinse the mouth with water and spit it out immediately after oral inhalation to prevent systemic absorption that can lead to these infections. The use of the spacer also decreases the rate of occurrence of thrush. When oral thrush (oral candidiasis) develops, treatment with an antifungal agent is required while treatment with a budesonide inhaler continues, or sometimes, therapy must be temporarily interrupted. Patients on budesonide inhalation treatment require monitoring for symptoms and signs of oropharyngeal fungal infections.
+
+Glucocorticoids, including budesonide, are immunosuppressant drugs. Patients who are immunocompromised are at a higher risk of developing infections than healthy individuals. Candida albicans, an opportunistic fungus, can overgrow in the genitalia of females with immunosuppression leading to vulvovaginal candidiasis; this is not a sexually transmitted disease. Infections like chickenpox and measles can run to a more serious and even fatal course in persons with suppressed immunity. If patients suffer exposure to chickenpox or measles infection, preventative treatment is indicated as appropriate, and if chickenpox occurs, treatment with antiviral medications may merit consideration. The long term inhalation budesonide users are at high risk for acquiring tuberculosis infection. Budesonide treatment is prescribed with high precaution, only if necessary, to patients with latent tuberculosis, ocular herpes simplex, active bacterial, viral, fungal, and parasitic infections with effective and appropriate antimicrobial or antifungal treatment.
+
+All types of budesonide formulations can give rise to hypersensitivity reactions. During budesonide treatment, if patients develop allergic reactions such as anaphylaxis, angioedema, bronchospasm (cough, wheezing, shortness of breath), rash, urticaria, contact dermatitis, delayed typed sensitization, etc., then treatment should be discontinued. Anaphylaxis is a life-threatening reaction and requires immediate treatment with an intramuscular injection of epinephrine in the thigh.
+
+Other common adverse reactions from budesonide are nasopharyngitis, nasal congestion, pharyngitis, rhinitis allergic, viral upper respiratory tract infection, nausea, viral gastroenteritis, otitis media, conjunctivitis., toothache, oropharyngeal pain, cough, dysphonia, backpain, procedural pain, throat irritation, back pain, and headache.
+
+Budesonide is a potent topical anti-inflammatory glucocorticoid that controls the symptoms of diseases with less dysfunction of the hypothalamic-pituitary-adrenal axis than therapeutically equivalent doses of oral prednisone. Budesonide gets absorbed into the systemic circulation and can become active at higher doses. Therefore, the beneficial effects of budesonide in minimizing the suppression of the HPA axis may be preserved only when prescribed doses are within the recommended dose range and each patient is titrated for the minimum effective dose. At high systemic levels, the budesonide can cause negative feedback effects on the brain and suppresses the secretion of corticotropin-releasing hormone (ACTH-RH) from the hypothalamus.
+
+ACTH-RH acts as the secretory signal for the pituitary gland. In the absence of ACTH-RH, the anterior pituitary will not release ACTH, and ultimately, ACTH-dependent adrenal cortical function also becomes inhibited, leading to central adrenal insufficiency (AI). The suppression of the HPA axis is more likely to occur in patients who have received budesonide for prolonged periods and/or in higher doses. HPA axis suppression can occur even at normal doses in sensitive individuals. Moreover, patients with cushingoid features are more likely to have a suppressed HPA axis. Complete recovery of HPA axis normal function occurs in a few months and, in some cases, may take up to one year or more after discontinuation of the steroid therapy. Patients with adrenal insufficiency present with a wide variety of symptoms, including nausea, vomiting, loss of appetite, weakness, and fatigue. The diagnosis of central adrenal insufficiency starts with measuring morning plasma cortisol (low level) and ACTH (low level). The aldosterone level will be normal, along with only mild hyponatremia.
+
+The physician needs to exercise care while transferring the patient from systemically active corticosteroids to inhaled budesonide. The suppression of the HPA axis is more likely to happen in the patients who have received corticosteroids for more than three weeks or 20mg/day of prednisone or more or therapeutically equivalent doses of other steroids. HPA axis suppression can occur even at normal doses in sensitive individuals. Adrenal insufficiency can cause patient death during and after the transition from systemic glucocorticoids to inhalation formulation of budesonide. Therefore, patients on oral glucocorticoids must slowly taper from the systemic glucocorticoids use after transitioning to the inhalational budesonide formulations. There is a proposed protocol for discontinuing long-term glucocorticoid treatment. For prednisone reduction, there can be a dose reduction of 2.5 mg weekly. Patients need monitoring for asthma symptoms (cough, wheezing, and shortness of breath), rescue inhaler (beta-2 agonists bronchodilator) use, and pulmonary function test (FEV1 forced expiratory volume in one second).
+
+During this glucocorticoid withdrawal, patients need monitoring for manifestations of adrenal insufficiency such as nausea, vomiting, loss of appetite, weakness, fatigue, unstable vitals such as hypotension. During the period of HPA axis suppression, exposure of the patients to stress such as infections, particularly gastroenteritis, surgery, trauma, or other conditions where electrolyte imbalance coexists can precipitate the adrenal crisis, which is the worst form of adrenal insufficiency. This life-threatening condition manifests as pyrexia, nausea, emesis, abdominal pain, altered sensorium, and cardiovascular collapse. Immediate treatment with hydrocortisone and fluids is lifesaving.
+
+During this episode, recommended doses of inhalation formulation of budesonide can control asthma but cannot provide normal physiological systemic glucocorticoid levels and lack enough mineralocorticoid activity that is essential to deal with this emergency. Patients who have withdrawn from systemic steroid therapy should also carry a medical identification card to indicate that these patients may need replacement of the systemic corticosteroids during stressful medical situations, including severe asthma attacks. In some cases, patients experience withdrawal symptoms, despite the stable or improved function of the respiratory system. Switching the treatment from systemic glucocorticoids to inhalation formulation of budesonide may unmask or flare up the medical conditions suppressed by systemic glucocorticoid treatment such as eosinophilic conditions such as eczema, allergic rhinitis, conjunctivitis, etc.
+
+Patients with mild to moderately active Crohn disease affecting the ileum and/or ascending colon have been transitioned from oral prednisolone to oral budesonide without reported episodes of adrenal insufficiency. Tapering should start concomitantly while initiating oral budesonide treatment since prednisolone cannot be discontinued suddenly.
+
+Budesonide, like other glucocorticoids, if administered in high doses for a prolonged duration, causes hypercortisolism. Patients develop characteristic features of Cushing syndrome, such as fat deposition at specific sites such as round(moon) and plethoric face, buffalo hump, truncal obesity, mesenteric fat bed. Other clinical findings may include fatigue, muscular weakness (myopathy, may involve respiratory muscles), hypertension, cutaneous striae, easy bruising, osteoporosis due to increased catabolism of the bones. Females may have acne vulgaris, hirsutism, and menstrual irregularities such as oligomenorrhea and even amenorrhea from adrenal androgen excess. Insomnia and emotional changes range from mood lability or irritation to confusion, major depression, confusion, and even overt psychosis can happen. Besides, delayed wound healing, renal stones, glaucoma, cataract, polyuria from hyperglycemia can occur.
+
+Metabolic abnormalities, such as abnormal glucose intolerance and hypokalemia, are common. A white blood count will be high, although impaired neutrophil migration leads to increased susceptibility to infections. Initial testing to confirm hypercortisolism can include a measurement of free cortisol in a 24-hour urine sample, a late-night cortisol level in saliva, or a suppression test by a low dose of dexamethasone. After establishing the presence of hypercortisolism, the level of ACTH will decide whether it is ACTH dependent or ACTH-independent (exogenous glucocorticoid administration). Patients who have high levels of ACTH will receive a high-dose dexamethasone suppression test to determine whether the source of ACTH is pituitary or ectopic.
+
+The patients on any formulations of budesonide need careful monitoring for signs and symptoms of hypercortisolism and adrenal suppression. If hypercortisolism or adrenal suppression occurs, the dose of the budesonide is reduced slowly, strictly following the protocol for decreasing systemic glucocorticoids and asthma symptoms management.
+
+The main route of budesonide metabolism is via hepatocytic cytochrome P450 isoenzyme 3A4 (CYP3A4). Therefore, any drug that changes the activity of CYP3A4 can increase or decrease the budesonide level in the body. If budesonide and ketoconazole, a potent CYP3A4 inhibitor, is coadministered by mouth, the mean plasma concentration of the budesonide increases because of the inhibition of its metabolism. Grapefruit is also a potent inhibitor of CYP3A4, and its consumption is not recommended while on budesonide treatment. This increased budesonide level predisposes to systemic toxicity such as hypercortisolism and Cushing syndrome. When considering the concomitant administration of budesonide and other CYP3A4 inhibitors, for example, macrolide compounds such as erythromycin, clarithromycin, and telithromycin, azole group of medicines itraconazole, antiretroviral medicines ritonavir, atazanavir, indinavir, nelfinavir, saquinavir, the antidepressant nefazodone, caution is necessary. There is an enteric-coated budesonide ER tablet on the market. Since the dissolution of its coating is dependent on pH, the release properties and uptake of the budesonide may require alteration when administering this dosage form after treatment with antacids, H2 blockers, and proton pump inhibitors (gastric acid-reducing agents).
+
+Osteoporosis is a serious and frequent complication of budesonide therapy. It affects patients of all ages and both genders and depends on the amount of dose and duration of treatment. Approximately 30% to 50% of all patients who receive chronic budesonide treatment ultimately will suffer from osteoporotic fractures. Budesonide preferentially affects the cortical rim of the vertebral body and trabecular bone; the most frequent sites of fracture are the ribs and vertebrae. Multiple mechanisms by which budesonide reduces bone density include diminished calcium absorption from the gastrointestinal tract, inhibition of gonadal steroid hormones, and suppression of bone formation due to inhibitory effects on osteoblasts and stimulation of osteoclastic resorption via changes in RANK ligand and osteoprotegerin production. Moreover, budesonide's negative influence on calcium uptake from the intestines may lead to secondary hyperparathyroidism, further accelerating bone resorption.
+
+The initiation of budesonide therapy at doses equivalent to prednisone 5 mg/day or more for three months or longer is an indication for patient monitoring by bone densitometry that detects trabecular bony abnormalities. Because bone loss from budesonide therapy predominantly occurs within the first six months of the administration, initiation of hip and lumbar spine densitometric assessment along with prophylactic measures are recommended. Most authorities suggest maintaining a high intake of calcium, a total of 1500 mg/day by diet plus supplementation and 800 IU/day of vitamin D intake, and assuming that these measures do not cause an abnormal elevation in urinary calcium excretion. Bisphosphonates such as zoledronic acid and risedronate are important advancements in the preventive treatment of budesonide induce osteoporosis. These medications have proven the benefits of reducing the rate of bone resorption and osteoporotic fracture.
+
+Osteonecrosis is also known as aseptic or avascular necrosis. It is a complication of budesonide therapy. The head of the femur is affected most often, but this process can affect other bones, such as the head of the humerus and distal femur. The earliest manifestations of the condition are joint pain and stiffness. If the patient on budesonide therapy presents with acute onset pain of the hip, shoulder, or knee joint, the clinician should consider this diagnosis. Although the risk of osteonecrosis depends on the dose and duration of budesonide treatment, it can occur when using high doses of budesonide for short periods. Generally, osteoporosis is progressive, and most patients finally require joint replacement. When the X-ray of the affected joint is normal in the early stage of the necrosis, MRI can confirm the clinical diagnosis.
+
+Controlled drug trials have shown that budesonide, including orally inhaled formulation, can reduce the linear growth velocity in pediatric patients. This effect depends on the dose of budesonide and the duration of the treatment. On average, there is a 1 cm decrease in growth rate per year. This effect can be found even in the absence of HPA axis dysfunction. Therefore, it seems that growth velocity is a more sensitive indicator of the systemic toxicity of budesonide. There are no detailed studies regarding the impact on the final height and catch-up growth after discontinuation of the therapy. To minimize the growth retardation, each patient’s dose requires titration to the minimum effective dose. The patient’s linear growth is monitored periodically by the stadiometer.
+
+A cataract is a well-established complication of budesonide treatment and is related to the dose and duration of the treatment. Pediatric patients are at high risk. Complete cessation of therapy may not reverse the changes in the lenses. Cataracts can even progress sometimes despite the reduction in the dose or cessation of treatment. The patients should undergo a periodic slit-lamp examination to detect budesonide-induced posterior subscapular cataract lesions. The patient also requires close monitoring for the signs and symptoms of glaucoma.
+
+Rarely, patients on inhalation formulation of budesonide present to the clinic with eosinophilic conditions. Some of them have clinical manifestations of Churg-Strauss disease, a type of vasculitis. Clinicians should look for warning signs of eosinophilia, vasculitis rash, neuropathy, aggravation of respiratory symptoms, and/or cardiac complications to diagnose early and initiate systemic steroid treatment. These events usually, but not always, follow during and after transitioning the patients from systemic steroid therapy to inhalation formulation of the budesonide, and there is no evidence to prove a causal relationship.
+
+Peptic Ulcers: The glucocorticoid increases the risk for the development of gastritis and peptic ulcer. Because of the insidious onset hemorrhage and perforation of ulcers, they are therapeutic challenges, especially during the post-operative period in joint replacement surgeries where patients require therapy with anticoagulants. High vigilance for ulcer formation in patients receiving budesonide is necessary when administered with NSAIDs.
+
+Budesonide administration can cause proximal myopathy of the limbs and is an indication to discontinue the treatment. It may affect the respiratory muscles and reduce respiratory function, which is a significant concern in patients with asthma and chronic obstructive pulmonary disease. Recovery is slow and incomplete in cases of steroid-induced myopathy.
+
+Sometimes the reduction in budesonide dose or withdrawal can cause pseudotumor cerebri.
+
+#### Acute Effects
+
+#### Toxicity Data and Values
+
+Budesonide
+
+0.1
+
+0.6
+
+The recommended dosage in adults, following an 8 week course(s) of treatment for active disease and once the patient’s symptoms are controlled (CDAI less than 150), is budesonide capsules (enteric coated) 6 mg orally once daily for maintenance of clinical remission up to 3 months.
+
+5-Mar-14
+
+##### Lethal Dose
+
+##### Effect Level
+
+#### Interactions
+
+Steroid psychosis has been well described with oral glucocorticoids, however, our search of the literature did not identify an association between delirium and the combination of inhaled glucocorticoids and long-acting beta-agonists. We describe the occurrence of delirium with the combination of an inhaled glucocorticoid and bronchodilator. An elderly male described confusion and hallucinations within 1 week after initiation of budesonide/formoterol for chronic obstructive pulmonary disease. The combination inhaler was discontinued with resolution of symptoms. Several weeks later, the patient was hospitalized and restarted on the combination inhaler. The patient was alert and oriented on admission, however, confusion and hallucinations progressed throughout his hospital stay. The combination inhaler was discontinued and his confusion and hallucinations resolved by discharge. The temporal relationship of these events and a probable Naranjo association allows for reasonable assumption that the use of the budesonide/formoterol combination inhaler caused or contributed to the occurrences of delirium in this elderly patient. The onset of delirium was likely due to the systemic absorption of the glucocorticoid from lung deposition, complicated in an individual with several predisposing risk factors for delirium. Health care providers should be aware of this potential adverse drug reaction when prescribing inhaled medications to older patients at risk for delirium.
+
+A 48-year-old woman with HIV infection developed Cushingoid features while she was taking ritonavir-boosted darunavir. Cushing's syndrome was confirmed due to the drug interaction between ritonavir and budesonide. Diagnosis of iatrogenic Cushing's syndrome in HIV-positive patients who are on ritonavir-boosted protease inhibitors (PIs) presents a clinical challenge due to similar clinical features of lipohypertrophy related to ritonavir-boosted PIs. Although this complication has been widely described with the use of inhaled fluticasone, the interaction with inhaled budesonide at therapeutic dose is not widely recognized.
+
+To present two cases of iatrogenic Cushing syndrome caused by the interaction of budesonide, an inhaled glucocorticoid, with ritonavir and itraconazole, we present the clinical and biochemical data of two patients in whom diagnosis of Cushing syndrome was caused by this interaction. A 71-year-old man was treated with inhaled budesonide for a chronic obstructive pulmonary disease and itraconazole for a pulmonary aspergillosis. The patient rapidly developed a typical Cushing syndrome complicated by bilateral avascular necrosis of the femoral heads. Serum 8:00 AM cortisol concentrations were suppressed at 0.76 and 0.83 ug/dL on two occasions. The patient died 4 days later of a massive myocardial infarction. The second case is a 46-year-old woman who was treated for several years with inhaled budesonide for asthma. She was put on ritonavir, a retroviral protease inhibitor, for the treatment of human immunodeficiency virus (HIV). In the following months, she developed typical signs of Cushing syndrome. Her morning serum cortisol concentration was 1.92 ug/dL. A cosyntropin stimulation test showed values of serum cortisol of <1.10, 2.65, and 5.36 ug/dL at 0, 30, and 60 minutes, respectively, confirming an adrenal insufficiency. Because the patient was unable to stop budesonide, she was advised to reduce the frequency of its administration and eventually taper the dose until cessation. Clinicians should be aware of the potential occurrence of iatrogenic Cushing syndrome and secondary adrenal insufficiency due to the association of inhaled corticosteroids with itraconazole or ritonavir.
+
+Oral budesonide is commonly used for the management of Crohn's disease given its high affinity for glucocorticoid receptors and low systemic activity due to extensive first-pass metabolism through hepatic cytochrome P450 (CYP) 3A4. Voriconazole, a second-generation triazole antifungal agent, is both a substrate and potent inhibitor of CYP isoenzymes, specifically CYP2C19, CYP2C9, and CYP3A4; thus, the potential for drug-drug interactions with voriconazole is high. To our knowledge, drug-drug interactions between voriconazole and corticosteroids have not been specifically reported in the literature. We describe a 48-year-old woman who was receiving oral budesonide 9 mg/day for the management of Crohn's disease and was diagnosed with fluconazole-resistant Candida albicans esophagitis; oral voriconazole 200 mg every 12 hours for 3 weeks was prescribed for treatment. Because the patient experienced recurrent symptoms of dysphagia, a second 3-week course of voriconazole therapy was taken. Seven weeks after originally being prescribed voriconazole, she came to her primary care clinic with elevated blood pressure, lower extremity edema, and weight gain; she was prescribed a diuretic and evaluated for renal dysfunction. At a follow-up visit 6 weeks later with her specialty clinic, the patient's blood pressure was elevated, and her physical examination was notable for moon facies, posterior cervical fat pad prominence, and lower extremity pitting edema. Iatrogenic Cushing syndrome due to a drug-drug interaction between voriconazole and budesonide was suspected, and voriconazole was discontinued. Budesonide was continued as previously prescribed for her Crohn's disease. On reevaluation 2 months later, the patient's Cushingoid features had markedly regressed. To our knowledge, this is the first published case report of iatrogenic Cushing syndrome due to a probable interaction between voriconazole and oral budesonide. In patients presenting with Cushingoid features who have received these drugs concomitantly, clinicians should consider the potential drug interaction between these agents, and the risks and benefits of continued therapy must be considered.
+
+For more Interactions (Complete) data for Budesonide (11 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+#### Human Toxicity Excerpts
+
+/HUMAN EXPOSURE STUDIES/ Two readings of patch test reactions were recommended. To evaluate the outcome of a second patch test reading of TRUE Test allergens on D6/7 in relation to negative or doubtful reactions on D3/4. This was a retrospective investigation of patch test data from January 1992 to October 2011 from consecutive eczema patients tested with the TRUE Test panels. In the period of nearly 20 years, a total of 9997 patients were tested. The total number of positive reactions to the 29 allergens was 6509; 4.4% were positive on D6/7 and negative on D3/4; and 9.1% were positive on D6/7 after a doubtful (+) reaction on D3/4. Neomycin was the most frequent allergen giving delayed positive reactions (57%), followed by budesonide (42%) and hydrocortisone-17-butyrate (31%). A total of 4.4% of positive TRUE Test reactions would be missed, and 9.1% might be missed, if only one reading was performed on D3/4. The results emphasize that many doubtful reactions at D3/4 may develop into positive reactions at a later reading. This may have important implications for evaluation of the clinical relevance of the test result.
+
+/HUMAN EXPOSURE STUDIES/ Until recently, it was thought that in patients with atopic dermatitis (AD), contact hypersensitivity phenomenon occurs less frequently than in the general population because of the impaired cellular immune response. The aim of this study was to evaluate the incidence of contact dermatitis in the population of patients with AD. A total of 39 patients with clinical diagnosis of AD during remission were patch tested with 28 European Baseline Series allergens and 8 corticosteroids allergens in different concentrations and media. Nineteen (48%) patients had an allergic reaction to at least 1 European Standard Series allergen, and 5 (12.8%) patients had an allergic reaction to at least 1 corticosteroid. The most common allergens giving positive results were nickel sulfate (28.2%), potassium dichromate (20.5%), cobalt chloride (12.8%), and phenylenediamine, budesonide, betamethasone, clobetasol, and dexamethasone (7.7% each). This study shows that allergic contact hypersensitivity is common among patients with AD and affects up to 40% of cases.
+
+/CASE REPORTS/ We report a case of periorificial dermatitis caused by suboptimal inhalation of budesonide for asthma. The initial skin lesions presented in the eye surroundings, leading to diagnostic difficulties and treatment of presumed chalazion and staphylococcal folliculitis. After several months, the patient developed perioral papules and pustules and was diagnosed with periorificial dermatitis. He was efficiently treated with topical metronidazole and oral erythromycin.
+
+/CASE REPORTS/ We report the case of a 41-year-old nonatopic woman with a previous history of eczematous reaction due to hydrocortisone who suffered worsening of her perennial rhinitis in association with perinasal dermatitis from the use of budesonide in nasal spray form, and stomatitis and pharyngitis due to budesonide in a bronchial inhaler. Patch tests with a series of 25 corticosteroids, some of them at different concentrations and in different vehicles, were positive to tixocortol pivalate, hydrocortisone, budesonide, prednisolone, hydrocortisone butyrate propionate, triamcinolone acetonide, and fluocinolone acetonide. For some of them, a 1% solution in ethanol gave a positive reaction when a 20% mixture in petrolatum did not. Like other authors, we suggest that some multiple positives may represent sensitization to several steroids independently, true cross-reactions, or both, and that ethanol is a better vehicle than petrolatum.
+
+For more Human Toxicity Excerpts (Complete) data for Budesonide (18 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ In a 2-year study in male Sprague Dawley rats, budesonide caused no gliomas at an oral dose of 50 ug/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). However, it caused a statistically significant increase in the incidence of hepatocellular tumors at an oral dose of 50 ug/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). The concurrent reference corticosteroids (prednisolone and triamcinolone acetonide) showed similar findings. In a 91-week study in mice, budesonide caused no treatment-related carcinogenicity at oral doses up to 200 ug/kg (approximately 0.1 times the maximum recommended human dose on a body surface area basis).
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ In a 2-year study in Sprague Dawley rats, budesonide caused a statistically significant increase in the incidence of gliomas in male rats at an oral dose of 50 ug/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). In addition, there were increased incidences of primary hepatocellular tumors in male rats at 25 ug/kg (approximately 0.023 times the maximum recommended human dose on a body surface area basis) and above. No tumorigenicity was seen in female rats at oral doses up to 50 ug/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis).
+
+/LABORATORY ANIMALS: Chronic Exposure or Carcinogenicity/ The purpose of this study was to compare the toxicity of three marketed corticosteroid receptor agonists (mometasone furoate, budesonide, or flunisolide) to the stomach of female CD-1 mice following oral administration via the diet for up to 52 weeks, with a 16-week recovery period (budesonide and flunisolide). A range of tissues was examined by light microscopy, accompanied by clinical pathology measurements to assess anticipated corticosteroid effects as a surrogate marker of systemic drug exposure. Microscopic changes seen in the stomach with each corticosteroid included pyloric hyalinization. This previously unreported finding was investigated using histochemical and immunohistochemical techniques and was found to consist of hyalinized collagen, in association with increased immunohistochemical signal for transglutaminase-2 and osteopontin. The significance of the osteopontin finding is unclear; however, the ability of transglutaminase-2 to facilitate the formation of degradation resistant protein bonds implies this protein may be involved in the pathogenesis of this change. Furthermore, published evidence that transglutaminase-2 may be induced by a corticosteroid agonist raises the possibility that pyloric stomach hyalinization may be a class effect of corticosteroids via the action of this enzyme.
+
+/LABORATORY ANIMALS: Developmental or Reproductive Toxicity/ In rats, budesonide had no effect on fertility at subcutaneous doses up to 80 ug/kg (approximately 0.07 times the maximum recommended human dose on a body surface area basis). However, it caused a decrease in prenatal viability and viability in pups at birth and during lactation, along with a decrease in maternal body-weight gain, at subcutaneous doses of 20 ug/kg (approximately 0.02 times the maximum recommended human dose on a body surface area basis) and above. No such effects were noted at 5 ug/kg (approximately 0.005 times the maximum recommended human dose on a body surface area basis).
+
+For more Non-Human Toxicity Excerpts (Complete) data for Budesonide (7 total), please visit the HSDB record page.
+
+#### Populations at Special Risk
+
+Intranasal corticosteroids such as budesonide may cause growth suppression in children and adolescents.
+
+The manufacturer states that budesonide delayed-release capsules should be used with caution in patients with tuberculosis, hypertension, diabetes mellitus, osteoporosis, peptic ulcer, glaucoma or cataracts, a family history of diabetes or glaucoma, or any other condition in which glucocorticoids may be associated with adverse effects.
+
+### Ecological Information
+
+Budesonide's production and administration as an anti-inflammatory may result in its release to the environment through various waste streams. If released to air, an estimated vapor pressure of 8.8X10-15 mm Hg at 25 °C indicates budesonide will exist solely in the particulate phase in the atmosphere. Particulate-phase budesonide will be removed from the atmosphere by wet and dry deposition. Budesonide contains chromophores that absorb at wavelengths >290 nm and, therefore, may be susceptible to direct photolysis by sunlight. If released to soil, budesonide is expected to have high mobility based upon an estimated Koc of 120. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 1.3X10-13 atm-cu m/mole. Budesonide is not expected to volatilize from dry soil surfaces based upon its vapor pressure. Biodegradation data in soil or water where not available. If released into water, budesonide is not expected to adsorb to suspended solids and sediment based upon the estimated Koc. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant. An estimated BCF of 60 suggests the potential for bioconcentration in aquatic organisms is moderate. Hydrolysis is not expected to be an important environmental fate process since this compound lacks functional groups that hydrolyze under environmental conditions (pH 5 to 9). Occupational exposure to budesonide may occur through inhalation and dermal contact with this compound at workplaces where budesonide is produced or used. The general public is not likely to be exposed to budesonide unless by direct medical treatment. (SRC)
+
+#### Artificial Pollution Sources
+
+Budesonide's's production and administration as an anti-inflammatory(1) may result in its release to the environment through various waste streams(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), an estimated Koc value of 120(SRC), determined from a log Kow of 3.20(2) and a regression-derived equation(3), indicates that budesonide is expected to have high mobility in soil(SRC). Volatilization of budesonide from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 1.3X10-13 atm-cu m/mole(SRC), using a fragment constant estimation method(4). Budesonide is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 8.8X10-15 mm Hg at 25 °C(SRC), determined from a fragment constant method(3). Biodegradation data in soil were not available(SRC, 2015).
+
+AQUATIC FATE: Based on a classification scheme(1), an estimated Koc value of 120(SRC), determined from a log Kow of 3.20(2) and a regression-derived equation(3), indicates that budesonide is not expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces is not expected(4) based upon an estimated Henry's Law constant of 1.3X10-13 atm-cu m/mole(SRC), developed using a fragment constant estimation method(5). According to a classification scheme(6), an estimated BCF of 60(SRC), from its log Kow(2) and a regression-derived equation(3), suggests the potential for bioconcentration in aquatic organisms is moderate(SRC). Biodegradation data in water were not available(SRC, 2015).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), budesonide, which has an estimated vapor pressure of 8.8X10-15 mm Hg at 25 °C(SRC), determined from a fragment constant method(2), is expected to exist solely in the particulate phase in the ambient atmosphere. Particulate-phase budesonide may be removed from the air by wet and dry deposition(SRC). Budesonide contains chromophores that absorb at wavelengths >290 nm(4) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Abiotic Degradation
+
+Budesonide is not expected to undergo hydrolysis in the environment due to the lack of functional groups that hydrolyze under environmental conditions(1). Budesonide contains chromophores that absorb at wavelengths >290 nm(1) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 60 was calculated in fish for budesonide(SRC), using a log Kow of 3.20(1) and a regression-derived equation(2). According to a classification scheme(3), this BCF suggests the potential for bioconcentration in aquatic organisms is moderate(SRC).
+
+#### Soil Adsorption/Mobility
+
+The Koc of budesonide is estimated as 120(SRC), using a log Kow of 3.20(1) and a regression-derived equation(2). According to a classification scheme(3), this estimated Koc value suggests that budesonide is expected to have high mobility in soil(SRC).
+
+#### Volatilization from Water/Soil
+
+The Henry's Law constant for budesonide is estimated as 1.3X10-13 atm-cu m/mole(SRC) using a fragment constant estimation method(1). This Henry's Law constant indicates that budesonide is expected to be essentially nonvolatile from water and moist soil surfaces(2). Budesonide is not expected to volatilize from dry soil surfaces(SRC) based upon an estimated vapor pressure of 8.8X10-15 mm Hg(SRC), determined from a fragment constant method(3).
+
+#### Environmental Water Concentrations
+
+SURFACE WATER: Budesonide was tested for but not detected in aquatic samples collected in the UK in 1997(1).
+
+#### Effluent Concentrations
+
+Budesonide was tested for but not detected in sewage effluent samples collected in the UK in 1997(1).
+
+#### Probable Routes of Human Exposure
+
+Occupational exposure to budesonide may occur through inhalation and dermal contact with this compound at workplaces where budesonide is produced or used. The general public is not likely to be exposed to budesonide unless by direct medical treatment. (SRC)

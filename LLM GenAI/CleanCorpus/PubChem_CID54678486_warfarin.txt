@@ -1,0 +1,637 @@
+# Warfarin (PubChem CID 54678486)
+
+## Drug and Medication Information
+
+### Drug Indication
+
+**Indicated** for: 1) Prophylaxis and treatment of venous thromboembolism and related pulmonary embolism. 2) Prophylaxis and treatment of thromboembolism associated with atrial fibrillation. 3) Prophylaxis and treatment of thromboembolism associated with cardiac valve replacement. 4) Use as adjunct therapy to reduce mortality, recurrent myocardial infarction, and thromboembolic events post myocardial infarction. **Off-label** uses include: 1) Secondary prevention of stroke and transient ischemic attacks in patients with rheumatic mitral valve disease but without atrial fibrillation.
+
+FDA Label
+
+Warfarin is an oral anticoagulant commonly used to treat and prevent blood clots. Warfarin has multiple FDA-approved and off-label clinical uses.
+
+### LiverTox Summary
+
+Warfarin is a commonly used oral anticoagulant with anti-vitamin K activity. Warfarin therapy is associated with rare instances of idiosyncratic, clinically apparent liver injury that are usually mild and rapidly reversible on stopping.
+
+### Drug Classes
+
+Breast Feeding; Lactation; Milk, Human; Anticoagulants
+
+Antithrombotic Agents
+
+### WHO Essential Medicines
+
+Warfarin
+
+Medicines affecting coagulation
+
+(1) Oral - Solid - tablet: 5 mg (scored) (sodium); 1 mg (scored) (sodium); 2 mg (scored) (sodium); 0.5 mg (scored) (sodium); 3 mg (scored) (sodium); (2) Oral - Solid - tablet: 5 mg (scored) (sodium); 1 mg (scored) (sodium); 2 mg (scored) (sodium); 0.5 mg (scored) (sodium); 3 mg (scored) (sodium)
+
+(1) Venous thromboembolism; (2) Cerebral ischaemic stroke due to embolic occlusion; (3) Atrial fibrillation; (4) Other specified diseases of arteries or arterioles
+
+### FDA National Drug Code Directory
+
+### Drug Labels
+
+### Clinical Trials
+
+#### ClinicalTrials.gov
+
+#### EU Clinical Trials Register
+
+### DEA Drug and Chemical Information
+
+Warfarin (Class: Other Substances, Added Date: 07-2003)
+
+### EMA Drug Information
+
+### Therapeutic Uses
+
+Anticoagulant
+
+Although warfarin therapy can be problematic in children for several reasons (e.g., dietary differences, compliance issues, monitoring difficulty, lack of a commercially available liquid preparation), the drug has been used in selected pediatric patients with venous thromboembolism. /NOT included in US product label/
+
+American College of Chest Physicians (ACCP) recommends routine thromboprophylaxis (with a pharmacologic and/or mechanical method (e.g., intermittent pneumatic compression)) in all patients undergoing major orthopedic surgery, including total hip-replacement, total knee-replacement, and hip-fracture surgery, because of the high risk for postoperative venous thromboembolism; thromboprophylaxis should be continued for at least 10-14 days, and possibly for up to 35 days after surgery. Several antithrombotic agents (e.g., low molecular weight heparins, fondaparinux, low-dose unfractionated heparin, warfarin, aspirin) are recommended by ACCP for pharmacologic thromboprophylaxis in patients undergoing major orthopedic surgery. Although ACCP suggests that a low molecular weight heparin generally is preferred because of its relative efficacy and safety and extensive clinical experience, alternative agents such as warfarin may be a reasonable choice in situations in which a low molecular weight heparin is not available or cannot be used (e.g., in patients with heparin-induced thrombocytopenia or in those who refuse or are uncooperative with subcutaneous injections). /Included in US product label/
+
+Warfarin and/or aspirin is used to prevent thromboembolism associated with various types of valvular heart disease; the choice of antithrombotic therapy depends on balancing the risk of thromboembolism with the risk of hemorrhagic complications from antithrombotic therapy. /Included in US product label/
+
+For more Therapeutic Uses (Complete) data for WARFARIN (17 total), please visit the HSDB record page.
+
+### Drug Development Summary
+
+#### Max Phase
+
+Approved
+
+#### First Approval
+
+#### Black Box Warning
+
+Yes
+
+#### Availability Type
+
+Prescription Only
+
+#### Route of Administration
+
+Oral; Parenteral
+
+### Drug Warnings
+
+/BOXED WARNING/ WARNING: BLEEDING RISK Coumadin can cause major or fatal bleeding. Perform regular monitoring of INR in all treated patients. Drugs, dietary changes, and other factors affect INR levels achieved with coumadin therapy. Instruct patients about prevention measures to minimize risk of bleeding and to report signs and symptoms of bleeding.
+
+Potentially fatal tissue necrosis and/or gangrene of skin or other tissues with subcutaneous infarction, vasculitis, and local thrombosis have occurred rarely in patients receiving a coumarin derivative, including warfarin. This reaction, which can occur on the first exposure to these drugs or during a subsequent course of therapy, usually appears early (e.g., 1-10 days) after initiation of therapy; tissue damage occurs principally at sites of fat tissue such as the abdomen, breasts, buttocks, and thighs. Most cases of warfarin-induced necrosis have been reported in women. The necrotic lesions generally begin as painful, erythematous patches on the skin that progress rapidly to dark, hemorrhagic areas. Necrosis may involve skin, soft tissue, and muscle; gangrene and, frequently, infection follow. In severe cases, surgical debridement of the affected tissue, skin grafting, or amputation may be necessary.
+
+Patients in congestive heart failure who are given oral anticoagulants ... have an augmented hypoprothrombinemic response; this lessens as myocardial function improves. ... Hypermetabolic states, such as fever & hyperthyroidism, increase the responsiveness to oral anticoagulants, whereas myxedematous patients require larger doses ... There is also a positive correlation between patient age & degree of response to oral anticoagulants; this effect is independent of body wt, & the pharmacokinetics of warfarin is unaltered. ... During pregnancy a state of decreased responsiveness to oral anticoagulants results from increased activity of factors VII, VIII, IX & X. However, this affects only the mother, & the fetus is highly susceptible to oral anticoagulants because ... /they/ cross the placenta freely & the fetus has limited capacity to synthesize clotting factors. ... Uremia ... significantly increases ... the fraction of drug in plasma that is free & the clearance of warfarin from the circulation.
+
+When given during 1st trimester (esp 6th-9th wk) of pregnancy, warfarin is assoc with embryopathy ... Only about 1/3 of infants exposed during this period are normal & live born. Other abnormalities, incl CNS & eye defects (eg, blindness), are thought to result from longer exposure, probably during the 2nd & 3rd trimesters.
+
+For more Drug Warnings (Complete) data for WARFARIN (38 total), please visit the HSDB record page.
+
+### Drug Idiosyncrasies
+
+A few patients with hereditary warfarin resistance have been reported, in whom very high plasma concns of warfarin are associated with minimal depression of vitamin K-dependent coagulation factor biosynthesis; abnormalities in vitamin K epoxide reductase cause a similar phenomenon in the rat.
+
+### Reported Fatal Dose
+
+Ingestion of 1 to 2 mg/kg/day for up to 15 days has proved fatal.
+
+The lowest reported lethal dose in humans is 6667 ug/kg. (A684)
+
+### Drug Targets
+
+### Drug-Drug Interactions
+
+### Drug-Food Interactions
+
+Avoid drastic dietary changes.
+
+Avoid foods rich in vitamin K. Vitamin K in foods such as leafy vegetables can reduce warfarin efficacy.
+
+Avoid grapefruit products. They may interfere with warfarin metabolism and increase INR, increasing the risk of bleeding.
+
+Avoid St. John's Wort. This drug may reduce warfarin efficacy.
+
+## Pharmacology and Biochemistry
+
+### Pharmacodynamics
+
+Warfarin is an anticoagulant, as such it disrupts the coagulation cascade to reduce frequency and extent of thrombus formation. In patients with deep vein thrombosis or atrial fibrillation there is an increased risk of thrombus formation due to the reduced movement of blood. For patients with cardiac valve disease or valve replacements this increased coagulability is due to tissue damage. Thrombi due to venous thrombosis can travel to the lungs and become pulmonary emboli, blocking circulation to a portion of lung tissue. Thrombi which form in the heart can travel to the brain and cause ischemic strokes. Prevention of these events is the primary goal of warfarin therapy. Limitation of thrombus formation is also a source of adverse effects. In patients with atheroscelotic plaques rupture typically results in thrombus formation. When these patients are anticoagulated plaque rupture can allow the escape of cholesterol from the lipid core in the form of atheroemboli or cholesterol microemboli. These emboli are smaller than thrombi and block smaller vessels, usually less than 200 μm in diameter. The consequences of this are varied and depend on the location of the blockage. Effects include visual disturbances, acute kidney injury or worsening of chronic kidney disease, central nervous system ischemia, and purple or blue toe syndrome. Blue toe syndrome can be reversed if it has not progressed to tissue necrosis but the other effects of microemboli are often permanent. Antocoagulation appears to mediate warfarin-related nephropathy, a seemingly spontaneous kidney injury or worsening of chronic kidney disease associated with warfarin therapy. Nephropathy in this case appears to be due to increased passage of red blood cells through the glomerulus and subsequent blockage of renal tubules with red blood cell casts. This is worsened or possibly triggered by pre-existing kidney damage. Increased risk of warfarin-related nephropathy occurs at INRs over 3.0 but risk does not increase as a function of INR beyond this point. Warfarin has been linked to the development of calciphylaxis. This is thought to be due to warfarin's inhibition of [vitamin K](VKA) recycling as VKA is needed for the carboxylation of matrix Gla protein. This protein is an anti-calcification factor and its inhibition through preventing the carboxylation step in its production leads to a shift in calcification balance in favor of calciphylaxis. Tissue necrosis can occur early on in warfarin therapy. This is attributable to half lives of the clotting factors impacted by inhibition of vitamin K recycling. Proteins C and S are anticoagulation factors with half lives of 8 and 24 hours respectively. The coagulation factors IX, X, VII, and thrombin (factor II) have half lives of 24, 36, 6, and 50 hours respectively. This means proteins C and S are inactivated sooner than pro-coagulation proteins, with the exception of factor VII, resulting in a pro-thrombotic state for the first few days of therapy. Thrombi which form in this time period can occlude arterioles in various locations, blocking blood flow and causing tissue necrosis due to ischemia.
+
+### MeSH Pharmacological Classification
+
+Agents that prevent BLOOD CLOTTING.
+
+Substances used to destroy or inhibit the action of rats, mice, or other rodents.
+
+### FDA Pharmacological Classification
+
+5Q7ZVV76EI
+
+WARFARIN
+
+Established Pharmacologic Class [EPC] - Vitamin K Antagonist
+
+Mechanisms of Action [MoA] - Vitamin K Inhibitors
+
+Warfarin is a Vitamin K Antagonist. The mechanism of action of warfarin is as a Vitamin K Inhibitor.
+
+WARFARIN
+
+Vitamin K Antagonist [EPC]; Vitamin K Inhibitors [MoA]
+
+### ATC Code
+
+B01AA03
+
+B - Blood and blood forming organs
+
+B01 - Antithrombotic agents
+
+B01A - Antithrombotic agents
+
+B01AA - Vitamin k antagonists
+
+B01AA03 - Warfarin
+
+QB - Blood and blood forming organs
+
+QB01 - Antithrombotic agents
+
+QB01A - Antithrombotic agents
+
+QB01AA - Vitamin k antagonists
+
+QB01AA03 - Warfarin
+
+B01AA03
+
+Completely absorbed from the GI tract. The mean Tmax for warfarin sodium tablets is 4 hours.
+
+The elimination of warfarin is almost entirely by metabolism with a small amount excreted unchanged. 80% of the total dose is excreted in the urine with the remaining 20% appearing in the feces.
+
+Vd of 0.14 L/kg. Warfarin has a distrubution phase lasting 6-12 hours. It is known to cross the placenta and achieves fetal serum concentrations similar to maternal concentrations.
+
+Clearance of warfarin varies depending on CYP2C9 genotype. The \*2 and \*3 alleles appear in the Caucasian population at frequencies of 11% and 7% and are known to reduce clearance warfarin. Additional clearance reducing genotypes include the \*5, \*6, \*9 and \*11 alleles. Genotypes for which population clearance estimates have been found are listed below. \*1/\*1 = 0.065 mL/min/kg \*1/\*2, \*1/\*3 = 0.041 mL/min/kg \*2/\*2, \*2/\*3, \*3/\*3 = 0.020 mg/min/kg
+
+Warfarin sodium is rapidly and extensively absorbed from the GI tract, but considerable interindividual variation in absorption exists. Absorption of oral warfarin sodium is dissolution-rate controlled, and the rate and extent of absorption of the drug may vary from one commercially available tablet to another. Studies using warfarin sodium indicate that the rate, but not the extent, of absorption of the drug is decreased by the presence of food in the GI tract. /Warfarin sodium/
+
+Warfarin crosses the placenta, and fetal plasma drug concentrations may be equal to maternal plasma concentrations.
+
+Limited data suggest that warfarin is not distributed into milk in humans. In one study, warfarin was not detected in the milk of 13 nursing women or in the plasma of their breast-fed infants following 30- or 40-mg initial doses and daily maintenance dosage of 2-12 mg of the drug.
+
+The salivary excretion of warfarin was investigated following iv and oral administration in rabbits. The salivary decay curves following iv injection (50 mg/kg) fitted the two-compartment open model. ... Following oral administration (100 mg/kg), the disposition of warfarin fit the one-compartment model. There was a good linear relationship between warfarin concentrations in saliva and plasma. The saliva vs. plasma (S/P) ratio was approximately 0.07. A good correlation was also observed between warfarin concentrations in saliva and protein-unbound fraction. The saliva vs. plasma protein-unbound fraction (S/PF) ratio was approximately 0.92. ...
+
+For more Absorption, Distribution and Excretion (Complete) data for WARFARIN (18 total), please visit the HSDB record page.
+
+### Protein Binding
+
+99% bound primarily to albumin.
+
+### Metabolism/Metabolites
+
+Metabolism of warfarin is both stereo- and regio-selective. The major metabolic pathway is oxidation to various hydroxywarfarins, comprising 80-85% of the total metabolites. CYP2C9 is the major enzyme catalyzing the 6- and 7-hydroxylation of S-warfarin while 4'-hydroxylation occurs through CYP2C18 with minor contributions from CYP2C19. R-warfarin is metabolized to 4'-hydroxywarfarin by CYP2C8 with some contirbuting by CYP2C19, 6- and 8-hydroxywarfarin by CYP1A2 and CYP2C19, 7-hydroxywarfarin by CYP1A2 and CYP2C8, and lastly to 10-hydroxywarfarin by CYP3A4. The 10-hydroxywarfarin metabolite as well as a benzylic alcohol metabolite undergo an elimination step to form dehydrowarfarin. The minor pathway of metabolism is the reduction of the ketone group to warfarin alcohols, comprising 20% of the metabolites. Limited conjugation occurs with sulfate and gluronic acid groups but these metabolites have only been confirmed for R-hydroxywarfarins.
+
+Of all metabolites recovered, only 4'-hydroxywarfarin & DHG /2,3-dihydro-2-methyl-4-phenyl-5-oxo-gamma-pyranol(3.2-c)(1)benzopyran/ showed anticoagulant activity.
+
+The oxidative biotransformation of (R)-warfarin and (S)-warfarin was studied in human liver microsomes. The quantitative pattern of oxidized products obtained from warfarin in vitro changed dramatically as a function of substrate concentration. Apparent Km values for the formation of 4', 6, 7, and 8-hydroxywarfarin showed the presence of two easily distinguishable subsets of human liver cytochrome p450: a high affinity subset with Km of to 15 uM and a low affinity subset of isozymes with Km >200 uM. The high affinity subset was primarily responsible for the metabolic profile of the biologically more potent (S)-warfarin in vivo, whereas the low affinity subset was largely responsible for metabolism of (R)-warfarin. Apparent Vmax values alone did not reflect the relative in vivo formation of the phenolic metabolites from either compound because the low affinity, high capacity component masked the metabolic profile of (S)-warfarin. The rank order of intrinsic clearance (Vmax/Km) for each metabolite agreed well with regioselective and steroeselective metabolism in vivo.
+
+In humans, the (S) isomer is primarily 7-hydroxylated, whereas the (R) form is reduced to the (R,S)-alcohol. In rats, the (S) isomer is primarily 4'-hydroxylated, whereas the (R) enantiomer is 7-hydroxylated. Involvement of different cytochrome P-450 forms were used to explain these results.
+
+The contribution of human p450 2A6 and mouse p450 2a-5 isoenzymes both highly active in coumarin 7-hydroxylation to the metabolism of warfarin was studied in several in vitro systems with human and mouse liver preparations. The reconstituted p450 2a-5 purified from DBA/2 mouse liver did not metabolize warfarin. An anti-p450 2a-5 antibody did not consistently inhibit any of the warfarin biotransformation reactions catalyzed by human or mouse liver microsomes although coumarin 7-hydroxylation was inhibited by over 90%. In some human microsomal samples 4- and 8-hydroxylations of warfarin were inhibited to some extent by the anti-p450 2a-5 antibody. Warfarin (less than 1 uM) did not inhibit coumarin 7-hydroxylation by human or mouse liver microsomes in vitro. /Results indicate/ that mouse and human coumarin 7-hydroxylases do not oxidize warfarin.
+
+For more Metabolism/Metabolites (Complete) data for WARFARIN (9 total), please visit the HSDB record page.
+
+Metabolized stereo- and regio-selectively by hepatic microsomal enzymes. S-warfarin is predominantly metabolized by cytochrome P450 (CYP) 2C9 to yield the 6- and 7-hydroxylated metabolites. R-warfarin is metabolized by CYP1A1, 1A2, and 3A4 to yield 6-, 8-, and 10-hydroxylated metabolites. Hydroxylated metabolites may be further conjugated prior to excretion into bile and urine. UGT1A1 appears to be responsible for producing the 6-O-glucuronide of warfarin, with a possibly contribution from UGT1A10. Five UGT1As may be involved in the formation of 7-O-glucuronide warfarin. S-warfarin has higher potency than R-warfarin and genetic polymorphisms in CYP2C9 may dramatically decrease clearance of and increase toxicity of the medication. In man, the dextrowarfarin enantiomorph is metabolized by side chain reduction to a secondary alcohol, whereas levowarfarin is metabolized by oxidation of the ring, primarily to 7-hydroxywarfarin. These inactive metabolic products are to some extent conjugated with glucuronic acid, undergo an enterohepatic circulation, & are ultimately excreted in urine & stool. (A613) Route of Elimination: The elimination of warfarin is almost entirely by metabolism. Very little warfarin is excreted unchanged in urine. The metabolites are principally excreted into the urine; and to a lesser extent into the bile. Half Life: R-warfarin t<sub>1/2</sub>=37-89 hours; S-warfarin t<sub>1/2</sub>=21-43 hours.
+
+### Biological Half-Life
+
+R-warfarin is cleared more slowly than S-warfarin, at about half the rate. T<sub>1/2</sub> for R-warfarin is 37-89 hours. T<sub>1/2</sub> for S-warfarin is 21-43 hours.
+
+The terminal half-life of warfarin after a single dose is approximately 1 week; however, the effective half-life ranges from 20 to 60 hours, with a mean of about 40 hours. The clearance of R-warfarin is generally half that of S-warfarin, thus as the volumes of distribution are similar, the half-life of R-warfarin is longer than that of S-warfarin. The half-life of R-warfarin ranges from 37 to 89 hours, while that of S-warfarin ranges from 21 to 43 hours.
+
+### Mechanism of Action
+
+Warfarin is a [vitamin K] antagonist which acts to inhibit the production of vitamin K by vitamin K epoxide reductase. The reduced form of vitamin K, vitamin KH<sub>2</sub> is a cofactor used in the γ-carboxylation of coagulation factors VII, IX, X, and thrombin. Carboxylation induces a conformational change allowing the factors to bind Ca<sup>2+</sup> and to phospholipid surfaces. Uncarboxylated factors VII, IX, X, and thrombin are biologically inactive and therefore serve to interrupt the coagulation cascade. The endogenous anticoagulation proteins C and S also require γ-carboxylation to function. This is particularly true in the case of thrombin which must be activated in order to form a thrombus. vitamin KH<sub>2</sub> is converted to vitamin K epoxide as part of the γ-carboxylation reaction catalyzed by γ-glutamyl carboxylase. Vitamin K epoxide is then converted to vitamin K<sub>1</sub> by vitamin K epoxide reductase then back to vitamin KH<sub>2</sub> by vitamin K reductase. Warfarin binds to vitamin K epoxide reductase complex subunit 1 and irreversibly inhibits the enzyme thereby stopping the recycling of vitamin K by preventing the conversion of vitamin K epoxide to vitamin K<sub>1</sub>. This process creates a hypercoagulable state for a short time as proteins C and S degrade first with half lives of 8 and 24 hours, with the exception of factor VII which has a half life of 6 hours. Factors IX, X, and finally thrombin degrade later with half lives of 24, 36, and 50 hours resulting in a dominant anticoagulation effect. In order to reverse this anticoagulation vitamin K must be supplied, either exogenously or by removal of the vitamin K epoxide reductase inhibition, and time allowed for new coagulation factors to be synthesized. It takes approximately 2 days for new coagulation factors to be synthesized in the liver. Vitamin K<sub>2</sub>, functionally identical to vitamin K<sub>1</sub>, is synthesized by gut bacteria leading to interactions with antibiotics as elimination of these bacteria can reduce vitamin K<sub>2</sub supply and result in a greater anticoagulation effect.
+
+Animals poisoned by warfarin ... die of tissue hypoxia resulting from massive internal bleeding of 2-5 days onset. Bleeding is due to incr capillary permeability & decr blood coagulability. The exact cause of capillary damage is not known, but its presence is evidenced by the fact that hemorrhages occur in tissues not subjected to much mechanical stress. The coagulation defect is the result decreased blood concentrations of the coagulation proteins factor II (prothrombin), factor VII (proconvertin, autoprothrombin I), factor IX (Christmas factor, autoprothrombin II, PTC), and factor X (Stuart factor, autoprothrombin III). These coagulation factors are decreased because their synthesis in the liver has been inhibited. Biosynthesis of these particular proteins is inhibited becaused each one requires adequate activity of vitamin K for biosynthesis, but the rodenticide interferes with the normal function of vitamin K.
+
+Hepatic synthesis of prothrombin and factors VII, IX, and X is dependent upon adequate supplies of vitamin K. The molecular and even the cellular mechanism of the anti-vitamin K action of the coumarin compounds remain uncertain. These drugs seem to act as antimetabolites in synthesis of affected clotting factors. Since large doses of vitamin K can overcome or surmount action of dicumarol, competitive type of interaction is thought to be involved. Perhaps coumarin anticoagulants simply inhibit transport of vitamin K to the cellular sites wheresynthesis takes place. In any event, there is some evidence that dicumarol interferes with involvement of vitamin K in synthesis of a prothrombin precursor that may also be common to factors VII, IX, and X.
+
+Anticoagulants interfere with fibrin formation and are used to prevent thrombus development and extension. Their major therapeutic application has traditionally been for venous thromboembolic disorder in which stasis, rather than vessel wall damage, plays an important etiologic role. Antiplatelet drugs (antithrombotics) are used to prevent arterial occlusions. Thrombolytics dissolve existing fresh thrombi and emboli by catalyzing the conversion of plasminogen to plasmin and thereby activating the endogenous fibrinolytic system.
+
+The oral anticoagulants are antagonists of vitamin K. Coagulation factors II, VII, IX, & X & the anticoagulant proteins C & S are synthesized mainly in the liver & are biologically inactive unless 9-12 of the amino-terminal glutamic acid residues are carboxylated. The gamma-carboxyglutamate (Gla) residues confer /calcium ion/ binding properties on these proteins that are essential for their assembly into an efficient catalytic complex on a membrane surface. This reaction requires carbon dioxide, molecular oxygen, reduced vitamin K, & a precursor form of the target protein containing a propeptide recognition site. It is catalyzed in the rough endoplasmic reticulum by a 758-residue protein that has been purified, cloned, & characterized. Carboxylation is directly coupled to the oxidation of vitamin K to the epoxide. Reduced vitamin K must be regenerated from the epoxide for sustained carboxylation & synthesis of biologically competent proteins. The vitamin K epoxide reductase is composed of two proteins in the endoplasmic reticulum: microsomal epoxide reductase & a member of the glutathione-S-transferase gene family. This enzyme complex is inhibited by therapeutic doses of oral anticoagulants. Vitamin K (but not vitamin K epoxide) also can be converted to the hydroquinone by a second reductase, DT-diaphorase. The latter enzyme requires high concns of vitamin K & is less sensitive to coumarin drugs, which may explain why admin of sufficient vitamin K can counteract even large doses of oral anticoagulants. /Oral Anticoagulants/
+
+For more Mechanism of Action (Complete) data for WARFARIN (6 total), please visit the HSDB record page.
+
+### Human Metabolite Information
+
+#### Cellular Locations
+
+Membrane
+
+#### Metabolite Pathways
+
+Warfarin Action Pathway
+
+### Biochemical Reactions
+
+### Transformations
+
+## Toxicity
+
+### Toxicological Information
+
+#### Toxicity Summary
+
+Skin necrosis usually occurs within the first week of therapy, and management strategies include discontinuing treatment with warfarin, administering fresh frozen plasma and vitamin K, and initiating anticoagulation therapy with unfractionated heparin or low molecular weight heparin. Warfarin toxicity may be assessed by observing the signs and symptoms of bleeding, as well as the determination of a supratherapeutic INR level. The risk of bleeding is significantly greater for patients with an elevated INR, especially above 5.0. When managing warfarin toxicity, the initial step would be to discontinue warfarin and then administer vitamin K (phytonadione). Vitamin K may be administered orally, intravenously, or subcutaneously. However, the initial administration of oral vitamin K is often preferable for patients without significant bleeding or elevated INR. A reduction in INR should occur within 24 hours of administration. After that, intravenous vitamin K may be administered if necessary. Due to erratic and unpredictable absorption, subcutaneous vitamin K is often not recommended for warfarin toxicity or reversal. Administering prothrombin complex concentrate, fresh frozen plasma, or activated Factor VII may be considered for patients with significant bleeding.
+
+Warfarin inhibits vitamin K reductase, resulting in depletion of the reduced form of vitamin K (vitamin KH2). As vitamin K is a cofactor for the carboxylation of glutamate residues on the N-terminal regions of vitamin K-dependent proteins, this limits the gamma-carboxylation and subsequent activation of the vitamin K-dependent coagulant proteins. The synthesis of vitamin K-dependent coagulation factors II, VII, IX, and X and anticoagulant proteins C and S is inhibited. Depression of three of the four vitamin K-dependent coagulation factors (factors II, VII, and X) results in decreased prothrombin levels and a decrease in the amount of thrombin generated and bound to fibrin. This reduces the thrombogenicity of clots.
+
+#### EPA IRIS Information
+
+Warfarin
+
+Hematologic
+
+3 x 10 ^-4 mg/kg-day
+
+Warfarin
+
+67457
+
+Pharmaceutical
+
+2
+
+#### Hepatotoxicity
+
+Liver injury due to warfarin therapy is rare, but clinically apparent acute liver injury attributable to it has been reported. Liver injury is more common with other coumarin derivatives such as phenprocoumon and acenocoumarol, which are available in other countries but not in the United States. The typical case of acute liver injury arises within 3 to 8 weeks of starting warfarin, although rare instances of liver injury arising after months or years of therapy have been reported (and these long latencies are common with phenprocoumon hepatotoxicity). The pattern of liver enzyme elevations is typically cholestatic, but hepatocellular and mixed patterns have also been reported. Eosinophilia can occur, but other immunoallergic manifestations are not common nor are autoantibodies. Recovery can be prolonged, particularly with cholestatic injury. Recurrence upon reexposure has been described and can be more severe and result in death.
+
+Overdose with warfarin can result in excessive bleeding and hepatic failure. In addition, chronic warfarin therapy has been associated with spontaneous bleeding including hepatic rupture and life-threatening intraperitoneal bleeding, even without trauma and with INR in the appropriate range.
+
+Coumarin (as opposed to coumarin derivatives) is a benzopyrone, which is found in many plants and has a sweet, vanilla-like flavor. Coumarin itself does not have anticoagulant activity, which is only found in its derivatives. Coumarin inhibits macrophage function and has been used as an antineoplastic agent and to treat protein rich lymphedema, such as occurs in the arm after breast cancer therapy. Coumarin has been implicated in several cases of idiosyncratic, clinically apparent liver injury which is estimated to occur in 2 per 1000 patient years of use. Coumarin is not commercially available in the United States.
+
+Likelihood score: C (probable rare cause of clinically apparent liver injury).
+
+#### Drug Induced Liver Injury
+
+warfarin
+
+Coumadin®
+
+Antithrombotics
+
+5
+
+less-DILI-concern drugs
+
+Adverse Reactions
+
+DOI:10.1016/j.drudis.2011.05.007
+
+warfarin
+
+DILI Positive
+
+Oral
+
+DOI:10.1016/j.drudis.2019.09.022
+
+#### Carcinogen Classification
+
+No indication of carcinogenicity (not listed by IARC). (L135)
+
+#### Health Effects
+
+Hemorrhage is the most prevalent adverse effect of oral anticoagulant therapy. The incidence of bleeding complications is related to the duration and range of therapy. (L1151)
+
+◉ Summary of Use during Lactation
+
+Because of the very low milk levels with warfarin doses up to at least 12 mg daily, amounts ingested by the infant are small. No adverse reactions in breastfed infants have been reported from maternal warfarin use during lactation, even with a dose of 25 mg daily for 7 days. There is a consensus that maternal warfarin therapy during breastfeeding poses little risk to the breastfed infant. No special precautions are necessary.
+
+Women’s postpartum warfarin dosage requirements may be increased by as much as two-fold compared to prepregnancy requirements. Whether breastfeeding contributes to the increased requirement is unclear.
+
+◉ Effects in Breastfed Infants
+
+No decreases in vitamin K-dependent clotting factors or bleeding occurred in 2 infants who were breastfed for 56 and 131 days, respectively, during maternal anticoagulation with warfarin.
+
+In one telephone follow-up study, mothers taking warfarin reported no adverse effects among 5 breastfed infants.
+
+A mother had been taking warfarin 5 mg daily for the first 7 weeks postpartum for a pulmonary embolism. At this time, she began taking 25 mg daily by mistake and took this dose for 7 days. Upon presentation to the emergency room, her INR was greater than 10 (usual therapeutic maximum 3.5), her prothrombin time was greater than 100 seconds (normal up to 11.2 seconds), and her aPTT was 62.5 seconds (normal up to 32.7 seconds). She had been nearly exclusively breastfeeding her infant since birth. Her 8-week-old infant was healthy with an INR of 1.0, prothrombin time of 10.3 seconds, and a slightly elevated aPTT 33.8 seconds. However, 3 weeks previously, the infant's aPTT was 38.9 seconds, so the elevated aPTT was judged not to be caused by warfarin.
+
+◉ Effects on Lactation and Breastmilk
+
+#### Exposure Routes
+
+The substance can be absorbed into the body by inhalation of its aerosol, through the skin and by ingestion.
+
+inhalation, skin absorption, ingestion, skin and/or eye contact
+
+Oral ; Inhalation ; Dermal Rapidly absorbed following oral administration with considerable interindividual variations. Also absorbed percutaneously.
+
+#### Signs and Symptoms
+
+Coughing up blood. Blood in the urine. Bleeding under the skin. Confusion. Symptoms may be delayed.
+
+EASILY ABSORBED! See Inhalation.
+
+Diarrhoea. Nausea. Vomiting. Abdominal pain. Further see Inhalation.
+
+hematuria (blood in the urine), back pain; hematoma arms, legs; epistaxis (nosebleed), bleeding lips, mucous membrane hemorrhage; abdominal pain, vomiting, fecal blood; petechial rash; abnormal hematologic indices
+
+LD<sub>50</sub>=374 (orally in mice)
+
+#### Target Organs
+
+Hematologic
+
+Blood, cardiovascular system
+
+#### Acute Toxicity Link
+
+Chemical: WARFARIN
+
+#### Adverse Effects
+
+Reproductive Toxin - A chemical that is toxic to the reproductive system, including defects in the progeny and injury to male or female reproductive function. Reproductive toxicity includes developmental effects. See Guidelines for Reproductive Toxicity Risk Assessment.
+
+Severe adverse effects of warfarin include bleeding and significant hemorrhage. Significant hemorrhage, examples of which include intracranial hemorrhage, gastrointestinal bleeding, hematemesis, intraocular bleeding, and hemarthrosis, can occur at virtually any body site. Patients should receive education about easy bleeding or bruising, a common adverse effect. A clinician should also counsel patients about properly managing cuts, bruises, and nosebleeds. The risk of bleeding and hemorrhage is dependent on multiple variables, including the intensity of anticoagulation and patient susceptibility. Patients should undergo a risk assessment, with appropriate adjustments to their treatment plan made accordingly. Other adverse effects include nausea, vomiting, abdominal pain, bloating, flatulence, and an altered sense of taste.
+
+There are rare cases of purple toe syndrome and warfarin-induced skin necrosis, in addition to reports of calciphylaxis associated with warfarin therapy. Purple toe syndrome is a complication characterized by cholesterol microembolization that causes purple lesions on the toes and sides of the feet. Purple toe syndrome usually develops 3 to 8 weeks after initiating warfarin therapy. Warfarin-induced skin necrosis is a serious condition in which subcutaneous tissue necrosis occurs due to an acquired protein C deficiency following treatment with warfarin. The risk of necrosis is increased in patients with protein C or protein S deficiency. Calciphylaxis or calcium uremic arteriolopathy is another rare adverse effect in patients with or without end-stage renal disease.
+
+Drug-Drug Interactions
+
+Warfarin has various known interactions that can increase the risk of adverse effects or reduce warfarin's anticoagulant effect. Therefore, dosing adjustments, close monitoring, and alternative agents should be considered when combining warfarin with certain medications. Caution is necessary when administering warfarin with the following drug types:
+
+* Antiplatelet agents
+
+* Fibrinolytics
+
+* Nonsteroidal anti-inflammatory drugs
+
+* Antimicrobials
+
+* Antiarrhythmic drugs
+
+* Other anticoagulants
+
+The (S)- enantiomer of warfarin is 3 to 5 times more potent than the (R)- enantiomer. Thus, drug interactions involving the inhibition of the (S)- enantiomer are more significant and may require pre-emptive dose adjustments or therapeutic interchange of alternative anticoagulants. Clinicians should consult a comprehensive drug interaction database when necessary.
+
+#### Acute Effects
+
+#### Toxicity Data and Values
+
+##### RAIS Toxicity Values
+
+0.0003
+
+IRIS Current
+
+0.0003
+
+HEAST Current
+
+##### NIOSH Toxicity Data
+
+##### Toxicity Data
+
+LD50: 374 mg/kg (Oral, Mouse) (A308)
+
+##### Human Toxicity Values
+
+##### Non-Human Toxicity Values
+
+LD50 Rat iv 25 mg/kg /Warfarin sodium/
+
+LD50 Rat oral 8700 ug/kg /Warfarin sodium/
+
+LD50 Mouse oral 374 mg/kg /Warfarin sodium/
+
+LD50 Mouse iv 160 mg/kg /Warfarin sodium/
+
+For more Non-Human Toxicity Values (Complete) data for WARFARIN (20 total), please visit the HSDB record page.
+
+##### Lethal Concentration
+
+##### Lethal Dose
+
+##### Effect Level
+
+##### Screening Level
+
+##### Reference and Risk Values
+
+##### Medium-Specific Concentration
+
+##### Other Toxicity Values
+
+#### Treatment
+
+The primary antidote to warfarin poisoning is immediate administration of vitamin K1 (initially slow intravenous injections of 10-25 mg repeated all 3-6 hours until normalisation of the prothrombin time; then 10 mg orally four times daily as a "maintenance dose"). It is an extremely effective antidote, provided the poisoning is caught before too much damage has been done to the victim's circulatory system. At high doses warfarin can affect the body for many months, and the antidote must be administered regularly for a long period of time. (L1257)
+
+#### Interactions
+
+The pharmacokinetic complex activity after a single iv coadministration with warfarin (1.2 mg/kg) and furosemide (1.67 mg/kg) were not significantly different as compared with those in the group injected with warfarin alone; however, when coadministered with 5 mg/kg of furosemide, the elimination rate constant was significantly increased and the pharacokinetic complex activity was markedly enhanced beyond 60 hours after administration. These results suggest that the interactions, such as the displacement of warfarin binding at albumin binding sites, between warfarin and furosemide are produced, when a high dose of furosemide was coadministered.
+
+REVIEW ON CLINICALLY IMPORTANT DRUG INTERACTIONS WITH CIMETIDINE. THE METABOLISM OF WARFARIN (AND PROBABLY OTHER COUMARIN ANTICOAGULANTS) IS DECREASED BY CIMETIDINE.
+
+... Metronidazole had no effect on the serum protein binding of racemic warfarin in vitro over a wide concn range but decreased the protein binding of R-(+)-warfarin & S-(-)-warfarin in vitro ... (in rats) Treatment with ip metronidazole, 100 mg/kg every 6 hours, decreased the plasma clearance of free warfarin. ... Metronidazole did not affect plasma prothrombin complex activity in vitro but reduced it in vivo. ...
+
+... Chloramphenicol had no apparent effect on the serum protein binding of R-(+)-warfarin or S-(-)-warfarin in vitro or in vivo /in rats/. Treatment with ip chloramphenicol, 50 mg/kg every 4 hrs or 30 mg/kg every 6 hrs decreased the plasma clearance of free warfarin by 1/2 or more, with no apparent stereoselectivity. The volume of distribution was not significantly affected; the serum half-life of each warfarin enantiomer was appreciably increased by chloramphenicol. ... It appears that the pronounced potentiation of the anticoagulant effect of warfarin by chloramphenicol is due only to inhibition of warfarin metabolism & that this effect is not stereoselective.
+
+For more Interactions (Complete) data for WARFARIN (85 total), please visit the HSDB record page.
+
+#### Antidote and Emergency Treatment
+
+If warfarin dust gets into the eyes, wash eyes immediately with large amounts of water, lifting the lower and upper lids occasionally. If irritation is present after washing, get medical attention. Contact lenses should not be worn when working with chemical.
+
+VETERINARY: Injured capillaries cannot be mended, but other measures may save the animal. Restraint & handling should be minimized. A sedative or tranquilizer may be of assistance in restraint, calming ... & reducing locomotion, thus decr tissue oxygen demand. Oxygen may be given, but manual pumping of chest is not advisable. Dyspnea may be relieved by thoracentesis. Clotting factors should be provided in form of blood transfusion... . Warfarin should be antagonized with slow iv injection of vitamin K1. ... The vitamin will not evoke a sudden dramatic cure; but bleeding tendency will gradually abate as clotting factors begin to be synthesized ... Menadione (vitamin K3) is not as effective as vitamin K1 ... Residual defects such as lameness or CNS signs from localized hemorrhages may disappear with gradual resorption of extravasated blood. Liver damage may be compensated by regeneration of hepatic cells.
+
+When the prothrombin time is two or more times normal or there is evidence of bleeding, vitamin K should be given. Vitamin K is rapidly metabolized and has to be given three to five times daily. Blood transfusions may be indicated in the event of major blood loss. Repeated hematocrits and prothrombin times are indicated. When patients are already on anticoagulants, emesis should be avoided; activated charcoal alone should be given to absorb the toxin. Few deaths have been reported with warfarin compounds, since early treatment can be effective.
+
+Immediate first aid: Ensure that adequate decontamination has been carried out. If patient is not breathing, start artificial respiration, preferably with a demand-valve resuscitator, bag-valve-mask device, or pocket mask, as trained. Perform CPR as necessary. Immediately flush contaminated eyes with gently flowing water. Do not induce vomiting. If vomiting occurs, lean patient forward or place on left side (head-down position, if possible) to maintain an open airway and prevent aspiration. Keep patient quiet and maintain normal body temperature. Obtain medical attention. /Warfarin, Hydroxycoumarin, Indandione, and Related Compounds/
+
+For more Antidote and Emergency Treatment (Complete) data for WARFARIN (14 total), please visit the HSDB record page.
+
+#### Medical Surveillance
+
+A complete history and physical examination: The purpose is to detect preexisting conditions that might place the exposed employee at increased risk, and to establish a baseline for future health monitoring. Persons with a history of blood disorders with bleeding tendencies would be expected to be at increased risk from exposure. Examination of the blood should be stressed.
+
+#### Human Toxicity Excerpts
+
+/SIGNS AND SYMPTOMS/ Severe dermatitis has been associated with warfarin exposure.
+
+/SIGNS AND SYMPTOMS/ First trimester use of coumarin derivatives may result in the fetal warfarin syndrome (FWS). The common characteristics of the FWS are nasal hypoplasia due to failure of development of the nasal septum & stippled epiphyses. The bridge of the nose is depressed, resulting in a flattened, upturned appearance. Neonatal respiratory distress occurs frequently due to upper airway obstruction. Other features that may be present are: birth weight <10th percentile for gestational age, eye defects (blindness, optic atrophy, microphthalmia) when drug also used in second and third trimesters, hypoplasia of the extremities (ranging from severe rhizomelic dwarfing to dystrophic nails & shortened fingers), developmental retardation, seizures, scoliosis, deafness/hearing loss, congenital heart disease, and death. The critical period of exposure... seems to be the 6th-9th wk of gestation. All of the known cases of FWS were exposed during at least a portion of these weeks. Exposure after the 1st trimester carries the risk of CNS defects. No constant grouping of abnormalities was observed, nor was there an apparent correlation between time of exposure & the defects, except that all fetuses were exposed in the 2nd &/or 3rd trimesters. After elimination of those cases that were probably due to late fetal or neonatal hemorrhage, the CNS defects in 13 infants were thought to represent deformations that occurred as a result of abnormal growth arising from an earlier fetal hemorrhage & subsequent scarring. Two patterns were recognized: dorsal midline dysplasia characterized by agenesis of corpus callosum, Dandy-Walker malformations, and midline cerebellar atrophy; encephaloceles may be present; ventral midline dysplasia characterized by optic atrophy (eye anomalies). Other features of CNS damage in the 13 infants were: mental retardation (13 of 13), blindness (7 of 13), spasticity (4 of 13), seizures (3 of 13), deafness (1 of 13), scoliosis (1 of 13), growth failure (1 of 13), death (3 of 13). /Coumarin derivatives/
+
+/SIGNS AND SYMPTOMS/ Vascular lesions may... be more prominent with warfarin than with its congeners. A single large dose produces no untoward signs or symptoms until clinical evidence of hemorrhage, which is usually apparent on the 2nd, 3rd, or 4th day, but a significant change in the blood prothrombin level can be detected within 24 hrs. After a single iv injection of the sodium salt (about 1 mg/kg), the maximal response in man is usually reached in 48 hrs, and recovery is essentially complete by the 5h day. The fairly long plasma half-life (7 days in one would-be suicide) is due at least in part to intensive enterohepatic recycling.
+
+/SIGNS AND SYMPTOMS/ Warfarin induced skin necrosis occurs in 0.01-0.1% of warfarin treated patients. The usual presentation is that of painful lesions developing in obese women after the initiation of warfarin treatment. The lesions usually evolve into full thickness skin necrosis within a few days. Although the exact mechanism is not totally clear, low levels of Protein C or S, either functional or inherited, are associated with many of the cases.
+
+For more Human Toxicity Excerpts (Complete) data for WARFARIN (64 total), please visit the HSDB record page.
+
+#### Non-Human Toxicity Excerpts
+
+/LABORATORY ANIMALS: Acute Exposure/ The effect of low dose warfarin and high dose warfarin on epithelial cell kinetics (as determined by stathmokinetic techniques), and preneoplastic morphological changes was studied during azoxymethane induced carcinogenesis in the rat. Warfarin, at either low or high dose, had no effect on crypt cell production rate at any time interval whereas tumor incidence in both low dose warfarin and high dose warfarin groups was significantly reduced. Morphological changes were observed using scanning electron microscopy, which by conventional histology were shown to be adenoma precursors. In the control group the number of microadenomas increased with time after starting azoxymethane. In warfarin treated animals, the number of microadenomas also increased with time, but the actual incidence was reduced when compared with controls. These results suggest that the effects of warfarin on tumor development is unrelated to its anticoagulant effect, because increased dose did not result in greater tumor reduction. Furthermore, there was no overall change in crypt cell production rate when warfarin was administered. Warfarin may exert a specific effect, by preventing neoplastic change in cells which have undergone morphologically undetectable changes associated with early carcinogenesis.
+
+/LABORATORY ANIMALS: Acute Exposure/ Fatal hemorrhages occurred in 4-wk-old piglets after consuming an estimated single dose ... of 30 mg of pure warfarin. ... low levels of warfarin, if consumed by pregnant animals, can lead to fetal death & abortions.
+
+/LABORATORY ANIMALS: Subchronic or Prechronic Exposure/ ... Individually-caged black rats were fed separately for 1 wk with 0.0375% Racumin-containing baits ... . Mortality (100%) in both the sexes was obtained with each formulation.
+
+/LABORATORY ANIMALS: Subchronic or Prechronic Exposure/ A daily intake of 0.025% warfarin ... solution up to 15 days with a total consumption of up to 171 mg/kg warfarin produced no poisoning symptoms in leghorns.
+
+For more Non-Human Toxicity Excerpts (Complete) data for WARFARIN (17 total), please visit the HSDB record page.
+
+#### Populations at Special Risk
+
+Persons with a history of blood disorders with bleeding tendencies, would be expected to be at increased risk from exposure.
+
+Geriatric patients may be more susceptible to the effects of anticoagulants, resulting in increased risk of hemorrhage, possible because of the presence of advanced vascular disease resulting in altered homeostatic mechanisms, hepatic function impairment resulting in decreased procoagulant factor synthesis or anticoagulant metabolism, or renal function impairment. Lower maintenance doses that those usually recommended for adults may be required for these patients. /Anticoagulants/
+
+Infants, especially neonates, may be more susceptible to the effects of anticoagulants because of vitamin K deficiency. /Anticoagulants/
+
+Contraindications to oral anticoagulants include pre-existing or coexisting abnormalities of blood coagulation, active bleeding, recent or imminent surgery of the CNS or eye, diagnostic or therapeutic procedures with potential for uncontrollable bleeding including lumbar puncture, malignant hypertension, peptic ulceration, pregnancy, threatened abortion, intrauterine device, cerebrovascular hemorrhage, & bacterial endocarditis. /Oral anticoagulants/
+
+For more Populations at Special Risk (Complete) data for WARFARIN (9 total), please visit the HSDB record page.
+
+### Ecological Information
+
+#### EPA Ecotoxicity
+
+#### Ecotoxicity Values
+
+LC50; Species: Rasbora heteromorpha (harlequin fish); Concentration: 17 mg/L for 24 hr; 14 mg/L for 48 hr; 12 mg/L for 96 hr /Conditions of bioassay not specified/
+
+LC50; Species: Ictalurus punctatus /(Channel catfish)/; Conditions: static bioassay without aeration, pH 7.2-7.5, water hardness 40-50 mg/L as calcium carbonate and alkalinity of 30-35 mg/L; Concentration: 34.3 mg/L for 96 hr
+
+LD50; Species: /Colinus virginianus/ (Bobwhite quail) oral >2000 mg/kg
+
+LC50; Species: Anas platyrhynchos (Mallard duck) age 10 days; diet 1726 ppm (95% confidence interval: 625-33111 ppm) for 30 days
+
+For more Ecotoxicity Values (Complete) data for WARFARIN (19 total), please visit the HSDB record page.
+
+#### Ecotoxicity Excerpts
+
+/BIRDS and MAMMALS/ The anticoagulant chemical warfarin has been used successfully against common vampire bats. In much of Latin America these bats, whose populations are probably significantly increased by the presence of cattle, spread rabies to cattle resulting in serious economic losses. Warfarin in petroleum jelly is applied to backs of vampires netted around cattle that are being fed upon. When these bats return to the colony, they are groomed by other vampires causing mortality of most or all bats. This is a relatively sensible use of a toxic chemical because it kills only the offending bats, at the same time, it effectively stops the spread of rabies. In the absence of this method, people typically destroy all known or discoverable nearby bat roosts irrespective of what species occur there.
+
+/BIRDS and MAMMALS/ Warfarin has been shown experimentally to cause secondary poisoning in weasels.
+
+/FIELD STUDIES/ ...In the field trials, 71.28%, 30% and 66.24% mortality was observed with Racumin as tracking powder, as ready to use bait containing 0.0375%, and Rodafarin C (Warfarin) containing 0.025%, respectively, within 2 weeks, in R rattus and Mus musculus. Racumin as tracking powder in bait was readily accepted by rats and mice and caused earlier mortality than Warfarin.
+
+#### US EPA Regional Screening Levels for Chemical Contaminants
+
+##### Hazard Quotient Level 0.1 or Cancer Risk Level 1E-06
+
+1.90e+01
+
+2.50e+02
+
+5.60e+00
+
+2.00e+00
+
+5.90e-03
+
+3.00e-04
+
+Volatile
+
+Mutagen
+
+1
+
+0.1
+
+#### US EPA Regional Removal Management Levels for Chemical Contaminants
+
+##### Hazard Quotient Level 3 or Cancer Risk Level 1E-04
+
+5.70e+01
+
+7.40e+02
+
+1.70e+01
+
+2.00e+00
+
+3.00e-04
+
+Volatile
+
+Mutagen
+
+1
+
+0.1
+
+#### ICSC Environmental Data
+
+The substance is harmful to aquatic organisms. This substance may be hazardous to the environment. Special attention should be given to mammals. This substance does enter the environment under normal use. Great care, however, should be taken to avoid any additional release, for example through inappropriate disposal.
+
+Warfarin's production may result in its release to the environment through various waste streams; it's use as a rodenticide will result in its direct release to the environment. It's use as a blood anticoagulant may result in its release to the environment through various waste streams. If released to air, a vapor pressure of 1.13X10-8 mm Hg at 21 °C indicates warfarin will exist in both the vapor and particulate phases in the atmosphere. Vapor-phase warfarin will be degraded in the atmosphere by reaction with photochemically-produced hydroxyl radicals and ozone; the half-life for these reactions in air are estimated to be 6.5 and 2.0 hours, respectively. Warfarin contains chromophores that absorb at wavelengths 330 nm and, therefore, may be susceptible to direct photolysis by sunlight. If released to soil, warfarin is expected to have very high to low mobility based upon reported Koc values of 30.5 to 912. The pKa of warfarin is 5.87, indicating that this compound will partially exist in anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts. Volatilization from moist soil surfaces is not expected to be an important fate process based upon an estimated Henry's Law constant of 2.8X10-10 atm-cu m/mole and the pKa. Warfarin is not expected to volatilize from dry soil surfaces based upon its vapor pressure. Biodegradation in soil or water may not be an important environmental fate process with only a 13% degradation (COD reduction) over a 28-day incubation period using activated sludge and the sodium salt. If released into water, warfarin is expected to adsorb to suspended solids and sediment based upon the reported Koc values. Volatilization from water surfaces is not expected to be an important fate process based upon this compound's estimated Henry's Law constant and pKa. An estimated BCF of 28 suggests the potential for bioconcentration in aquatic organisms is low. Warfarin has a reported hydrolysis half-life of 16.1 years under enviornmental conditions. Occupational exposure to warfarin may occur through dermal contact with this compound at workplaces where warfarin is produced or used. The general population may be exposed to warfarin via medical administration of this compound for the treatment of certain blood conditions. (SRC)
+
+#### Artificial Pollution Sources
+
+Warfarin's production and use as an anticoagulant(1) may result in its release to the environment through various waste streams; it's use as a rodenticide(1) will result in its direct release to the environment(SRC).
+
+#### Environmental Fate
+
+TERRESTRIAL FATE: Based on a classification scheme(1), reported Koc values of 30.5 to 912(2-4), indicate that warfarin is expected to very high to low mobility in soil(SRC). The pKa of warfarin is 5.87(5), indicating that this compound will partially exist in anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(6). Volatilization of the neutral form of warfarin from moist soil surfaces is not expected to be an important fate process(SRC) given an estimated Henry's Law constant of 2.7X10-10 atm-cu m/mole(SRC), based upon its vapor pressure, 1.13X10-8 mm Hg(7), and water solubility, 17 mg/L(7). The anion form of warfarin is not expected to volatilize from soil based upon the pKa(SRC). Warfarin is not expected to volatilize from dry soil surfaces(SRC) based upon its vapor pressure(7). Biodegradation in soil may not be an important environmental fate process with only a 13% degradation (COD reduction) over a 28-day incubation period using activated sludge and the sodium salt(8).
+
+AQUATIC FATE: Based on a classification scheme(1), reported Koc values of 30.5 to 912(2-4), indicates that warfarin is expected to adsorb to suspended solids and sediment(SRC). Volatilization from water surfaces of the neutral form of warfarin is not expected(5) based upon an estimated Henry's Law constant of 2.7X10-10 atm-cu m/mole(SRC), derived from its vapor pressure, 1.13X10-8 mm Hg(6), and water solubility, 17 mg/L(6). A pKa of 5.87(7) indicates warfarin will partially exist in the anion form at pH values of 5 to 9 and, therefore, volatilization from water surfaces of the anion is not expected to be an important fate process(SRC). According to a classification scheme(8), an estimated BCF of 28(SRC), from its log Kow of 2.70(9) and a regression-derived equation(10), suggests the potential for bioconcentration in aquatic organisms is low(SRC). Warfarin has a reported neutral hydrolysis half-life of 16.1 years(11). Biodegradation in water may not be an important environmental fate process with only a 13% degradation (COD reduction) over a 28-day incubation period using activated sludge and the sodium salt(12).
+
+ATMOSPHERIC FATE: According to a model of gas/particle partitioning of semivolatile organic compounds in the atmosphere(1), warfarin, which has a vapor pressure of 1.13X10-8 mm Hg at 21 °C(2), will exist in both the vapor and particulate phases in the ambient atmosphere. Vapor-phase warfarin is degraded in the atmosphere by reaction with photochemically-produced hydroxyl radicals(SRC); the half-life for this reaction in air is estimated to be 6.5 hours(SRC), calculated from its rate constant of 5.4X10-11 cu cm/molecule-sec at 25 °C(SRC) that was derived using a structure estimation method(3). The rate constant for the vapor-phase reaction of warfarin with ozone has been estimated as 1.4X10-16 cu cm/molecule-sec at 25 °C(SRC) that was derived using a structure estimation method(3). This corresponds to an atmospheric half-life of about 2.0 hours at an atmospheric concentration of 7X10+11 ozone molecules per cu cm(4). Particulate-phase warfarin may be removed from the air by wet or dry deposition(SRC). Warfarin contains chromophores that absorb at wavelengths 330 nm(5) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Biodegradation
+
+AEROBIC: In a biodegradation study using an activated sludge inoculum, warfarin (sodium salt) was considered "not readily biodegradable" with only a 13% degradation (COD reduction) over a 28-day incubation period(1).
+
+PURE CULTURE: Warfarin is reduced by Nocardia and Arthrobacter sp to the alcohol(1).
+
+#### Environmental Abiotic Degradation
+
+The rate constant for the vapor-phase reaction of warfarin with photochemically-produced hydroxyl radicals has been estimated as 5.4X10-11 cu cm/molecule-sec at 25 °C(SRC) using a structure estimation method(1). This corresponds to an atmospheric half-life of about 6.5 hours at an atmospheric concentration of 5X10+5 hydroxyl radicals per cu cm(1). The rate constant for the vapor-phase reaction of warfarin with ozone has been estimated as 1.4X10-16 cu cm/molecule-sec at 25 °C(SRC) that was derived using a structure estimation method(1). This corresponds to an atmospheric half-life of about 2.0 hours at an atmospheric concentration of 7X10+11 ozone molecules per cu cm(2). The acid-catalyzed, base-catalyzed and neutral hydrolysis rate constants of warfarin at 25 °C have been experimentally determined(3) to be 0.00014/M-hr, 0.026/M-hr and 4.9X10-6/hr, respectively. This corresponds to a neutral hydrolysis half-life of 16.1 years in the environment(3). Warfarin absorbs UV radiation to approximately 330 nm(4) and, therefore, may be susceptible to direct photolysis by sunlight(SRC).
+
+#### Environmental Bioconcentration
+
+An estimated BCF of 28 was calculated in fish for warfarin(SRC), using a log Kow of 2.7(1) and a regression-derived equation(2). According to a classification scheme(3), this BCF suggests the potential for bioconcentration in aquatic organisms is low(SRC).
+
+#### Soil Adsorption/Mobility
+
+The Koc of warfarin is reported as 90(1) and 912(2). The Kd in soil is reported as 8 L/kg and in sludge as 27 L/kg(1). According to a classification scheme(3), these reported Koc values suggest that warfarin is expected to have high to low mobility in soil. The pKa of warfarin is 5.87(4), indicating that this compound will partially exist in anion form in the environment and anions generally do not adsorb more strongly to soils containing organic carbon and clay than their neutral counterparts(5).
+
+The Koc and pKa for warfarin were determined over the pH spectrum(1).[Table#3585]
+
+#### Volatilization from Water/Soil
+
+A pKa of 5.87(1) indicates warfarin will exist partially in the anion form at pH values of 5 to 9 and therefore volatilization from water surfaces of the ionized form is not expected to be an important fate process(SRC). The Henry's Law constant for the neutral species of warfarin is estimated as 2.7X10-10 atm-cu m/mole(SRC) derived from its vapor pressure, 1.13X10-8 mm Hg(2), and water solubility, 17 mg/L(2). This Henry's Law constant indicates that the neutral form of warfarin is expected to be essentially nonvolatile from moist soil and water surfaces(3). Warfarin is not expected to volatilize from dry soil surfaces(SRC) based upon its vapor pressure(2).
+
+#### Environmental Water Concentrations
+
+GROUNDWATER: Warfarin was not detected (detection limit 0.001 ug/L) in samples from five wells near the Norman landfill area of OK(1).
+
+DRINKING WATER: Warfarin was not detected (detection limit 0.001 ug/L) in finished water in a study conducted by the US Geological Survey and the Center for Disease Control and Prevention; sample dates and locations were not reported(1).
+
+SURFACE WATER: The US Geological Survey collected water samples from a network of 139 streams in 30 states during 1999 and 2000(1); sampling sites were biased toward streams susceptible to contamination (i.e. downstream of intense urbanization and livestock production); warfarin was not detected (detection limit 0.001 ppb) in the 84 water samples that were analyzed for warfarin(1). Warfarin was detected at <1 ng/L at two sampling locations in the Assunpink Creek watershed area in New Jersey; sampling dates were not reported(2). Warfarin was not detected (detection limit not reported) in surface water of Jamaica Bay, NY; samples were collected Oct 13, 2005(3). Warfarin was not detected (detection limit 0.012 ug/L) in surface water samples from upstream and down stream of 10 waste water treatment plants located around the country (Arizona, Colorado, Georgia, Iowa, Kansas, Minnesota, Nevada, New Jersey, New York, South Dakota)(4). Seven surface water samples taken from US streams in the Great Lakes basin did not contain warfarin (detection limit 0.005 ug/L); samples were taken 1994 to 2000(5). Warfarin was not detected (detection limit 0.001 ug/L) in 76 samples taken from 23 streams in Iowa at high, normal and low flow periods; samples were collected in 2001(6). Warfarin was not detected (detection limit 0.001 ug/L) in 12 stream/raw water samples in a study conducted by the US Geological Survey and the Center for Disease Control and Prevention; sample dates and locations were not reported(7).
+
+#### Effluent Concentrations
+
+Warfarin was detected in the influent of a waste water treatment plant, located in the 26th Ward, Brooklyn, NY at 170 ng/L; warfarin was not detected in the effluent; samples were collected Feb 8, 2005(1). Warfarin was not detected (detection limit 0.001 ng/L) in effluent from a municipal wasted water treatment facility near Phoenix, AZ; samples were collected May 29, 2001(2). Warfarin was not detected (detection limit 0.012 ug/L) in effluent samples from 10 waste water treatment plants located around the country (Arizona, Colorado, Georgia, Iowa, Kansas, Minnesota, Nevada, New Jersey, New York, South Dakota)(3). Warfarin was detected in one of three samples taken from the effluent of a reclaimed water facility; the concentration was 73.4 ng/L and was sampled May 14, 2003(4).
+
+#### Sediment/Soil Concentrations
+
+SEDIMENT: Warfarin was not detected (detection limit 0.5 ng/g dry weight) in 18 sediment samples taken from US streams in the Great Lakes basin; samples were taken 1994 to 2000(1).
+
+#### Animal Concentrations
+
+Warfarin was not detected (detection limit <0.08 ug/g) in the liver of 4 kestrel falcon, 10 barn-owl, 5 tawny owl, 15 mallard, or 1 common moorhen; but was detected in the livers of 7 of 11 common buzzards at 0.35 to 2 ug/g and in 1 of 13 black coot at 23.52 ug/g(1). The raptors and water birds were collected in 2003 from Loire Atlantique, France(1). Warfarin was not detected (detection limit <0.02 mg/kg) in the livers of 20 Eurasian otters (Lutra lutra) from the upper Loire River catchment, France(2).
+
+#### Probable Routes of Human Exposure
+
+Warfarin ... /is/ readily avail to general public. Baits are not always secure from ... children. ... Warfarin & other rodenticides may be hidden in meat or sausage & purposely left in yards to poison animals maliciously.
+
+According to the 2006 TSCA Inventory Update Reporting data, the number of persons reasonably likely to be exposed in the industrial manufacturing, processing, and use of warfarin is 1000 or greater; the data may be greatly underestimated(1).
+
+NIOSH (NOES Survey 1981-1983) has statistically estimated that 6131 workers (1874 of these were female) were potentially exposed to warfarin in the US(1). Occupational exposure to warfarin may occur through dermal contact with this compound at workplaces where warfarin is produced or used. The general population may be exposed to warfarin via medical administration of this compound for the treatment of certain blood conditions(SRC).
